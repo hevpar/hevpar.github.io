@@ -284,6 +284,8 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 .proj { margin: var(--sec) var(--gut) 0; }
 .proj > .sec__title { padding-inline: var(--in); margin-bottom: clamp(18px, 2.4vw, 32px); }
 .proj__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); }
+.proj__list .kart:last-child { grid-column: 1 / -1; flex-direction: row; }
+.proj__list .kart:last-child .kart__img { width: 42%; aspect-ratio: 16 / 7; }
 .kart { position: relative; display: flex; flex-direction: column; background: var(--surface); border-radius: var(--r); overflow: hidden; transition: background-color var(--t-hover) ease; }
 .kart__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 30%; background: var(--surface-2); }
 .kart__body { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; }
@@ -831,8 +833,8 @@ html[dir="rtl"] [data-en]:not(li) { text-align: end; }
   .xal__item { grid-template-columns: 1fr; row-gap: 10px; }
   .xal__item::before { grid-row: auto; }
   .proj__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .proj__list .kart:last-child { grid-column: 1 / -1; flex-direction: row; }
-  .proj__list .kart:last-child .kart__img { width: 42%; aspect-ratio: auto; }
+  .proj__list .kart:last-child { grid-column: auto; flex-direction: column; }
+  .proj__list .kart:last-child .kart__img { width: 100%; aspect-ratio: 16 / 10; }
   .sec__head .sec__title, .sec__lead { grid-column: 1 / -1; }
   .sec__lead { max-width: 44ch; }
   .duo__text, .duo .kod { grid-column: 1 / -1; }
