@@ -6,29 +6,61 @@
   var strings = {};
   var lang = LANGS.indexOf(html.lang) > -1 ? html.lang : 'ku';
   var MAIL = 'hevpar@protonmail.com';
-  window.hevparStrings = function (code, table) { strings[code] = table; };
+  var extra = /^[a-z]+$/.test(html.getAttribute('data-ziman') || '') ? html.getAttribute('data-ziman') : null;
+  var english = {};
+  window.hevparStrings = function (code, table) {
+    var into = strings[code] || (strings[code] = {});
+    var mark = table._en;
+    var en = english[code] || (english[code] = {});
+    Object.keys(table).forEach(function (k) {
+      if (k === '_en') return;
+      into[k] = table[k];
+      if (mark === '*' || (Array.isArray(mark) && mark.indexOf(k) > -1)) en[k] = true;
+    });
+  };
   function t(key) {
     var table = strings[lang] || {};
     if (table[key] != null) return table[key];
     var ku = strings.ku || {};
     return ku[key] != null ? ku[key] : null;
   }
-  function load(code, done) {
-    if (strings[code]) { done(); return; }
+  var loaded = {};
+  function loadFile(src, done) {
+    if (loaded[src]) { done(); return; }
     var s = document.createElement('script');
-    s.src = 'assets/ziman/' + code + '.js';
-    s.onload = done;
+    s.src = src;
+    s.onload = function () { loaded[src] = true; done(); };
     s.onerror = done;
     document.head.appendChild(s);
+  }
+  function load(code, done) {
+    loadFile('assets/ziman/' + code + '.js', function () {
+      if (!extra) { done(); return; }
+      loadFile('assets/ziman/' + extra + '/' + code + '.js', done);
+    });
+  }
+  function markEnglish(el, key) {
+    var isEn = english[lang] && english[lang][key] && strings[lang] && strings[lang][key] != null;
+    if (isEn && (!el.hasAttribute('lang') || el.hasAttribute('data-en'))) {
+      el.setAttribute('lang', 'en');
+      el.setAttribute('dir', 'ltr');
+      el.setAttribute('data-en', '');
+    } else if (!isEn && el.hasAttribute('data-en')) {
+      el.removeAttribute('lang');
+      el.removeAttribute('dir');
+      el.removeAttribute('data-en');
+    }
   }
   function apply() {
     html.lang = lang;
     html.dir = lang === 'ckb' ? 'rtl' : 'ltr';
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var v = t(el.getAttribute('data-i18n'));
+      var key = el.getAttribute('data-i18n');
+      var v = t(key);
       if (v == null) return;
-      if (/_html$/.test(el.getAttribute('data-i18n'))) el.innerHTML = v;
+      if (/_html$/.test(key)) el.innerHTML = v;
       else el.textContent = v;
+      markEnglish(el, key);
     });
     document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
       el.getAttribute('data-i18n-attr').split(';').forEach(function (pair) {
@@ -293,7 +325,9 @@
       var src = document.getElementById(b.getAttribute('data-copy'));
       if (src && isPlaceholder(src.textContent)) b.setAttribute('aria-disabled', 'true');
     });
-    document.querySelectorAll('a[href*="{{"]').forEach(function (a) { a.setAttribute('aria-disabled', 'true'); });
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (isPlaceholder(a.getAttribute('href'))) a.setAttribute('aria-disabled', 'true');
+    });
   }
   function copyText(text, done) {
     if (navigator.clipboard && window.isSecureContext) {

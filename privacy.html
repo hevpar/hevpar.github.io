@@ -8,7 +8,21 @@
 <title data-i18n="ds_meta_title">Hevpar | Parastina daneyan</title>
 <meta name="description" data-i18n-attr="content:ds_meta_desc" content="Parastina daneyan li ser malpera Hevpar: ne cookie, ne analîz, ne naveroka ji derve.">
 <meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hevpar">
+<meta property="og:title" content="Hevpar | Parastina daneyan">
+<meta property="og:description" content="Parastina daneyan li ser malpera Hevpar: ne cookie, ne analîz, ne naveroka ji derve.">
+<meta property="og:image" content="https://hevpar.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hevpar: Free apps in Kurdish">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hevpar.github.io/assets/img/og.png">
 <link rel="stylesheet" href="assets/hevpar.css">
 <script src="assets/ber.js"></script>
 </head>
@@ -17,8 +31,9 @@
 
 <header class="priv__head" id="jor-ds">
   <nav class="bar bar--ds" aria-label="Hevpar">
-    <a class="bar__mark" href="index.html" data-i18n-attr="aria-label:home_label" aria-label="Hevpar, rûpela sereke">HEVPAR</a>
+    <a class="bar__mark" href="index.html" data-i18n-attr="aria-label:home_label" aria-label="Hevpar, rûpela sereke"><img class="bar__sign" src="assets/img/hevpar-zeichen.svg" width="40" height="40" alt=""><span class="bar__word" lang="ku" dir="ltr">hevpar</span></a>
     <div class="bar__end">
+      <a class="bar__fg" href="fergeh.html" lang="ku">Fêrgeh</a>
       <div class="lang">
         <button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" data-i18n-attr="aria-label:lang_label" aria-label="Ziman"><span class="lang__code">KU</span><svg class="lang__chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="lang__sheet" id="lang-list" hidden>
@@ -59,15 +74,11 @@
       </section>
       <section class="priv__block" aria-labelledby="ds-h3">
         <h2 id="ds-h3" data-i18n="ds_h3">Hosting</h2>
-        <p data-i18n="ds_p3">Malper li cem şirketa hostingê {{HOSTER}} e. Dema tu rûpelekê vedikî, server agahiyên teknîkî yên pêwîst tomar dike: navnîşana IP, dem, rûpela vekirî û geroka te. Ev pêwîst e da ku malper bixebite û ewle bimîne (Xala 6 (1) f ya GDPR). Hevpar van agahiyan ji bo tiştekî din bi kar nayîne.</p>
+        <p data-i18n="ds_p3">Malper li cem şirketa hostingê GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) e. Dema tu rûpelekê vedikî, server agahiyên teknîkî yên pêwîst tomar dike: navnîşana IP, dem, rûpela vekirî û geroka te. Ev pêwîst e da ku malper bixebite û ewle bimîne (Xala 6 (1) f ya GDPR). Hevpar van agahiyan ji bo tiştekî din bi kar nayîne. GitHub li DYAyê ye; dane dikarin biçin DYAyê. Bingeh: Çarçoveya Parastina Daneyan a YE û DYAyê (EU-US Data Privacy Framework).</p>
       </section>
       <section class="priv__block" aria-labelledby="ds-h4">
         <h2 id="ds-h4" data-i18n="ds_h4">E-name û form</h2>
         <p data-i18n="ds_p4">Her du formên li ser rûpela sereke (agahdarî û hevkarî) tiştekî naşînin û tiştekî tomar nakin: ew tenê bernameya te ya e-nameyê vedikin. Ger tu ji me re binivîsî, em e-nameya te tenê ji bo bersivê bi kar tînin. Ger tu agahdariyê bixwazî, em navnîşana te tenê ji bo nûçeyên li ser projeyên nû bi kar tînin, heta ku tu betal bikî. Bişkoka kopîkirinê tenê di cîhaza te de dixebite.</p>
-      </section>
-      <section class="priv__block" aria-labelledby="ds-h7">
-        <h2 id="ds-h7" data-i18n="ds_h7">Piştgirî</h2>
-        <p data-i18n="ds_p7">Ger tu bi Monero an Bitcoin piştgirî bidî, ev malper tiştekî nabîne û tomar nake. Liberapay malpereke din e: dema tu lînkê vedikî, rêgezên parastina daneyan ên Liberapay derbas dibin.</p>
       </section>
       <section class="priv__block" aria-labelledby="ds-h5">
         <h2 id="ds-h5" data-i18n="ds_h5">Mafên te</h2>
@@ -84,15 +95,18 @@
 
 <footer class="foot">
   <div class="foot__mark">
-    <p class="foot__name" lang="ku" dir="ltr">Hevpar</p>
+    <div class="foot__lockup" dir="ltr">
+      <img class="foot__sign" src="assets/img/hevpar-zeichen.svg" width="200" height="200" alt="" loading="lazy" decoding="async">
+      <p class="foot__name" lang="ku" dir="ltr">Hevpar</p>
+    </div>
     <p class="foot__tag" lang="ku">Nermalava azad, ji bo her kesî.</p>
   </div>
   <div class="foot__grid">
     <nav class="foot__cols" aria-label="Hevpar">
       <div><p class="foot__h" data-i18n="ft_projects">Proje</p><ul><li><a href="index.html#tekili">Têkilî</a></li><li><a href="index.html#besop">Bêşop</a></li><li><a href="index.html#daxistin" data-i18n="dl_title">Daxistin</a></li></ul></div>
       <div><p class="foot__h" data-i18n="ft_code">Kod</p><ul><li><a href="https://github.com/hevpar">GitHub</a></li></ul></div>
-      <div><p class="foot__h">Hevpar</p><ul><li><a href="index.html#besdar" data-i18n="ft_join">Bibe beşek</a></li><li><a href="index.html#pistgiri" data-i18n="give_title">Piştgirî bide</a></li></ul></div>
-      <div><p class="foot__h" data-i18n="ft_site">Malper</p><ul><li><a href="privacy.html" data-i18n="ft_privacy">Parastina daneyan</a></li><li><a href="index.html#wene" data-i18n="ft_credits">Wêne</a></li></ul></div>
+      <div><p class="foot__h">Hevpar</p><ul><li><a href="index.html#besdar" data-i18n="ft_join">Bibe beşek</a></li></ul></div>
+      <div><p class="foot__h" data-i18n="ft_site">Malper</p><ul><li><a href="fergeh.html" lang="ku">Fêrgeh</a></li><li><a href="privacy.html" data-i18n="ft_privacy">Parastina daneyan</a></li><li><a href="index.html#wene" data-i18n="ft_credits">Wêne</a></li></ul></div>
     </nav>
     <div class="foot__contact">
       <p class="foot__h" data-i18n="ft_mail">E-name</p>

@@ -8,7 +8,21 @@
 <title data-i18n="meta_title">Hevpar | Nermalava azad bi kurdî</title>
 <meta name="description" data-i18n-attr="content:meta_desc" content="Hevpar nermalava azad bi kurdî çêdike: Têkilî û Bêşop. Belaş, bi koda vekirî, ji bo her kesî.">
 <meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hevpar">
+<meta property="og:title" content="Hevpar | Nermalava azad bi kurdî">
+<meta property="og:description" content="Hevpar nermalava azad bi kurdî çêdike: Têkilî û Bêşop. Belaş, bi koda vekirî, ji bo her kesî.">
+<meta property="og:image" content="https://hevpar.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hevpar: Free apps in Kurdish">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hevpar.github.io/assets/img/og.png">
 <link rel="preload" href="assets/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/chivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/hevpar.css">
@@ -27,8 +41,9 @@
 
 <header class="hero" id="jor">
   <nav class="bar" aria-label="Hevpar">
-    <a class="bar__mark" href="#jor" data-i18n-attr="aria-label:home_label" aria-label="Hevpar, rûpela sereke">HEVPAR</a>
+    <a class="bar__mark" href="#jor" data-i18n-attr="aria-label:home_label" aria-label="Hevpar, rûpela sereke"><img class="bar__sign" src="assets/img/hevpar-zeichen.svg" width="40" height="40" alt=""><span class="bar__word" lang="ku" dir="ltr">hevpar</span></a>
     <div class="bar__end">
+      <a class="bar__fg" href="fergeh.html" lang="ku">Fêrgeh</a>
       <div class="lang">
         <button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" data-i18n-attr="aria-label:lang_label" aria-label="Ziman"><span class="lang__code">KU</span><svg class="lang__chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="lang__sheet" id="lang-list" hidden>
@@ -316,7 +331,6 @@ FILE=<span class="c-s">"/usr/share/tails/greeter/supported_locales"</span>
       <p data-i18n="dl_besop">Bêşop hê guhertoya ceribandinê ye. Daxistin hê tune ye: em wê ji bo belavkirinê amade dikin.</p>
       <p><a class="pill pill--res" href="https://github.com/hevpar/besop" data-i18n="link_code">Koda çavkaniyê</a></p>
     </article>
-    <p class="dl__fdroid" data-reveal><span data-i18n="dl_fdroid">An jî bi F-Droid: depoya me lê zêde bike û nûkirinan bixweber bistîne.</span> <a href="https://hevpar.org/fdroid/repo" dir="ltr">hevpar.org/fdroid/repo</a></p>
     <figure class="term" data-type data-reveal>
       <pre data-ui dir="ltr" lang="en"><code><span class="c-p">$ </span><span class="c-cmd">sha256sum <span data-rel="tekili.files.0.file">Tekili-7.1.3-arm64.apk</span></span>
 <span class="c-out" data-pause="420"><span data-rel="tekili.files.0.sha256">842365de591022c32f49fcd0b8707e45a2b82e4cecc620188a12a4a3c9902a56</span>  <span data-rel="tekili.files.0.file">Tekili-7.1.3-arm64.apk</span></span>
@@ -370,15 +384,49 @@ a2b82e4cecc62018
   </ol>
 </section>
 
+<section class="fgt" id="fergeh" aria-labelledby="fgt-sernav">
+  <div class="fgt__head">
+    <p class="fgt__kicker" data-reveal data-i18n="fergeh_kicker">Cihê fêrbûnê</p>
+    <h2 class="fgt__title" id="fgt-sernav" lang="ku" dir="ltr" data-reveal>Fêrgeh</h2>
+    <p class="fgt__text" data-reveal data-i18n="fergeh_text">Tor, VPN û telefona te: em bi kurtî û hêsan rave dikin ka çi te diparêze û çi naparêze.</p>
+  </div>
+  <ol class="fgt__list" data-reveal>
+    <li><a class="pill pill--spi" href="fergeh.html#internet"><span class="fg-toc__no" aria-hidden="true">01</span><span data-i18n="fergeh_c_net">Bingehên înternetê</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#tor"><span class="fg-toc__no" aria-hidden="true">02</span><span>Tor</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#vpn"><span class="fg-toc__no" aria-hidden="true">03</span><span>VPN</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#telefon"><span class="fg-toc__no" aria-hidden="true">04</span><span data-i18n="fergeh_c_tel">Ewlehiya telefonê</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#tekili"><span class="fg-toc__no" aria-hidden="true">05</span><span>Têkilî</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#besop"><span class="fg-toc__no" aria-hidden="true">06</span><span>Bêşop</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#bernamesazi"><span class="fg-toc__no" aria-hidden="true">07</span><span data-i18n="fergeh_c_code">Bernamesazî</span></a></li>
+    <li><a class="pill pill--spi" href="fergeh.html#pesniyar"><span class="fg-toc__no" aria-hidden="true">08</span><span data-i18n="fergeh_c_apps">Pêşniyar</span></a></li>
+  </ol>
+  <p class="fgt__open" data-reveal><a class="pill pill--porteqali" href="fergeh.html" data-i18n="fergeh_open">Fêrgehê veke</a></p>
+</section>
+
 <section class="about" id="nav" aria-labelledby="about-sernav">
-  <h2 class="about__title" id="about-sernav" data-reveal data-i18n="about_title">Navê me</h2>
+  <div class="about__head">
+    <h2 class="about__title" id="about-sernav" data-reveal data-i18n="about_title">Navê me</h2>
+    <img class="about__sign" src="assets/img/hevpar-zeichen.svg" width="820" height="820" alt="Hevpar" loading="lazy" decoding="async" data-reveal>
+  </div>
   <p class="about__text" data-reveal data-i18n="about_text_html"><mark class="hl hl--zer">Hevpar</mark> bi kurmancî tê wateya <mark class="hl hl--kesk">hevbeş</mark>: tiştê ku yê her kesî ye û her kes para xwe jê digire. Me ev nav hilbijart, ji ber ku nermalava me jî wisa ye. <mark class="hl hl--porteqali">Nermalav</mark> ji du peyvan pêk tê: <mark class="hl hl--kesk">nerm</mark> û <mark class="hl hl--zer">alav</mark>. Alav amûr e. Nermalav amûreke nerm e: mirov nikare bi dest bigire, lê her roj bi kar tîne. <mark class="hl hl--porteqali">Azad</mark> tê wateya serbest: tu dikarî bernameyan bi kar bînî, koda wan bixwînî, biguherînî û dîsa parve bikî, bê destûr û bê pere. Demeke dirêj zimanê me di kompûteran de cih nedît. Em wî cihî bi hev re ava dikin, tîp bi tîp. <a class="hl-link" href="#besdar">Bibe beşek ji Hevparê.</a></p>
 </section>
 
 <section class="besdar" id="besdar" aria-labelledby="besdar-sernav">
   <div class="besdar__head">
-    <h2 class="besdar__title" id="besdar-sernav" data-reveal data-i18n="join_title">Bibe beşek ji Hevparê</h2>
+    <p class="besdar__kicker" data-reveal data-i18n="join_title">Bibe beşek ji Hevparê</p>
+    <h2 class="besdar__title" id="besdar-sernav" data-reveal data-i18n="hunt_title">Em li hevalan digerin</h2>
     <p class="besdar__lead" data-reveal data-i18n="join_lead">Her alîkarî tîpek e. Bi hev re em zimanê xwe dixin nav bernameyan.</p>
+  </div>
+  <div class="hunt" data-reveal>
+    <h3 class="hunt__h" data-i18n="hunt_who">Niha em li van hevalan digerin</h3>
+    <ul class="hunt__list">
+      <li class="hunt__role"><p class="hunt__name">Android/Kotlin</p><p data-i18n="hunt_r1_p">Ji bo Têkilî: sepan, ceribandin û nûkirin.</p></li>
+      <li class="hunt__role"><p class="hunt__name">Linux/Debian</p><p data-i18n="hunt_r2_p">Ji bo Bêşop: avakirina îmajê û pakêtên Debianê.</p></li>
+      <li class="hunt__role"><p class="hunt__name" data-i18n="hunt_r3">Werger û sererastkirin</p><p data-i18n="hunt_r3_p">Kurmancî, soranî, zazakî û zimanên din.</p></li>
+      <li class="hunt__role"><p class="hunt__name" data-i18n="skill_design">Sêwirandin</p><p data-i18n="hunt_r4_p">Wêne, ekran û bikaranîna hêsan.</p></li>
+      <li class="hunt__role"><p class="hunt__name" data-i18n="hunt_r5">Kontrol û ceribandin</p><p data-i18n="hunt_r5_p">Bernameyan li ser cîhazên xwe biceribîne û çewtiyan nîşanî me bide.</p></li>
+      <li class="hunt__role"><p class="hunt__name" data-i18n="hunt_r6">Materyalên fêrbûnê</p><p data-i18n="hunt_r6_p">Ji bo Fêrgehê: rêbername, wêne û nivîsên hêsan.</p></li>
+    </ul>
   </div>
   <div class="besdar__ways">
     <form class="way way--zer" id="agahdar" action="mailto:hevpar@protonmail.com?subject=Agahdar%C3%AE%20%2F%20Newsletter" method="post" enctype="text/plain" data-reveal>
@@ -404,6 +452,7 @@ a2b82e4cecc62018
         <label class="chip"><input type="checkbox" name="skill" value="translate"><span data-i18n="skill_translate">Wergerandin</span></label>
         <label class="chip"><input type="checkbox" name="skill" value="test"><span data-i18n="skill_test">Ceribandin</span></label>
         <label class="chip"><input type="checkbox" name="skill" value="language"><span data-i18n="skill_lang">Ziman: kurmancî, soranî</span></label>
+        <label class="chip"><input type="checkbox" name="skill" value="teach"><span data-i18n="skill_teach">Materyalên fêrbûnê</span></label>
       </fieldset>
       <label class="way__label" for="w-proje" data-i18n="with_project_label">Projeya te an lînkek (ne mecbûrî)</label>
       <div class="way__row">
@@ -419,50 +468,27 @@ a2b82e4cecc62018
       <p class="way__small" id="w-small" data-i18n="with_small">Berî şandinê tu her tiştî dibînî û dikarî biguherînî. Li vir tiştek nayê tomarkirin.</p>
     </form>
   </div>
-  <p class="besdar__direct" data-reveal><span data-i18n="f_ways">An jî rasterast:</span> <a href="https://github.com/hevpar" dir="ltr">github.com/hevpar</a> <a href="mailto:hevpar@protonmail.com" dir="ltr">hevpar@protonmail.com</a> <a href="{{TEKILI_KONTAKT}}" data-i18n="f_tekili">Bi Têkilî binivîse</a></p>
+  <p class="besdar__direct" data-reveal><span data-i18n="f_ways">An jî rasterast:</span> <a href="https://github.com/hevpar" dir="ltr">github.com/hevpar</a> <a href="mailto:hevpar@protonmail.com" dir="ltr">hevpar@protonmail.com</a></p>
 </section>
 
-<section class="give" id="pistgiri" aria-labelledby="give-sernav">
-  <div class="give__text">
-    <h2 class="give__title" id="give-sernav" data-reveal data-i18n="give_title">Piştgirî bide</h2>
-    <p class="give__lead" data-reveal data-i18n="give_text">Hevpar belaş e û wê belaş bimîne. Lê server, navê malperê û dem pere dixwazin. Bi diyariyeke piçûk tu projeyan zindî dihêlî.</p>
-    <p data-reveal data-i18n="give_use">Pere tenê diçe ser server, navê malperê û wextê ku em didin bernameyan. Reklam, şirket û berdêlên veşartî tune ne.</p>
-    <p class="give__small" data-reveal data-i18n="give_small">Bexşîn bi dilê te ye. Hevpar ne komeleyeke tomarkirî ye û nikare belgeya bexşînê bide.</p>
-  </div>
-  <ul class="give__ways">
-    <li class="coin" data-reveal>
-      <h3 class="coin__name" id="coin-xmr" lang="en" dir="ltr">Monero</h3>
-      <code class="coin__addr is-placeholder" id="addr-xmr" dir="ltr">{{SPENDE_MONERO}}</code>
-      <img class="coin__qr" src="assets/img/qr-monero.svg" width="160" height="160" alt="" data-qr hidden>
-      <button class="pill pill--res pill--small coin__copy" type="button" data-copy="addr-xmr" aria-describedby="coin-xmr" data-i18n="dl_copy">Kopî bike</button>
-    </li>
-    <li class="coin" data-reveal>
-      <h3 class="coin__name" id="coin-btc" lang="en" dir="ltr">Bitcoin</h3>
-      <code class="coin__addr is-placeholder" id="addr-btc" dir="ltr">{{SPENDE_BITCOIN}}</code>
-      <img class="coin__qr" src="assets/img/qr-bitcoin.svg" width="160" height="160" alt="" data-qr hidden>
-      <button class="pill pill--res pill--small coin__copy" type="button" data-copy="addr-btc" aria-describedby="coin-btc" data-i18n="dl_copy">Kopî bike</button>
-    </li>
-    <li class="coin" data-reveal>
-      <h3 class="coin__name" lang="en" dir="ltr">Liberapay</h3>
-      <a class="pill pill--porteqali coin__go is-placeholder" href="{{SPENDE_LIBERAPAY}}" data-i18n="give_liberapay">Bi Liberapay piştgirî bide</a>
-    </li>
-  </ul>
-  <p class="sr-only" id="copy-status" aria-live="polite"></p>
-</section>
 
+<p class="sr-only" id="copy-status" aria-live="polite"></p>
 </main>
 
 <footer class="foot">
   <div class="foot__mark">
-    <p class="foot__name" lang="ku" dir="ltr">Hevpar</p>
+    <div class="foot__lockup" dir="ltr">
+      <img class="foot__sign" src="assets/img/hevpar-zeichen.svg" width="200" height="200" alt="" loading="lazy" decoding="async">
+      <p class="foot__name" lang="ku" dir="ltr">Hevpar</p>
+    </div>
     <p class="foot__tag" lang="ku">Nermalava azad, ji bo her kesî.</p>
   </div>
   <div class="foot__grid">
     <nav class="foot__cols" aria-label="Hevpar">
       <div><p class="foot__h" data-i18n="ft_projects">Proje</p><ul><li><a href="#tekili">Têkilî</a></li><li><a href="#besop">Bêşop</a></li><li><a href="#daxistin" data-i18n="dl_title">Daxistin</a></li></ul></div>
       <div><p class="foot__h" data-i18n="ft_code">Kod</p><ul><li><a href="https://github.com/hevpar">GitHub</a></li></ul></div>
-      <div><p class="foot__h">Hevpar</p><ul><li><a href="#besdar" data-i18n="ft_join">Bibe beşek</a></li><li><a href="#pistgiri" data-i18n="give_title">Piştgirî bide</a></li></ul></div>
-      <div><p class="foot__h" data-i18n="ft_site">Malper</p><ul><li><a href="privacy.html" data-i18n="ft_privacy">Parastina daneyan</a></li><li><a href="#wene" data-i18n="ft_credits">Wêne</a></li></ul></div>
+      <div><p class="foot__h">Hevpar</p><ul><li><a href="#besdar" data-i18n="ft_join">Bibe beşek</a></li></ul></div>
+      <div><p class="foot__h" data-i18n="ft_site">Malper</p><ul><li><a href="fergeh.html" lang="ku">Fêrgeh</a></li><li><a href="privacy.html" data-i18n="ft_privacy">Parastina daneyan</a></li><li><a href="#wene" data-i18n="ft_credits">Wêne</a></li></ul></div>
     </nav>
     <div class="foot__contact">
       <p class="foot__h" data-i18n="ft_mail">E-name</p>

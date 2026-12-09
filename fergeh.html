@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="ku" dir="ltr" data-bes data-ziman="fergeh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action mailto:">
+<meta name="referrer" content="no-referrer">
+<title data-i18n="fg_meta_title">Hevpar | Fêrgeh: ewlehî û nermalava azad</title>
+<meta name="description" data-i18n-attr="content:fg_meta_desc" content="Fêrgeh: Tor, VPN, ewlehiya telefonê, Têkilî, Bêşop û sepanên azad, bi zimanekî hêsan.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hevpar">
+<meta property="og:title" content="Hevpar | Fêrgeh: ewlehî û nermalava azad">
+<meta property="og:description" content="Fêrgeh: Tor, VPN, ewlehiya telefonê, Têkilî, Bêşop û sepanên azad, bi zimanekî hêsan.">
+<meta property="og:image" content="https://hevpar.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hevpar: Free apps in Kurdish">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hevpar.github.io/assets/img/og.png">
+<link rel="preload" href="assets/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/chivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/hevpar.css">
+<script src="assets/ber.js"></script>
+</head>
+<body class="fg">
+<a class="skip" href="#naverok" data-i18n="skip">Here naverokê</a>
+
+<header class="priv__head" id="jor-fg">
+  <nav class="bar bar--ds" aria-label="Hevpar">
+    <a class="bar__mark" href="index.html" data-i18n-attr="aria-label:home_label" aria-label="Hevpar, rûpela sereke"><img class="bar__sign" src="assets/img/hevpar-zeichen.svg" width="40" height="40" alt=""><span class="bar__word" lang="ku" dir="ltr">hevpar</span></a>
+    <div class="bar__end">
+      <a class="bar__fg" href="fergeh.html" lang="ku" aria-current="page">Fêrgeh</a>
+      <div class="lang">
+        <button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" data-i18n-attr="aria-label:lang_label" aria-label="Ziman"><span class="lang__code">KU</span><svg class="lang__chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="lang__sheet" id="lang-list" hidden>
+          <p class="lang__head" data-i18n="lang_choose">Ziman hilbijêre</p>
+          <ul class="lang__list">
+            <li><button type="button" data-lang="ku" lang="ku" dir="ltr">Kurmancî</button></li>
+            <li><button type="button" data-lang="ckb">Soranî</button></li>
+            <li><button type="button" data-lang="de" lang="de" dir="ltr">Deutsch</button></li>
+            <li><button type="button" data-lang="en" lang="en" dir="ltr">English</button></li>
+            <li><button type="button" data-lang="fr" lang="fr" dir="ltr">Français</button></li>
+            <li><button type="button" data-lang="nl" lang="nl" dir="ltr">Nederlands</button></li>
+            <li><button type="button" data-lang="ca" lang="ca" dir="ltr">Català</button></li>
+            <li><button type="button" data-lang="it" lang="it" dir="ltr">Italiano</button></li>
+            <li><button type="button" data-lang="sv" lang="sv" dir="ltr">Svenska</button></li>
+            <li><button type="button" data-lang="el" lang="el" dir="ltr">Ελληνικά</button></li>
+          </ul>
+          <button class="pill pill--res lang__close" type="button" data-i18n="lang_close">Bigire</button>
+        </div>
+      </div>
+      <a class="pill pill--porteqali bar__cta" href="index.html#daxistin" data-i18n="cta">Daxe</a>
+    </div>
+  </nav>
+</header>
+
+<main id="naverok">
+
+<div class="fg-top">
+  <p class="fg-top__kicker" data-i18n="fg_sub">Cihê fêrbûnê yê Hevparê</p>
+  <h1 class="fg-top__title" lang="ku" dir="ltr">Fêrgeh</h1>
+  <p class="fg-top__lead" data-i18n="fg_lead">Tor, VPN, telefon û nermalava azad: em bi zimanekî hêsan rave dikin ka çi te diparêze û çi naparêze.</p>
+  <nav class="fg-toc" data-i18n-attr="aria-label:fg_toc_label" aria-label="Beşên Fêrgehê">
+    <ol class="fg-toc__list">
+      <li><a class="pill pill--res" href="#internet"><span class="fg-toc__no" aria-hidden="true">01</span><span data-i18n="fergeh_c_net">Bingehên înternetê</span></a></li>
+      <li><a class="pill pill--res" href="#tor"><span class="fg-toc__no" aria-hidden="true">02</span><span>Tor</span></a></li>
+      <li><a class="pill pill--res" href="#vpn"><span class="fg-toc__no" aria-hidden="true">03</span><span>VPN</span></a></li>
+      <li><a class="pill pill--res" href="#telefon"><span class="fg-toc__no" aria-hidden="true">04</span><span data-i18n="fergeh_c_tel">Ewlehiya telefonê</span></a></li>
+      <li><a class="pill pill--res" href="#tekili"><span class="fg-toc__no" aria-hidden="true">05</span><span>Têkilî</span></a></li>
+      <li><a class="pill pill--res" href="#besop"><span class="fg-toc__no" aria-hidden="true">06</span><span>Bêşop</span></a></li>
+      <li><a class="pill pill--res" href="#bernamesazi"><span class="fg-toc__no" aria-hidden="true">07</span><span data-i18n="fergeh_c_code">Bernamesazî</span></a></li>
+      <li><a class="pill pill--res" href="#pesniyar"><span class="fg-toc__no" aria-hidden="true">08</span><span data-i18n="fergeh_c_apps">Pêşniyar</span></a></li>
+    </ol>
+  </nav>
+</div>
+
+<section class="fg-kap fg-kap--kesk" id="internet" aria-labelledby="internet-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">01</p>
+    <h2 class="fg-kap__title" id="internet-h" data-i18n="fergeh_c_net">Bingehên înternetê</h2>
+    <p class="fg-kap__lead" data-i18n="fg_net_lead">Her car ku tu malperekê vedikî, çend cih dikarin tiştekî bibînin. Ev beş nîşan dide kî çi dibîne.</p>
+  </div>
+
+  <figure class="fg-fig">
+    <ol class="flow flow--net">
+      <li class="flow__node">
+        <span class="flow__name" data-i18n="fg_net_n1">Telefona te</span>
+        <span class="flow__sees" data-i18n="fg_net_s1">Hemû tişt</span>
+      </li>
+      <li class="flow__node">
+        <span class="flow__name" data-i18n="fg_net_n2">WiFi û router</span>
+        <span class="flow__sees" data-i18n="fg_net_s2">Cîhazên te, navên malperan, kengê û çiqas</span>
+      </li>
+      <li class="flow__node">
+        <span class="flow__name" data-i18n="fg_isp">Şirketa înternetê</span>
+        <span class="flow__sees" data-i18n="fg_net_s3">Navê te ji peymanê, navên hemû malperan, dem</span>
+      </li>
+      <li class="flow__node">
+        <span class="flow__name" dir="ltr">DNS</span>
+        <span class="flow__sees" data-i18n="fg_net_s4">Navê her malperê ku tu dipirsî</span>
+      </li>
+      <li class="flow__node flow__node--end">
+        <span class="flow__name" data-i18n="fg_net_n5">Servera malperê</span>
+        <span class="flow__sees" data-i18n="fg_net_s5">IP-ya te, geroka te û tiştê ku tu li wir dikî</span>
+      </li>
+    </ol>
+    <figcaption class="fg-fig__cap" data-i18n="fg_net_flow_cap">Rêya rûpelekê ji telefona te heta malperê: li bin her cihî hatiye nivîsîn ka ew çi dibîne.</figcaption>
+  </figure>
+
+  <div class="fg-kap__grid">
+    <div class="fg-card">
+      <h3 data-i18n="fg_net_h_ip">Navnîşana IP</h3>
+      <p data-i18n="fg_net_p_ip">Li ser înternetê her cîhaz xwedî navnîşanekê ye: IP. Şirketa înternetê wê dide te. Her malpera ku tu vedikî wê dibîne. Ji IP-yê mirov dikare bi texmînî bibîne tu li kîjan herêmê yî û şirketa te kîjan e.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_net_h_dns">DNS: nav dibin jimar</h3>
+      <p data-i18n="fg_net_p_dns">Tu navekî wek mînak.org dinivîsî, lê kompûter bi jimaran dixebitin. DNS navê dike navnîşana IP. Bi gelemperî cîhaza te vê pirsê ji şirketa înternetê dike. Wisa ew dizane tu kîjan malperan vedikî.</p>
+    </div>
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_net_h_https">HTTP û HTTPS</h3>
+      <p data-i18n="fg_net_p_https">Bi HTTP her tişt vekirî diçe, mîna kartpostalê: her kesê li ser rê dikare bixwîne. Bi HTTPS naverok şîfrekirî ye, mîna nameyeke di zerfê de. Lê navê malperê li ser zerfê dimîne.</p>
+      <figure class="fg-post">
+        <div class="fg-post__cards">
+          <div class="fg-letter fg-letter--open">
+            <p class="fg-letter__h" data-i18n="fg_net_card_http">HTTP: kartpostal</p>
+            <dl>
+              <div><dt data-i18n="fg_net_row_site">Malper</dt><dd dir="ltr" data-i18n="fg_net_ex_domain">mînak.org</dd></div>
+              <div><dt data-i18n="fg_net_row_page">Rûpel</dt><dd dir="ltr" data-i18n="fg_net_ex_page">/têketin</dd></div>
+              <div><dt data-i18n="fg_net_row_sifre">Şîfre</dt><dd dir="ltr">gul-1234</dd></div>
+            </dl>
+          </div>
+          <div class="fg-letter fg-letter--shut">
+            <p class="fg-letter__h" data-i18n="fg_net_card_https">HTTPS: zerf</p>
+            <dl>
+              <div><dt data-i18n="fg_net_row_site">Malper</dt><dd dir="ltr" data-i18n="fg_net_ex_domain">mînak.org</dd></div>
+              <div><dt data-i18n="fg_net_row_page">Rûpel</dt><dd><span class="fg-bar" aria-hidden="true"></span><span class="sr-only" data-i18n="fg_net_hidden">şîfrekirî</span></dd></div>
+              <div><dt data-i18n="fg_net_row_sifre">Şîfre</dt><dd><span class="fg-bar fg-bar--short" aria-hidden="true"></span><span class="sr-only" data-i18n="fg_net_hidden">şîfrekirî</span></dd></div>
+            </dl>
+          </div>
+        </div>
+        <figcaption class="fg-fig__cap" data-i18n="fg_net_post_cap">Li ser rê her kes kartpostalê dixwîne. Ji zerfê tenê navê malperê xuya dike.</figcaption>
+      </figure>
+      <p data-i18n="fg_net_p_lock">Nîşana kilîtê di gerokê de tenê dibêje ku girêdan şîfrekirî ye. Nabêje ku malper bi xwe ewle ye.</p>
+    </div>
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_net_h_meta">Metadata: tiştên li derdora peyamê</h3>
+      <p data-i18n="fg_net_p_meta">Metadata ne naverok e, lê her tiştê li derdorê ye: kî, bi kê re, kengê, ji ku, çiqas dirêj û çend caran. Ev jî gelek tiştan eşkere dike. Şîfrekirin naverokê diparêze, lê metadata pir caran dîsa xuya dike.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fg-kap fg-kap--res" id="tor" aria-labelledby="tor-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">02</p>
+    <h2 class="fg-kap__title" id="tor-h">Tor</h2>
+    <p class="fg-kap__lead" data-i18n="fg_tor_lead">Tor girêdanên te bi rêya sê serverên cuda dişîne. Wisa kes bi tena serê xwe nizane hem tu kî yî, hem tu diçî ku.</p>
+  </div>
+
+  <figure class="fg-fig">
+    <ol class="flow">
+      <li class="flow__node">
+        <span class="onion" aria-hidden="true"><span class="onion__q3"><span class="onion__q2"><span class="onion__q1"><span class="onion__core"></span></span></span></span></span>
+        <span class="flow__name" data-i18n="fg_you">Tu</span>
+        <span class="flow__sees" data-i18n="fg_tor_s_you">Sê qat şîfrekirin</span>
+      </li>
+      <li class="flow__node">
+        <span class="onion" aria-hidden="true"><span class="onion__q2"><span class="onion__q1"><span class="onion__core"></span></span></span></span>
+        <span class="flow__name" data-i18n="fg_tor_n1">Serverê 1: destpêk</span>
+        <span class="flow__sees" data-i18n="fg_tor_s1">IP-ya te dibîne, ne cihê ku tu diçî</span>
+      </li>
+      <li class="flow__node">
+        <span class="onion" aria-hidden="true"><span class="onion__q1"><span class="onion__core"></span></span></span>
+        <span class="flow__name" data-i18n="fg_tor_n2">Serverê 2: navîn</span>
+        <span class="flow__sees" data-i18n="fg_tor_s2">Tenê du serverên cîran dibîne</span>
+      </li>
+      <li class="flow__node">
+        <span class="onion" aria-hidden="true"><span class="onion__core"></span></span>
+        <span class="flow__name" data-i18n="fg_tor_n3">Serverê 3: derketin</span>
+        <span class="flow__sees" data-i18n="fg_tor_s3">Malperê dibîne, ne te</span>
+      </li>
+      <li class="flow__node flow__node--end">
+        <span class="onion onion--site" aria-hidden="true"><span class="onion__core"></span></span>
+        <span class="flow__name" data-i18n="fg_site">Malper</span>
+        <span class="flow__sees" data-i18n="fg_tor_s4">Tenê IP-ya serverê 3 dibîne</span>
+      </li>
+    </ol>
+    <figcaption class="fg-fig__cap" data-i18n="fg_tor_cap">Her server qatekê vedike. Ti server bi tena serê xwe her du aliyan nabîne.</figcaption>
+  </figure>
+
+  <div class="fg-kap__grid">
+    <div class="fg-card">
+      <h3 data-i18n="fg_tor_h_what">Tor çi ye?</h3>
+      <p data-i18n="fg_tor_p_what">Tor bernameyeke azad e û di heman demê de torek e. Bi hezaran dilxwaz li seranserê cîhanê serverên Torê dixebitînin. Gava tu bi Torê dikevî înternetê, malper navnîşana IP ya te ya rastîn nabîne.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tor_h_how">Pîvaz: sê qat</h3>
+      <p data-i18n="fg_tor_p_how1">Berî ku tiştek ji cîhaza te derkeve, Tor wî sê caran şîfre dike, mîna sê qatên pîvazê. Her server tenê qatekê vedike û pakêtê dişîne serverê din.</p>
+      <p data-i18n="fg_tor_p_how2">Serverê yekem IP-ya te dibîne, lê nizane tu diçî ku. Serverê dawî dizane tu diçî ku, lê nizane tu kî yî. Serverê navîn ji van her duyan tiştekî nizane.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tor_h_onion">Malperên .onion</h3>
+      <p data-i18n="fg_tor_p_onion">Hin malper rasterast di nav Torê de ne. Navnîşana wan bi .onion diqede. Wê demê girêdan qet ji Torê dernakeve: serverê derketinê tune ye û malper nizane tu kî yî. Cihê malperê bi xwe jî veşartî dimîne.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tor_h_get">Tor ji ku bistînî</h3>
+      <p data-i18n="fg_tor_p_get">Tor Browser tenê ji malpera fermî daxe. Ew ji bo Windows, macOS, Linux û Android heye. Li ser Androidê jî navê wê Tor Browser e. Ji bo iPhone, projeya Torê Onion Browser pêşniyar dike.</p>
+      <p class="fg-go"><a href="https://www.torproject.org/download/" target="_blank" rel="noopener noreferrer" dir="ltr">torproject.org<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </div>
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_tor_h_limits">Tor çi naparêze</h3>
+      <ul class="fg-list fg-list--no">
+        <li data-i18n="fg_tor_l1">Serverê derketinê dikare naveroka bê şîfre bixwîne. Ji ber vê yekê tenê malperên bi HTTPS an .onion bi kar bîne.</li>
+        <li data-i18n="fg_tor_l2">Ger tu bi navê xwe yê rastîn têkevî hesabekî, ew malper dizane tu kî yî. Tor vê yekê naguherîne.</li>
+        <li data-i18n="fg_tor_l3">Geroka te jî dikare te nîşan bide: tîp, mezinahiya ekranê, pêvek. Tor Browser her kesî wek hev nîşan dide. Pêvekan lê zêde neke.</li>
+        <li data-i18n="fg_tor_l4">Şirketa înternetê dibîne ku tu Torê bi kar tînî, lê nabîne tu çi dikî. Li cihên ku Tor tê astengkirin, pirên Torê (bridges) alîkarî dikin.</li>
+        <li data-i18n="fg_tor_l5">Tor hêdîtir e, ji ber ku her tişt di sê serveran re derbas dibe, pir caran li welatên cuda.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fg-kap fg-kap--zer" id="vpn" aria-labelledby="vpn-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">03</p>
+    <h2 class="fg-kap__title" id="vpn-h">VPN</h2>
+    <p class="fg-kap__lead" data-i18n="fg_vpn_lead">VPN ji telefona te heta serverekî tuneleke şîfrekirî çêdike. Ew alîkar e, lê ne wek Torê ye.</p>
+  </div>
+
+  <figure class="fg-fig">
+    <ol class="flow flow--vpn">
+      <li class="flow__node">
+        <span class="flow__name" data-i18n="fg_you">Tu</span>
+        <span class="flow__sees" data-i18n="fg_vpn_s1">Tunel ji vir dest pê dike</span>
+      </li>
+      <li class="flow__node">
+        <span class="flow__name" data-i18n="fg_isp">Şirketa înternetê</span>
+        <span class="flow__sees" data-i18n="fg_vpn_s2">Tenê tunelekê dibîne</span>
+      </li>
+      <li class="flow__node flow__node--hot">
+        <span class="flow__name" data-i18n="fg_vpn_n3">Servera VPNê</span>
+        <span class="flow__sees" data-i18n="fg_vpn_s3">Hemû tiştî dibîne: te û malperên te</span>
+      </li>
+      <li class="flow__node flow__node--end">
+        <span class="flow__name" data-i18n="fg_site">Malper</span>
+        <span class="flow__sees" data-i18n="fg_vpn_s4">IP-ya VPNê dibîne</span>
+      </li>
+    </ol>
+    <figcaption class="fg-fig__cap" data-i18n="fg_vpn_cap">Bi VPNê şirketek her du aliyan dibîne. Bi Torê ti server her du aliyan nabîne.</figcaption>
+  </figure>
+
+  <div class="fg-kap__grid">
+    <div class="fg-card">
+      <h3 data-i18n="fg_vpn_h_can">VPN çi dike</h3>
+      <ul class="fg-list fg-list--yes">
+        <li data-i18n="fg_vpn_l_can1">Tora WiFi û şirketa înternetê tenê dibînin ku tu bi serverê VPNê ve girêdayî yî. Ew nabînin tu kîjan malperan vedikî.</li>
+        <li data-i18n="fg_vpn_l_can2">Malper IP-ya serverê VPNê dibînin, ne ya te.</li>
+        <li data-i18n="fg_vpn_l_can3">Li WiFi ya giştî (qehwexane, otêl, îstasyon) kesên di heman torê de nikarin li tiştên te binêrin.</li>
+      </ul>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_vpn_h_cannot">VPN çi nake</h3>
+      <ul class="fg-list fg-list--no">
+        <li data-i18n="fg_vpn_l_no1">Şirketa VPNê her tiştê ku berê şirketa înternetê didît dibîne: IP-ya te, malperên te, dem.</li>
+        <li data-i18n="fg_vpn_l_no2">Li hember şirketa VPNê tu ne anonîm î. Tu tenê li şûna şirketa înternetê bi şirketa VPNê bawer dikî.</li>
+        <li data-i18n="fg_vpn_l_no3">„Em qeydan nagirin“ tenê sozek e. Tu nikarî kontrol bikî.</li>
+        <li data-i18n="fg_vpn_l_no4">Ger tu bi navê xwe têkevî hesabekî, an cookie û şopa gerokê te nas bikin, VPN alîkar nabe.</li>
+        <li data-i18n="fg_vpn_l_no5">Gelek sepanên VPN ên belaş bi daneyên te pere qezenc dikin.</li>
+      </ul>
+    </div>
+    <div class="fg-card fg-card--wide">
+      <div class="fg-table-wrap">
+        <table class="fg-table">
+          <caption data-i18n="fg_vpn_t_cap">VPN û Tor li ber hev</caption>
+          <thead>
+            <tr><th scope="col"><span class="sr-only" data-i18n="fg_vpn_t_q">Pirs</span></th><th scope="col">VPN</th><th scope="col">Tor</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="fg_vpn_t_r1">Kî IP-ya te dizane?</th><td data-i18n="fg_vpn_t_company">Şirketa VPNê</td><td data-i18n="fg_vpn_t_r1t">Tenê serverê yekem</td></tr>
+            <tr><th scope="row" data-i18n="fg_vpn_t_r2">Kî dibîne tu diçî ku?</th><td data-i18n="fg_vpn_t_company">Şirketa VPNê</td><td data-i18n="fg_vpn_t_r2t">Tenê serverê dawî, bê ku te nas bike</td></tr>
+            <tr><th scope="row" data-i18n="fg_vpn_t_r3">Divê tu bi kê bawer bikî?</th><td data-i18n="fg_vpn_t_r3v">Bi şirketekê</td><td data-i18n="fg_vpn_t_r3t">Bi ti serverekî bi tenê</td></tr>
+            <tr><th scope="row" data-i18n="fg_vpn_t_r4">Lez</th><td data-i18n="fg_vpn_t_r4v">Bilez</td><td data-i18n="fg_vpn_t_r4t">Hêdîtir</td></tr>
+            <tr><th scope="row" data-i18n="fg_vpn_t_r5">Biha</th><td data-i18n="fg_vpn_t_r5v">Pir caran bi pere</td><td data-i18n="fg_vpn_t_r5t">Belaş</td></tr>
+            <tr><th scope="row" data-i18n="fg_vpn_t_r6">Ji bo çi baş e?</th><td data-i18n="fg_vpn_t_r6v">WiFi ya giştî, tevahiya telefonê</td><td data-i18n="fg_vpn_t_r6t">Anonîmî, malperên astengkirî</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_vpn_h_when">Kengê kîjan?</h3>
+      <p data-i18n="fg_vpn_p_when">VPN ji bo WiFi ya giştî baş e, û gava tu naxwazî şirketa înternetê bibîne tu çi vedikî. Gava girîng e ku kes nizanibe tu kî yî û tu çi dixwînî, Torê bi kar bîne. Ji ber vê yekê Têkilî û Bêşop bi Torê dixebitin.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fg-kap fg-kap--spi" id="telefon" aria-labelledby="telefon-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">04</p>
+    <h2 class="fg-kap__title" id="telefon-h" data-i18n="fergeh_c_tel">Ewlehiya telefonê</h2>
+    <p class="fg-kap__lead" data-i18n="fg_tel_lead">Nîvê jiyana te di telefona te de ye. Bi çend gavên hêsan tu dikarî wê gelek baştir biparêzî.</p>
+  </div>
+
+  <div class="fg-kap__grid fg-kap__grid--three">
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h1">Nû bike</h3>
+      <p data-i18n="fg_tel_p1">Nûkirinên sîstemê û sepanan zû saz bike. Ew kunên ewlehiyê digirin. Telefoneke ku êdî nûkirin jê re nayên, xeterek e.</p>
+    </div>
+    <div class="fg-card fg-card--lock">
+      <h3 data-i18n="fg_tel_h2">Kilîta ekranê bi PIN</h3>
+      <p data-i18n="fg_tel_p2">Koda vekirinê ya bi kêmanî şeş jimaran an şîfreyek, ji xêzekê ewletir e. Xêz li ser ekranê şopa tiliyan dihêle û mirov dikare ji dûr ve bibîne.</p>
+      <p data-i18n="fg_tel_p2b">Şopa tiliyê û rû hêsan in, lê kesek dikare telefonê bi zorê bide ber tiliya te an rûyê te.</p>
+      <div class="fg-lock">
+        <figure class="fg-lock__item">
+          <svg class="fg-lock__pattern" viewBox="0 0 120 120" width="96" height="96" aria-hidden="true" focusable="false">
+            <polyline points="20,20 60,60 100,20 100,100 20,100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="currentColor"><circle cx="20" cy="20" r="7"/><circle cx="60" cy="20" r="7"/><circle cx="100" cy="20" r="7"/><circle cx="20" cy="60" r="7"/><circle cx="60" cy="60" r="7"/><circle cx="100" cy="60" r="7"/><circle cx="20" cy="100" r="7"/><circle cx="60" cy="100" r="7"/><circle cx="100" cy="100" r="7"/></g>
+          </svg>
+          <figcaption data-i18n="fg_tel_fig_pattern">Xêz: hêsan tê dîtin</figcaption>
+        </figure>
+        <figure class="fg-lock__item fg-lock__item--good">
+          <span class="fg-lock__pin" aria-hidden="true" dir="ltr"><span></span><span></span><span></span><span></span><span></span><span></span></span>
+          <figcaption data-i18n="fg_tel_fig_pin">PIN bi şeş jimaran: zehmettir</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h3">Destûrên sepanan</h3>
+      <p data-i18n="fg_tel_p3">Ji her sepanê bipirse: gelo bi rastî cih, mîkrofon, kamera an kontakt jê re pêwîst in? Tiştê ku ne pêwîst e, bigire. Di mîhengan de tu dikarî hemûyan bi hev re bibînî.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h4">Sepanên bi koda vekirî</h3>
+      <p data-i18n="fg_tel_p4">Sepanên azad ên ji F-Droidê kêmtir te dişopînin. Pelên APK ji malperên nenas saz neke.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h5">Kopiya ewlehiyê (backup)</h3>
+      <p data-i18n="fg_tel_p5">Wêne û belgeyên xwe bi rêkûpêk kopî bike: şîfrekirî û li cihekî din. Wisa tiştek winda nabe, ger telefon winda bibe an xera bibe.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h6">Şîfrekirin</h3>
+      <p data-i18n="fg_tel_p6">Telefonên Android ên nû û iPhone bîra xwe şîfre dikin. Lê bîr tenê bi koda vekirinê an şîfreyê bi rastî tê parastin.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h7">SIM û hejmara telefonê</h3>
+      <p data-i18n="fg_tel_p7">Li gelek welatan hejmara telefonê bi nasnameya te ve girêdayî ye. Sepanên ku hejmarê dixwazin, bi vê yekê dizanin tu kî yî. Heta ku telefon bi tora telefonê ve girêdayî be, ew tor bi texmînî dizane tu li ku yî.</p>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tel_h8">Cih (location)</h3>
+      <p data-i18n="fg_tel_p8">Cih tenê gava pêwîst e veke. Wêne pir caran cihê kişandinê di xwe de tomar dikin: berî parvekirinê wî jê bibe.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fg-kap fg-kap--kesk" id="tekili" aria-labelledby="tekili-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">05</p>
+    <h2 class="fg-kap__title" id="tekili-h">Têkilî</h2>
+    <p class="fg-kap__lead" data-i18n="fg_tk_lead">Têkilî sepana peyaman a Hevparê ye: bê hejmara telefonê, bê nasnameya bikarhêner, bi kurmancî.</p>
+  </div>
+
+  <div class="fg-kap__grid">
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_tk_h_what">Têkilî çi ye?</h3>
+      <p data-i18n="fg_tk_p_what">Têkilî li ser SimpleX Chat ava bûye û koda wê bi lîsansa AGPL-3.0 vekirî ye. Hejmara telefonê û e-name ne pêwîst in. Nasnameyeke bikarhêner jî tune ye ku kes pê te bibîne. Hemû peyam ji serî heta dawî şîfrekirî ne û tenê bi rêya Torê diçin. Sepan bi kurmancî, almanî û îngilîzî ye, ji bo Android û Linux.</p>
+    </div>
+    <div class="fg-card fg-card--wide fg-card--steps">
+      <h3 data-i18n="fg_tk_h_start">Çawa dest pê dikî</h3>
+      <ol class="fg-steps">
+        <li>
+          <h4 data-i18n="fg_tk_s1_h">Saz bike</h4>
+          <p data-i18n="fg_tk_s1_p">Têkilî ji beşa daxistinê daxe, SHA-256 bide ber hev û saz bike.</p>
+        </li>
+        <li>
+          <h4 data-i18n="fg_tk_s2_h">Profîl çêke</h4>
+          <p data-i18n="fg_tk_s2_p">Navekî hilbijêre, nasnavek jî dibe. Profîl tenê li ser telefona te ye.</p>
+        </li>
+        <li>
+          <h4 data-i18n="fg_tk_s3_h">Kontakt zêde bike</h4>
+          <p data-i18n="fg_tk_s3_p">Lînka vexwendinê çêke û bişîne, an koda QR nîşan bide da ku hevalê te wê bixwîne. Herî ewle ew e ku hûn hev bibînin û kodê li wir bixwînin.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tk_h_yes">Têkilî çi diparêze</h3>
+      <ul class="fg-list fg-list--yes">
+        <li data-i18n="fg_tk_y1">Naveroka peyaman: tenê tu û hevalê te dikarin bixwînin.</li>
+        <li data-i18n="fg_tk_y2">Kî bi kê re dinivîse: server nizanin.</li>
+        <li data-i18n="fg_tk_y3">Cihê te: bi saya Torê IP-ya te veşartî dimîne.</li>
+        <li data-i18n="fg_tk_y4">Hejmara te: qet nayê xwestin.</li>
+      </ul>
+    </div>
+    <div class="fg-card">
+      <h3 data-i18n="fg_tk_h_no">Têkilî çi naparêze</h3>
+      <ul class="fg-list fg-list--no">
+        <li data-i18n="fg_tk_n1">Telefoneke vekirî ya ku winda dibe: kî ku wê bibîne, dikare sohbetan bixwîne. Kilîta Têkilî çalak bike.</li>
+        <li data-i18n="fg_tk_n2">Wêneyên ekranê: kesê li aliyê din dikare wêneyê peyamên te bikişîne û parve bike.</li>
+        <li data-i18n="fg_tk_n3">Telefoneke bi bernameyeke xerab: ger kesekî din telefona te kontrol dike, şîfrekirin alîkar nabe.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fg-kap__go">
+    <a class="pill pill--res" href="index.html#daxistin" data-i18n="fg_go_dl">Biçe daxistinê</a>
+    <a class="pill pill--spi" href="https://github.com/hevpar/tekili" target="_blank" rel="noopener noreferrer"><span data-i18n="link_code">Koda çavkaniyê</span><span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a>
+  </p>
+</section>
+
+<section class="fg-kap fg-kap--res" id="besop" aria-labelledby="besop-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">06</p>
+    <h2 class="fg-kap__title" id="besop-h">Bêşop</h2>
+    <p class="fg-kap__lead" data-i18n="fg_bs_lead">Bêşop sîstemeke Live ye ku ji bîra USB dest pê dike. Gava tu kompûterê digirî, ti şop namîne.</p>
+  </div>
+
+  <div class="fg-kap__grid">
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_bs_h_what">Bêşop çi ye?</h3>
+      <p data-i18n="fg_bs_p_what">Bêşop li ser Tails 7.17 ava bûye. Ew bi kurmancî ye, hin beş hê bi îngilîzî ne. Têkilî tê de ye. Hemû girêdan bi rêya Torê diçin. Bêşop di bîra kompûterê (RAM) de dixebite û tiştekî li ser hard diska kompûterê nanivîse.</p>
+      <p class="fg-note" data-i18n="fg_bs_note">Bêşop ne projeyeke fermî ya Tails e. Ew guhertoyeke Tails e ku Hevparê ji bo kurmancî amade kiriye.</p>
+    </div>
+    <div class="fg-card fg-card--wide fg-card--steps">
+      <h3 data-i18n="fg_bs_h_use">Çawa bi kar tînî</h3>
+      <ol class="fg-steps">
+        <li>
+          <h4 data-i18n="fg_bs_s1_h">Bîra USB amade bike</h4>
+          <p data-i18n="fg_bs_s1_p">Îmaja Bêşopê bi bernameyeke ji bo bîrên USB li ser bîrekê ya bi kêmanî 8 GB binivîse. Her tiştê ku berê li ser wê bîrê bû, jê diçe.</p>
+        </li>
+        <li>
+          <h4 data-i18n="fg_bs_s2_h">Dest pê bike</h4>
+          <p data-i18n="fg_bs_s2_p">Kompûterê ji nû ve dest pê bike û di menûya destpêkê de bîra USB hilbijêre. Bişkoka vê menûyê li gorî kompûterê diguhere, pir caran F12, F9 an Esc e.</p>
+        </li>
+        <li>
+          <h4 data-i18n="fg_bs_s3_h">Depoya Daîmî tenê ger pêwîst be</h4>
+          <p data-i18n="fg_bs_s3_p">Gava tu Bêşopê digirî, ew her tiştî ji bîr dike. Ger tu dixwazî kontaktên Têkilî an pelan bihêlî, li ser heman bîrê Depoya Daîmî ya şîfrekirî çêke. Tenê tiştê ku bi rastî pêwîst e tê de tomar bike.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="fg-card fg-card--wide">
+      <h3 data-i18n="fg_bs_h_limits">Sînorên Bêşopê</h3>
+      <ul class="fg-list fg-list--no">
+        <li data-i18n="fg_bs_l1">Kompûtereke ku kesekî bi dizî guhertiye: Bêşop nikare cîhazeke veşartî bibîne ku tiştê tu dinivîsî tomar dike.</li>
+        <li data-i18n="fg_bs_l2">Kamera: kamerayeke di odeyê de an kesekî li pişt te dîsa jî dikare ekranê bibîne.</li>
+        <li data-i18n="fg_bs_l3">Tevgera te: ger tu bi navê xwe têkevî hesaban, an Bêşopê û hesabên xwe yên rojane tev li hev bikî, şop dimînin.</li>
+        <li data-i18n="fg_bs_l4">Bêşop tenê li ser kompûterên bi Intel an AMD (64 bit) dixebite: ne li ser Macên bi çîpa Apple, ne li ser telefonan.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fg-kap__soon" data-i18n="fg_bs_soon">Îmaja ji bo daxistinê zû tê. Heta wê demê koda çavkaniyê li ser GitHubê ye.</p>
+  <p class="fg-kap__go">
+    <a class="pill pill--porteqali" href="https://github.com/hevpar/besop" target="_blank" rel="noopener noreferrer"><span data-i18n="link_code">Koda çavkaniyê</span><span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a>
+    <a class="pill pill--spi" href="index.html#daxistin" data-i18n="fg_go_dl">Biçe daxistinê</a>
+  </p>
+</section>
+
+<section class="fg-kap fg-kap--porteqali" id="bernamesazi" aria-labelledby="bernamesazi-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">07</p>
+    <h2 class="fg-kap__title" id="bernamesazi-h" data-i18n="fergeh_c_code">Bernamesazî</h2>
+    <p class="fg-kap__lead" data-i18n="fg_code_lead">Her kes dikare belaş fêrî bernamesaziyê bibe. Ev der ji bo destpêkê baş in. Piraniya wan bi îngilîzî ne, hin jî bi zimanên din hene.</p>
+  </div>
+
+  <ul class="fg-res">
+    <li class="fg-res__item">
+      <h3 class="fg-res__name"><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer" dir="ltr">MDN Web Docs<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></h3>
+      <p data-i18n="fg_code_mdn">Ji Mozillayê: HTML, CSS û JavaScript, ji gavên pêşîn heta belgeyên berfireh.</p>
+    </li>
+    <li class="fg-res__item">
+      <h3 class="fg-res__name"><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer" dir="ltr">freeCodeCamp<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></h3>
+      <p data-i18n="fg_code_fcc">Dersên înteraktîf: tu rasterast di gerokê de kod dinivîsî û sertîfîkayan distînî.</p>
+    </li>
+    <li class="fg-res__item">
+      <h3 class="fg-res__name"><a href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer" dir="ltr">The Odin Project<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></h3>
+      <p data-i18n="fg_code_odin">Rêyeke tevahî ji bo çêkirina malperan, bi projeyên rastîn û civakeke alîkar.</p>
+    </li>
+    <li class="fg-res__item">
+      <h3 class="fg-res__name"><a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener noreferrer" dir="ltr">Python Tutorial<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></h3>
+      <p data-i18n="fg_code_py">Dersa fermî ya Pythonê: zimanekî ku ji bo destpêkê hêsan e.</p>
+    </li>
+    <li class="fg-res__item">
+      <h3 class="fg-res__name"><a href="https://git-scm.com/book" target="_blank" rel="noopener noreferrer" dir="ltr">Pro Git<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></h3>
+      <p data-i18n="fg_code_git">Pirtûka belaş li ser Gitê, bi gelek zimanan. Bi Gitê gelek kes bi hev re li ser heman kodê dixebitin.</p>
+    </li>
+    <li class="fg-res__item">
+      <h3 class="fg-res__name"><a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener noreferrer" dir="ltr">Kotlin<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></h3>
+      <p data-i18n="fg_code_kotlin">Belgeyên fermî yên Kotlinê, zimanê sepanên Androidê. Ekranên Têkilî jî bi Kotlinê hatine nivîsîn.</p>
+    </li>
+  </ul>
+
+  <div class="fg-join">
+    <h3 data-i18n="fg_code_h_join">Bi Hevparê re bixebite</h3>
+    <p data-i18n="fg_code_p_join">Ne pêwîst e tu pispor bî. Kodê bixwîne, çewtiyekê nîşanî me bide, wergerekê baştir bike an bernameyan biceribîne. Ji me re binivîse an li ser GitHubê pirsgirêkekê (issue) veke.</p>
+    <p class="fg-kap__go">
+      <a class="pill pill--porteqali" href="index.html#besdar" data-i18n="hunt_title">Em li hevalan digerin</a>
+      <a class="pill pill--spi" href="https://github.com/hevpar" target="_blank" rel="noopener noreferrer" dir="ltr">github.com/hevpar<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a>
+    </p>
+  </div>
+</section>
+
+<section class="fg-kap fg-kap--zer" id="pesniyar" aria-labelledby="pesniyar-h">
+  <div class="fg-kap__head">
+    <p class="fg-kap__no" aria-hidden="true">08</p>
+    <h2 class="fg-kap__title" id="pesniyar-h" data-i18n="fergeh_c_apps">Pêşniyar</h2>
+    <p class="fg-kap__lead" data-i18n="fg_apps_lead">Koda van sepanan vekirî ye û ew belaş in. Her yek bi hevokekê: çima.</p>
+  </div>
+
+  <ul class="fg-apps">
+    <li class="fg-app fg-app--first">
+      <p class="fg-app__tag" data-i18n="fg_app_start">Li vir dest pê bike</p>
+      <h3 class="fg-app__name" dir="ltr">F-Droid</h3>
+      <p data-i18n="fg_app_fdroid">Dikaneke sepanan ku tenê sepanên azad tê de ne. Piraniya sepanên din ên vê lîsteyê li wir hene.</p>
+      <p class="fg-go"><a href="https://f-droid.org/" target="_blank" rel="noopener noreferrer" dir="ltr">f-droid.org<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </li>
+    <li class="fg-app">
+      <h3 class="fg-app__name" dir="ltr">CoMaps</h3>
+      <p data-i18n="fg_app_comaps">Nexşe û navîgasyon bê înternet, li ser OpenStreetMap. Di sala 2025an de ji Organic Mapsê derket. Di F-Droidê de heye.</p>
+      <p class="fg-go"><a href="https://comaps.app/" target="_blank" rel="noopener noreferrer" dir="ltr">comaps.app<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </li>
+    <li class="fg-app">
+      <h3 class="fg-app__name" dir="ltr">OsmAnd</h3>
+      <p data-i18n="fg_app_osmand">Nexşeyên bê înternet bi gelek fonksiyonan, wek rêyên meşê û tomarkirina rêya GPSê. Di F-Droidê de navê wê OsmAnd~ e.</p>
+      <p class="fg-go"><a href="https://osmand.net/" target="_blank" rel="noopener noreferrer" dir="ltr">osmand.net<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </li>
+    <li class="fg-app">
+      <h3 class="fg-app__name" dir="ltr">Tor Browser</h3>
+      <p data-i18n="fg_app_tor">Bi rêya Torê li malperan bigere: malper nizanin tu kî yî. Ji bo Android û kompûteran.</p>
+      <p class="fg-go"><a href="https://www.torproject.org/download/" target="_blank" rel="noopener noreferrer" dir="ltr">torproject.org<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </li>
+    <li class="fg-app">
+      <h3 class="fg-app__name" dir="ltr">KeePassDX</h3>
+      <p data-i18n="fg_app_keepass">Hemû şîfreyên te di pelekî şîfrekirî de, li ser telefona te, bê înternet. Bi KeePassXC re li ser kompûterê jî dixebite.</p>
+      <p class="fg-go"><a href="https://www.keepassdx.com/" target="_blank" rel="noopener noreferrer" dir="ltr">keepassdx.com<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </li>
+    <li class="fg-app">
+      <h3 class="fg-app__name" dir="ltr">NewPipe</h3>
+      <p data-i18n="fg_app_newpipe">Vîdyoyan bê hesab û bê xizmetên Googleê temaşe bike. Tu dikarî dengê li paş jî guhdarî bikî.</p>
+      <p class="fg-go"><a href="https://newpipe.net/" target="_blank" rel="noopener noreferrer" dir="ltr">newpipe.net<span class="sr-only" data-i18n="fg_newtab"> (di pencereyeke nû de vedibe)</span></a></p>
+    </li>
+    <li class="fg-app fg-app--own">
+      <h3 class="fg-app__name">Têkilî</h3>
+      <p data-i18n="fg_app_tekili">Sepana peyaman a Hevparê: bê hejmara telefonê, bi rêya Torê, bi kurmancî.</p>
+      <p class="fg-go"><a href="index.html#daxistin" data-i18n="link_download">Daxe</a></p>
+    </li>
+  </ul>
+
+  <div class="fg-honest">
+    <h3 data-i18n="fg_apps_h_nav">Li ser navîgasyonê, bi rastî</h3>
+    <p data-i18n="fg_apps_p_nav">Sepaneke azad a ku wek Waze agahiyên trafîkê yên zindî nîşan dide, tune ye. CoMaps û OsmAnd bê înternet rê nîşan didin, lê qelebalixiya niha ya rê nizanin.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__mark">
+    <div class="foot__lockup" dir="ltr">
+      <img class="foot__sign" src="assets/img/hevpar-zeichen.svg" width="200" height="200" alt="" loading="lazy" decoding="async">
+      <p class="foot__name" lang="ku" dir="ltr">Hevpar</p>
+    </div>
+    <p class="foot__tag" lang="ku">Nermalava azad, ji bo her kesî.</p>
+  </div>
+  <div class="foot__grid">
+    <nav class="foot__cols" aria-label="Hevpar">
+      <div><p class="foot__h" data-i18n="ft_projects">Proje</p><ul><li><a href="index.html#tekili">Têkilî</a></li><li><a href="index.html#besop">Bêşop</a></li><li><a href="index.html#daxistin" data-i18n="dl_title">Daxistin</a></li></ul></div>
+      <div><p class="foot__h" data-i18n="ft_code">Kod</p><ul><li><a href="https://github.com/hevpar">GitHub</a></li></ul></div>
+      <div><p class="foot__h">Hevpar</p><ul><li><a href="index.html#besdar" data-i18n="ft_join">Bibe beşek</a></li></ul></div>
+      <div><p class="foot__h" data-i18n="ft_site">Malper</p><ul><li><a href="fergeh.html" lang="ku" aria-current="page">Fêrgeh</a></li><li><a href="privacy.html" data-i18n="ft_privacy">Parastina daneyan</a></li><li><a href="index.html#wene" data-i18n="ft_credits">Wêne</a></li></ul></div>
+    </nav>
+    <div class="foot__contact">
+      <p class="foot__h" data-i18n="ft_mail">E-name</p>
+      <p><a href="mailto:hevpar@protonmail.com" dir="ltr">hevpar@protonmail.com</a></p>
+      <p><a href="https://github.com/hevpar" dir="ltr">github.com/hevpar</a></p>
+    </div>
+  </div>
+  <div class="foot__last">
+    <p lang="ku">Hevpar · nermalava azad</p>
+    <a class="pill pill--spi pill--small" href="#jor-fg" data-i18n="ft_top">Jor</a>
+  </div>
+</footer>
+
+<script src="assets/hevpar.js"></script>
+</body>
+</html>
