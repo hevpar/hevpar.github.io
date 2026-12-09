@@ -122,7 +122,7 @@ hevparStrings("ku", {
   "fg_tel_p8": "Cih tenê gava pêwîst e vekin. Wêne pir caran cihê kişandinê di xwe de tomar dikin: berî parvekirinê wî jê bibin.",
   "fg_tk_lead": "Têkilî sepana peyaman a Hevparê ye: bê hejmara telefonê, bê nasnameya bikarhêner, bi kurmancî.",
   "fg_tk_h_what": "Têkilî çi ye?",
-  "fg_tk_p_what": "Têkilî li ser SimpleX Chat ava bûye û koda wê bi lîsansa AGPL-3.0 vekirî ye. Hejmara telefonê û e-name ne pêwîst in. Nasnameyeke bikarhêner jî tune ye ku kes pê we bibîne. Hemû peyam ji serî heta dawî şîfrekirî ne û tenê bi rêya Torê diçin. Sepan bi kurmancî, almanî û îngilîzî ye, ji bo Android û Linux.",
+  "fg_tk_p_what": "Koda Têkilî bi lîsansa AGPL-3.0 vekirî ye. Hejmara telefonê û e-name ne pêwîst in. Nasnameyeke bikarhêner jî tune ye ku kes pê we bibîne. Hemû peyam ji serî heta dawî şîfrekirî ne û tenê bi rêya Torê diçin. Sepan bi kurmancî, almanî û îngilîzî ye, ji bo Android û Linux.",
   "fg_tk_h_start": "Çawa dest pê dikin",
   "fg_tk_s1_h": "Saz bikin",
   "fg_tk_s1_p": "Têkilî ji beşa daxistinê daxin, SHA-256 bidin ber hev û saz bikin.",

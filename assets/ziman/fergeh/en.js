@@ -122,7 +122,7 @@ hevparStrings("en", {
   "fg_tel_p8": "Turn location on only when you need it. Photos often store where they were taken: remove that before sharing.",
   "fg_tk_lead": "Têkilî is Hevpar's messenger: no phone number, no user ID, in Kurmancî.",
   "fg_tk_h_what": "What is Têkilî?",
-  "fg_tk_p_what": "Têkilî is built on SimpleX Chat, and its code is open under the AGPL-3.0 licence. You need no phone number and no email. There is also no user ID anyone could find you by. All messages are end-to-end encrypted and travel only over Tor. The app speaks Kurmancî, German and English and runs on Android and Linux.",
+  "fg_tk_p_what": "The code of Têkilî is open under the AGPL-3.0 licence. You need no phone number and no email. There is also no user ID anyone could find you by. All messages are end-to-end encrypted and travel only over Tor. The app speaks Kurmancî, German and English and runs on Android and Linux.",
   "fg_tk_h_start": "How to start",
   "fg_tk_s1_h": "Install",
   "fg_tk_s1_p": "Download Têkilî from the download section, compare the SHA-256 checksum and install.",

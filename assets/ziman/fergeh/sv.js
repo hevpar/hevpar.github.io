@@ -122,7 +122,7 @@ hevparStrings("sv", {
   "fg_tel_p8": "Slå på plats bara när du behöver den. Foton sparar ofta var de togs: ta bort det innan du delar dem.",
   "fg_tk_lead": "Têkilî är Hevpars meddelandeapp: inget telefonnummer, inget användar-ID, på kurmanji.",
   "fg_tk_h_what": "Vad är Têkilî?",
-  "fg_tk_p_what": "Têkilî bygger på SimpleX Chat och koden är öppen under licensen AGPL-3.0. Du behöver varken telefonnummer eller e-post. Det finns inte heller något användar-ID som någon kan hitta dig via. Alla meddelanden är end-to-end-krypterade och går bara över Tor. Appen talar kurmanji, tyska och engelska och fungerar på Android och Linux.",
+  "fg_tk_p_what": "Koden för Têkilî är öppen under licensen AGPL-3.0. Du behöver varken telefonnummer eller e-post. Det finns inte heller något användar-ID som någon kan hitta dig via. Alla meddelanden är end-to-end-krypterade och går bara över Tor. Appen talar kurmanji, tyska och engelska och fungerar på Android och Linux.",
   "fg_tk_h_start": "Så här börjar du",
   "fg_tk_s1_h": "Installera",
   "fg_tk_s1_p": "Ladda ner Têkilî i nedladdningsavsnittet, jämför SHA-256-kontrollsumman och installera.",

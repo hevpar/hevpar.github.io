@@ -122,7 +122,7 @@ hevparStrings("de", {
   "fg_tel_p8": "Schalte den Standort nur ein, wenn du ihn brauchst. Fotos speichern oft den Ort der Aufnahme: Entferne ihn vor dem Teilen.",
   "fg_tk_lead": "Têkilî ist der Messenger von Hevpar: ohne Telefonnummer, ohne Benutzerkennung, auf Kurmancî.",
   "fg_tk_h_what": "Was ist Têkilî?",
-  "fg_tk_p_what": "Têkilî beruht auf SimpleX Chat, der Code ist unter der Lizenz AGPL-3.0 offen. Du brauchst weder Telefonnummer noch E-Mail. Es gibt auch keine Benutzerkennung, über die man dich finden könnte. Alle Nachrichten sind Ende-zu-Ende verschlüsselt und laufen nur über Tor. Die App gibt es auf Kurmancî, Deutsch und Englisch, für Android und Linux.",
+  "fg_tk_p_what": "Der Code von Têkilî ist unter der Lizenz AGPL-3.0 offen. Du brauchst weder Telefonnummer noch E-Mail. Es gibt auch keine Benutzerkennung, über die man dich finden könnte. Alle Nachrichten sind Ende-zu-Ende verschlüsselt und laufen nur über Tor. Die App gibt es auf Kurmancî, Deutsch und Englisch, für Android und Linux.",
   "fg_tk_h_start": "So fängst du an",
   "fg_tk_s1_h": "Installieren",
   "fg_tk_s1_p": "Lade Têkilî im Download-Bereich herunter, vergleiche die SHA-256-Prüfsumme und installiere.",

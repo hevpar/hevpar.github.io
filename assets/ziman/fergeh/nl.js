@@ -122,7 +122,7 @@ hevparStrings("nl", {
   "fg_tel_p8": "Zet locatie alleen aan als je het nodig hebt. Foto’s slaan vaak op waar ze genomen zijn: haal dat weg voordat je ze deelt.",
   "fg_tk_lead": "Têkilî is de berichtenapp van Hevpar: geen telefoonnummer, geen gebruikers-ID, in het Kurmancî.",
   "fg_tk_h_what": "Wat is Têkilî?",
-  "fg_tk_p_what": "Têkilî is gebouwd op SimpleX Chat en de code is open onder de AGPL-3.0-licentie. Je hebt geen telefoonnummer en geen e-mail nodig. Er is ook geen gebruikers-ID waarmee iemand je kan vinden. Alle berichten zijn end-to-end versleuteld en gaan alleen via Tor. De app spreekt Kurmancî, Duits en Engels en draait op Android en Linux.",
+  "fg_tk_p_what": "De code van Têkilî is open onder de AGPL-3.0-licentie. Je hebt geen telefoonnummer en geen e-mail nodig. Er is ook geen gebruikers-ID waarmee iemand je kan vinden. Alle berichten zijn end-to-end versleuteld en gaan alleen via Tor. De app spreekt Kurmancî, Duits en Engels en draait op Android en Linux.",
   "fg_tk_h_start": "Zo begin je",
   "fg_tk_s1_h": "Installeren",
   "fg_tk_s1_p": "Download Têkilî bij de downloads, vergelijk de SHA-256-controlesom en installeer.",

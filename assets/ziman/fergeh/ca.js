@@ -122,7 +122,7 @@ hevparStrings("ca", {
   "fg_tel_p8": "Activa la ubicació només quan la necessitis. Sovint les fotos guarden on s’han fet: treu-ho abans de compartir-les.",
   "fg_tk_lead": "Têkilî és el missatger de Hevpar: sense número de telèfon, sense ID d’usuari, en kurmanji.",
   "fg_tk_h_what": "Què és Têkilî?",
-  "fg_tk_p_what": "Têkilî està construït sobre SimpleX Chat i el seu codi és obert amb la llicència AGPL-3.0. No cal número de telèfon ni correu electrònic. Tampoc no hi ha cap ID d’usuari amb què et puguin trobar. Tots els missatges van xifrats d’extrem a extrem i només passen per Tor. L’aplicació parla kurmanji, alemany i anglès i funciona a Android i Linux.",
+  "fg_tk_p_what": "El codi de Têkilî és obert amb la llicència AGPL-3.0. No cal número de telèfon ni correu electrònic. Tampoc no hi ha cap ID d’usuari amb què et puguin trobar. Tots els missatges van xifrats d’extrem a extrem i només passen per Tor. L’aplicació parla kurmanji, alemany i anglès i funciona a Android i Linux.",
   "fg_tk_h_start": "Com començar",
   "fg_tk_s1_h": "Instal·la",
   "fg_tk_s1_p": "Baixa Têkilî de la secció de baixades, compara la suma de verificació SHA-256 i instal·la.",
