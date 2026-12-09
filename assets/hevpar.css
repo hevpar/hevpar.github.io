@@ -629,6 +629,7 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 .coin__name { grid-column: 1 / -1; font-size: var(--step-h3); letter-spacing: -0.02em; }
 .coin__addr { font-size: 0.875rem; word-break: break-all; }
 .coin__qr { grid-column: 1 / -1; width: 160px; height: 160px; background: #FFFFFF; border-radius: 12px; padding: 8px; }
+.coin__note { grid-column: 1 / -1; order: 9; font-size: 0.9375rem; margin: 0; }
 .coin__go, .coin__copy { justify-self: start; }
 .is-placeholder { background: var(--sun); color: var(--ink); padding: 2px 8px; border-radius: 8px; font-weight: 700; width: fit-content; }
 .direct { margin: clamp(28px, 4vw, 48px) var(--gut) 0; padding-inline: var(--in); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; font-weight: 700; }
