@@ -320,5 +320,15 @@ hevparStrings("ku", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "Gava hûn li ser tevnên civakî dinivîsin, vê hashtagê bi kar bînin.",
   "ala_hash_btn": "Hashtagê kopî bikin",
-  "ala_priv": "Ev rûpel tiştekî nahejmêre, kesî naşopîne û ji servereke biyanî tiştekî bar nake. Hevpar tu nameyan naşîne."
+  "ala_priv": "Ev rûpel tiştekî nahejmêre, kesî naşopîne û ji servereke biyanî tiştekî bar nake. Hevpar tu nameyan naşîne.",
+  "ala_f1_n": "Ala Kurdistanê",
+  "ala_f1_s": "Sor, spî û kesk, bi roj",
+  "ala_f2_n": "Ala sê rengan",
+  "ala_f2_s": "Zer, sor û kesk",
+  "ala_f3_n": "Ala Komara Mehabadê",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Sê xetên fireh: zer, sor û kesk",
+  "ala_f3_alt": "Ala Komara Mehabadê: sor, spî û kesk bi nîşaneyeke navendî",
+  "ala_more_h": "Ya duyem û ya sêyem",
+  "ala_more_p": "Tenê ala Kurdistanê îro rêyeke Unicode ya derbasdar heye (iqkr). Ji bo her du yên din kod tune: ne ISO û ne jî Unicode wan nas nake. Ji ber vê Têkilî wê wan wek emojiyên xwe nîşan bide; ev niha tê çêkirin û hê neweşiyaye. Kampanya dixwaze her sê alayan xuya bike."
 });

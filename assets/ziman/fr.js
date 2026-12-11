@@ -320,5 +320,15 @@ hevparStrings("fr", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "Si vous en parlez sur les réseaux sociaux, utilisez ce hashtag.",
   "ala_hash_btn": "Copier le hashtag",
-  "ala_priv": "Cette page ne compte rien, ne suit personne et ne charge rien depuis d’autres serveurs. Hevpar n’envoie aucune lettre."
+  "ala_priv": "Cette page ne compte rien, ne suit personne et ne charge rien depuis d’autres serveurs. Hevpar n’envoie aucune lettre.",
+  "ala_f1_n": "Drapeau du Kurdistan",
+  "ala_f1_s": "Rouge, blanc et vert, avec soleil",
+  "ala_f2_n": "Tricolore",
+  "ala_f2_s": "Jaune, rouge et vert",
+  "ala_f3_n": "Drapeau de la République de Mahabad",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Trois larges bandes : jaune, rouge et vert",
+  "ala_f3_alt": "Drapeau de la République de Mahabad : rouge, blanc et vert avec un emblème au centre",
+  "ala_more_h": "Et les deux autres ?",
+  "ala_more_p": "Seul le drapeau du Kurdistan a aujourd’hui une voie Unicode valide (iqkr). Pour les deux autres, il n’existe aucun code : ni l’ISO ni Unicode ne les connaissent. Têkilî doit donc les afficher comme ses propres emoji ; c’est en cours de construction et pas encore publié. La campagne veut rendre les trois visibles."
 });

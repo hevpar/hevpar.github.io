@@ -320,5 +320,15 @@ hevparStrings("sv", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "Skriver du om det i sociala nätverk, använd den här hashtaggen.",
   "ala_hash_btn": "Kopiera hashtaggen",
-  "ala_priv": "Den här sidan räknar ingenting, följer ingen och laddar ingenting från andra servrar. Hevpar skickar inga brev."
+  "ala_priv": "Den här sidan räknar ingenting, följer ingen och laddar ingenting från andra servrar. Hevpar skickar inga brev.",
+  "ala_f1_n": "Kurdistans flagga",
+  "ala_f1_s": "Röd, vit och grön, med sol",
+  "ala_f2_n": "Trikolor",
+  "ala_f2_s": "Gul, röd och grön",
+  "ala_f3_n": "Republiken Mahabads flagga",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Tre breda ränder: gul, röd och grön",
+  "ala_f3_alt": "Republiken Mahabads flagga: röd, vit och grön med ett emblem i mitten",
+  "ala_more_h": "Och de andra två?",
+  "ala_more_p": "Bara Kurdistans flagga har i dag en giltig Unicode-väg (iqkr). För de andra två finns ingen kod: varken ISO eller Unicode känner till dem. Därför ska Têkilî visa dem som egna emojis; det byggs just nu och har inte släppts. Kampanjen vill göra alla tre synliga."
 });

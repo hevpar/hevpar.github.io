@@ -320,5 +320,15 @@ hevparStrings("nl", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "Schrijf je erover op sociale netwerken, gebruik dan deze hashtag.",
   "ala_hash_btn": "Hashtag kopiëren",
-  "ala_priv": "Deze pagina telt niets, volgt niemand en laadt niets van andere servers. Hevpar verstuurt geen brieven."
+  "ala_priv": "Deze pagina telt niets, volgt niemand en laadt niets van andere servers. Hevpar verstuurt geen brieven.",
+  "ala_f1_n": "Vlag van Koerdistan",
+  "ala_f1_s": "Rood, wit en groen, met zon",
+  "ala_f2_n": "Driekleur",
+  "ala_f2_s": "Geel, rood en groen",
+  "ala_f3_n": "Vlag van de Republiek Mahabad",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Drie brede banen: geel, rood en groen",
+  "ala_f3_alt": "Vlag van de Republiek Mahabad: rood, wit en groen met een embleem in het midden",
+  "ala_more_h": "En de andere twee?",
+  "ala_more_p": "Alleen de vlag van Koerdistan heeft vandaag een geldige Unicode-weg (iqkr). Voor de andere twee bestaat geen code: noch ISO noch Unicode kent ze. Têkilî moet ze daarom als eigen emoji tonen; dat wordt nu gebouwd en is nog niet uitgebracht. De campagne wil alle drie zichtbaar maken."
 });

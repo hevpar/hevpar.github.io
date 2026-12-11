@@ -320,5 +320,15 @@ hevparStrings("de", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "Schreibst du in sozialen Netzwerken darüber, nimm diesen Hashtag.",
   "ala_hash_btn": "Hashtag kopieren",
-  "ala_priv": "Diese Seite zählt nichts, verfolgt niemanden und lädt nichts von fremden Servern. Hevpar schickt keine Briefe ab."
+  "ala_priv": "Diese Seite zählt nichts, verfolgt niemanden und lädt nichts von fremden Servern. Hevpar schickt keine Briefe ab.",
+  "ala_f1_n": "Fahne Kurdistans",
+  "ala_f1_s": "Rot, weiß und grün, mit Sonne",
+  "ala_f2_n": "Dreifarbe",
+  "ala_f2_s": "Gelb, rot und grün",
+  "ala_f3_n": "Fahne der Republik Mahabad",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Drei breite Streifen: gelb, rot und grün",
+  "ala_f3_alt": "Fahne der Republik Mahabad: rot, weiß und grün mit einem Zeichen in der Mitte",
+  "ala_more_h": "Und die anderen beiden?",
+  "ala_more_p": "Nur die Fahne Kurdistans hat heute einen gültigen Unicode-Weg (iqkr). Für die beiden anderen gibt es keinen Code: Weder ISO noch Unicode kennen sie. Têkilî soll sie deshalb als eigene Emoji zeigen; das wird gerade gebaut und ist noch nicht erschienen. Die Kampagne will alle drei sichtbar machen."
 });

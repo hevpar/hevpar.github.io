@@ -320,5 +320,15 @@ hevparStrings("ca", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "Si en parles a les xarxes socials, fes servir aquest hashtag.",
   "ala_hash_btn": "Copia el hashtag",
-  "ala_priv": "Aquesta pàgina no compta res, no segueix ningú i no carrega res d’altres servidors. Hevpar no envia cap carta."
+  "ala_priv": "Aquesta pàgina no compta res, no segueix ningú i no carrega res d’altres servidors. Hevpar no envia cap carta.",
+  "ala_f1_n": "Bandera del Kurdistan",
+  "ala_f1_s": "Vermella, blanca i verda, amb sol",
+  "ala_f2_n": "Tricolor",
+  "ala_f2_s": "Groga, vermella i verda",
+  "ala_f3_n": "Bandera de la República de Mahabad",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Tres franges amples: groga, vermella i verda",
+  "ala_f3_alt": "Bandera de la República de Mahabad: vermella, blanca i verda amb un emblema al centre",
+  "ala_more_h": "I les altres dues?",
+  "ala_more_p": "Només la bandera del Kurdistan té avui una via Unicode vàlida (iqkr). Per a les altres dues no hi ha cap codi: ni ISO ni Unicode les coneixen. Per això Têkilî les ha de mostrar com a emojis propis; ara s’està construint i encara no s’ha publicat. La campanya vol fer visibles les tres."
 });

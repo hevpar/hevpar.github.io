@@ -320,5 +320,15 @@ hevparStrings("en", {
   "ala_hash_h": "Hashtag",
   "ala_hash_lead": "If you write about it on social networks, use this hashtag.",
   "ala_hash_btn": "Copy the hashtag",
-  "ala_priv": "This page counts nothing, follows nobody and loads nothing from other servers. Hevpar does not send any letters."
+  "ala_priv": "This page counts nothing, follows nobody and loads nothing from other servers. Hevpar does not send any letters.",
+  "ala_f1_n": "Flag of Kurdistan",
+  "ala_f1_s": "Red, white and green, with sun",
+  "ala_f2_n": "Tricolour",
+  "ala_f2_s": "Yellow, red and green",
+  "ala_f3_n": "Flag of the Republic of Mahabad",
+  "ala_f3_s": "1946",
+  "ala_f2_alt": "Three wide stripes: yellow, red and green",
+  "ala_f3_alt": "Flag of the Republic of Mahabad: red, white and green with an emblem in the centre",
+  "ala_more_h": "And the other two?",
+  "ala_more_p": "Only the flag of Kurdistan has a valid Unicode path today (iqkr). For the other two there is no code: neither ISO nor Unicode lists them. So Têkilî is meant to show them as its own emoji; this is being built right now and has not been released. The campaign wants to make all three visible."
 });
