@@ -2,24 +2,24 @@
   "tekili": {
     "name": "Têkilî",
     "version": "7.1.3",
-    "build": 39507,
+    "build": 39508,
     "date": "2026-12-11",
     "page": "https://github.com/hevpar/tekili",
     "signer_sha256": "74dc750783b6fb8d3a3025b1fb60fd398a1c51304fdfb9a3a7b4720329b11c4c",
     "files": [
       {
         "abi": "arm64",
-        "file": "Tekili-7.1.3-39507-arm64.apk",
+        "file": "Tekili-7.1.3-39508-arm64.apk",
         "bytes": 87763078,
-        "sha256": "4d5c279d232f107f59cd1abd4e941e87b64ea9249fd5c311678be139edf03599",
-        "url": "dl/Tekili-7.1.3-39507-arm64.apk"
+        "sha256": "025527719fc0bbb0f82315014f8815df5af9de198290052894d59a81c4830e56",
+        "url": "dl/Tekili-7.1.3-39508-arm64.apk"
       },
       {
         "abi": "armv7a",
-        "file": "Tekili-7.1.3-39507-armv7a.apk",
+        "file": "Tekili-7.1.3-39508-armv7a.apk",
         "bytes": 95508630,
-        "sha256": "528f203933f1c5a7321e5971227677971d22bfcb1b40228193e2ecae2b149499",
-        "url": "dl/Tekili-7.1.3-39507-armv7a.apk"
+        "sha256": "9d3dcaf0c76413aa09e8924c354357a818b24bdd290f5ce1f405733e0f7e7e7c",
+        "url": "dl/Tekili-7.1.3-39508-armv7a.apk"
       }
     ]
   },
