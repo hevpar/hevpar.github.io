@@ -38,7 +38,7 @@ hevparStrings("ku", {
   "te_link": "Projeya xwe parve bikin",
   "sc_p1": "Di Têkilî de Bêtêl wek bêtêleke rastîn dixebite: bişkoka mezin bigirin, biaxivin û berdin. Peyama dengî yekser diçe. Niha bişkoka dengê ya telefonê jî heman tiştî dike.",
   "sc_p2": "Têkilî bi zanebûn bangan nake. Bang dê ji derveyî Torê biçe û navnîşana we nîşanî yên din bide. Bêtêl her tim bi rêya Torê diçe, ji ber vê yekê cihê we veşartî dimîne. Her peyamek herî zêde 60 çirke ye.",
-  "sc_alt": "Têkilî: Heval dixwaze bi bêtêlê bi we re biaxive. Bişkoka zer a mezin di nîvê ekranê de ye.",
+  "sc_alt": "Têkilî: Dara dixwaze bi bêtêlê bi we re biaxive. Bişkoka zer a mezin di nîvê ekranê de ye.",
   "trust_title": "Bawer nekin, kontrol bikin",
   "trust_lead": "Em tiştekî soz nadin ku hûn nikarin bi xwe kontrol bikin.",
   "trust_h1": "Bingeh",

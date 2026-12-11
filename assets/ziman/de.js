@@ -38,7 +38,7 @@ hevparStrings("de", {
   "te_link": "Projekt teilen",
   "sc_p1": "In Têkilî arbeitet Bêtêl wie ein echtes Funkgerät: großen Knopf halten, sprechen, loslassen. Die Sprachnachricht geht sofort raus. Neu geht das auch mit der Lautstärketaste des Telefons.",
   "sc_p2": "Anrufe gibt es in Têkilî mit Absicht nicht. Ein Anruf liefe am Tor vorbei und würde deine Adresse verraten. Bêtêl geht immer über Tor, deshalb bleibt verborgen, wo du bist. Jeder Funkspruch dauert höchstens 60 Sekunden.",
-  "sc_alt": "Têkilî: Heval möchte über Bêtêl mit dir sprechen. Der große gelbe Knopf liegt in der Mitte.",
+  "sc_alt": "Têkilî: Dara möchte über Bêtêl mit dir sprechen. Der große gelbe Knopf liegt in der Mitte.",
   "trust_title": "Nicht glauben, prüfen",
   "trust_lead": "Wir versprechen nichts, was du nicht selbst nachprüfen kannst.",
   "trust_h1": "Grundlage",

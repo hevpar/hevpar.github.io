@@ -38,7 +38,7 @@ hevparStrings("fr", {
   "te_link": "Partager ton projet",
   "sc_p1": "Dans Têkilî, Bêtêl fonctionne comme un vrai talkie-walkie : tu tiens le gros bouton, tu parles, tu relâches. Le message vocal part aussitôt. Désormais, la touche de volume du téléphone fait la même chose.",
   "sc_p2": "Têkilî ne fait pas d’appels, et c’est voulu. Un appel contournerait Tor et révélerait ton adresse. Bêtêl passe toujours par Tor : l’endroit où tu te trouves reste caché. Chaque message dure au maximum 60 secondes.",
-  "sc_alt": "Têkilî : Heval veut te parler par Bêtêl. Le gros bouton jaune est au milieu.",
+  "sc_alt": "Têkilî : Dara veut te parler par Bêtêl. Le gros bouton jaune est au milieu.",
   "trust_title": "Ne crois pas, vérifie",
   "trust_lead": "Nous ne promettons rien que tu ne puisses vérifier toi-même.",
   "trust_h1": "Base",

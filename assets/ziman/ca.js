@@ -38,7 +38,7 @@ hevparStrings("ca", {
   "te_link": "Comparteix el teu projecte",
   "sc_p1": "A Têkilî, Bêtêl funciona com un walkie-talkie de debò: mantens premut el botó gran, parles i deixes anar. El missatge de veu surt de seguida. Ara la tecla de volum del mòbil també ho fa.",
   "sc_p2": "Têkilî no fa trucades, i és expressament. Una trucada passaria per fora de Tor i revelaria la teva adreça. Bêtêl sempre va per Tor, així que on ets queda amagat. Cada missatge dura com a màxim 60 segons.",
-  "sc_alt": "Têkilî: Heval vol parlar amb tu per Bêtêl. El botó groc gran és al mig.",
+  "sc_alt": "Têkilî: Dara vol parlar amb tu per Bêtêl. El botó groc gran és al mig.",
   "trust_title": "No t’ho creguis, comprova-ho",
   "trust_lead": "No prometem res que no puguis comprovar tu mateix.",
   "trust_h1": "Base",

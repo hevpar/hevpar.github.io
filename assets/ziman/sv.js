@@ -38,7 +38,7 @@ hevparStrings("sv", {
   "te_link": "Dela ditt projekt",
   "sc_p1": "I Têkilî fungerar Bêtêl som en riktig walkie-talkie: håll in den stora knappen, prata, släpp. Röstmeddelandet går iväg direkt. Nu gör telefonens volymknapp samma sak.",
   "sc_p2": "Têkilî har medvetet inga samtal. Ett samtal skulle gå förbi Tor och avslöja din adress. Bêtêl går alltid via Tor, så var du är förblir dolt. Varje meddelande är högst 60 sekunder.",
-  "sc_alt": "Têkilî: Heval vill prata med dig via Bêtêl. Den stora gula knappen sitter i mitten.",
+  "sc_alt": "Têkilî: Dara vill prata med dig via Bêtêl. Den stora gula knappen sitter i mitten.",
   "trust_title": "Lita inte, kontrollera",
   "trust_lead": "Vi lovar inget som du inte själv kan kontrollera.",
   "trust_h1": "Grund",

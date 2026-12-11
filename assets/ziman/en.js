@@ -38,7 +38,7 @@ hevparStrings("en", {
   "te_link": "Share your project",
   "sc_p1": "In Têkilî, Bêtêl works like a real walkie-talkie: hold the big button, speak, let go. The voice message goes out at once. Now the phone’s volume key does the same.",
   "sc_p2": "Têkilî has no calls, on purpose. A call would bypass Tor and give away your address. Bêtêl always goes through Tor, so where you are stays hidden. Each message lasts at most 60 seconds.",
-  "sc_alt": "Têkilî: Heval wants to talk to you over Bêtêl. The big yellow button sits in the middle.",
+  "sc_alt": "Têkilî: Dara wants to talk to you over Bêtêl. The big yellow button sits in the middle.",
   "trust_title": "Don’t trust, verify",
   "trust_lead": "We promise nothing you cannot check for yourself.",
   "trust_h1": "Foundation",

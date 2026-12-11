@@ -38,7 +38,7 @@ hevparStrings("nl", {
   "te_link": "Deel je project",
   "sc_p1": "In Têkilî werkt Bêtêl als een echte portofoon: grote knop vasthouden, praten, loslaten. Het spraakbericht gaat meteen weg. Nu kan dat ook met de volumeknop van de telefoon.",
   "sc_p2": "Têkilî heeft met opzet geen bellen. Een gesprek zou buiten Tor om gaan en je adres verraden. Bêtêl gaat altijd via Tor, zodat verborgen blijft waar je bent. Elk bericht duurt hoogstens 60 seconden.",
-  "sc_alt": "Têkilî: Heval wil via Bêtêl met je praten. De grote gele knop zit in het midden.",
+  "sc_alt": "Têkilî: Dara wil via Bêtêl met je praten. De grote gele knop zit in het midden.",
   "trust_title": "Niet geloven, controleren",
   "trust_lead": "We beloven niets wat je niet zelf kunt nagaan.",
   "trust_h1": "Basis",
