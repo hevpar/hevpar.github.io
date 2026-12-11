@@ -234,7 +234,7 @@ hevparStrings("sv", {
   "py_h3": "Dokument och tabeller",
   "py_p3": "Peyv öppnar och sparar Word-dokument (DOCX) och gör PDF-filer. Med HEJMAR gör du tabeller (XLSX), och i biblioteket läser du böcker.",
   "py_dev_h": "Huvudutvecklare",
-  "py_dev_p": "Ett program från Hevpar. Utvecklat av Merg och publicerat genom Hevpar.",
+  "py_dev_p": "Ett program från Hevpar. Utvecklat av Merg, en utvecklare hos Hevpar.",
   "tk_dev_p": "Ett program från Hevpar. Utvecklat och publicerat av Senar Zagros.",
   "bs_dev_p": "Ett program från Hevpar. Utvecklat och publicerat av Senar Zagros.",
   "db_founder": "Senar Zagros, en ung kommunalist, har utformat, grundat och byggt upp Hevpar. Med honom arbetar fler, som Merg. Den som vill delta i detta kommunalistiska arbete är välkommen: du kan vidareutveckla våra program eller publicera ett eget program genom Hevpar.",

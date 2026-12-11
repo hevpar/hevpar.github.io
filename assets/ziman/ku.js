@@ -234,7 +234,7 @@ hevparStrings("ku", {
   "py_h3": "Belge û tablo",
   "py_p3": "Peyv belgeyên Word (DOCX) vedike û tomar dike û PDF çêdike. Bi HEJMAR re hûn dikarin tabloyan (XLSX) amade bikin û di pirtûkxaneyê de pirtûkan bixwînin.",
   "py_dev_h": "Pêşdebirê sereke",
-  "py_dev_p": "Bernameyeke Hevparê. Merg ew pêş xist û bi rêya Hevparê belav dike.",
+  "py_dev_p": "Bernameyeke Hevparê. Merg, pêşdebirekî Hevparê, ew pêş xist.",
   "tk_dev_p": "Bernameyeke Hevparê. Senar Zagros ew pêş xist û belav kir.",
   "bs_dev_p": "Bernameyeke Hevparê. Senar Zagros ew pêş xist û belav kir.",
   "db_founder": "Senar Zagros, ciwanekî komûnalîst, Hevpar sêwirand, damezrand û ava kir. Bi wî re hinekên din jî dixebitin, wek Merg. Kî dixwaze beşdarî vê xebata komûnalîst bibe, derî jê re vekirî ye: hûn dikarin bernameyên me pêş bixin an bernameya xwe bi rêya Hevparê belav bikin.",

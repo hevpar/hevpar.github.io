@@ -234,7 +234,7 @@ hevparStrings("ca", {
   "py_h3": "Documents i taules",
   "py_p3": "Peyv obre i desa documents de Word (DOCX) i crea PDF. Amb HEJMAR fas taules (XLSX), i a la biblioteca llegeixes llibres.",
   "py_dev_h": "Desenvolupador principal",
-  "py_dev_p": "Un programa de Hevpar. Desenvolupat per Merg i publicat a través de Hevpar.",
+  "py_dev_p": "Un programa de Hevpar. Desenvolupat per Merg, un desenvolupador de Hevpar.",
   "tk_dev_p": "Un programa de Hevpar. Desenvolupat i publicat per Senar Zagros.",
   "bs_dev_p": "Un programa de Hevpar. Desenvolupat i publicat per Senar Zagros.",
   "db_founder": "Senar Zagros, un jove comunalista, va dissenyar, fundar i construir Hevpar. Amb ell hi treballen altres persones, com Merg. Qui vulgui participar en aquesta feina comunalista hi és benvingut: pots millorar els nostres programes o publicar un programa propi a través de Hevpar.",
