@@ -21,7 +21,15 @@
     "sha256": "d2cf76755c24f0902adc17782d984207866ddea6d9af88271d40ae4a444e18f8",
     "url": "dl/Tekili-7.1.3-39510-armv7a.apk"
    }
-  ]
+  ],
+  "linux": {
+   "file": "Tekili-7.1.3-linux-amd64.deb",
+   "version": "7.1.3",
+   "bytes": 314059794,
+   "sha256": "b3eee6ead70cd744e73e518699b7ddb060a413ac31eeffbf37737203509a4c2a",
+   "url": "https://github.com/hevpar/tekili/releases/download/tekili-7.1.3-linux/Tekili-7.1.3-linux-amd64.deb",
+   "page": "https://github.com/hevpar/tekili/releases/tag/tekili-7.1.3-linux"
+  }
  },
  "besop": {
   "name": "Bêşop",
@@ -38,6 +46,15 @@
   "name": "Peyv",
   "version": "0.10.4",
   "page": "https://github.com/hevpar/peyv/releases/tag/peyv-0.10.4",
+  "android": {
+   "file": "Peyv-1.0.0.apk",
+   "version": "1.0.0",
+   "build": 1,
+   "bytes": 8237591,
+   "sha256": "c248aaf6dd84f977667a89301ad4ccfbc5fdad67f2ec3357ace7415f7d75fe78",
+   "url": "dl/Peyv-1.0.0.apk",
+   "signer_sha256": "20e350a0f23d22aae61333bec41e32e594d28019c376e5402d64430b34113b41"
+  },
   "linux": {
    "file": "peyv_0.10.4-1_amd64.deb",
    "version": "0.10.4",
