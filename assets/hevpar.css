@@ -1035,3 +1035,23 @@ html[dir="rtl"] [data-en]:not(li) { text-align: end; }
 @media (max-width: 380px) {
   .bar__word { display: none; }
 }
+.ala__sec { margin: var(--sec) var(--gut) 0; display: grid; gap: clamp(16px, 2vw, 24px); }
+.ala__sec > .sec__title { padding-inline: var(--in); }
+.ala__lead, .ala__note, .ala__priv { padding-inline: var(--in); max-width: 62ch; font-size: var(--step-lead); line-height: 1.4; font-weight: 700; }
+.ala__note, .ala__priv { font-size: var(--step-small); font-weight: 400; color: var(--muted); }
+.ala__card { background: var(--surface); border-radius: var(--r); padding: clamp(22px, 3vw, 36px); display: grid; gap: 16px; justify-items: start; }
+.ala__prose { max-width: 78ch; line-height: 1.55; }
+.ala__pic img { aspect-ratio: 3 / 2; object-fit: cover; box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35); }
+.ala__seq { display: grid; gap: 6px; max-width: 100%; }
+.ala__seq dt { font-size: var(--step-small); font-weight: 700; color: var(--muted); }
+.ala__seq code, .ala__hash code { display: inline-block; max-width: 100%; padding: 10px 14px; border-radius: 12px; background: var(--bg); font-size: 0.9375rem; overflow-wrap: anywhere; }
+.ala__vend { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: var(--gutter); }
+.ala__v { background: var(--surface); border-radius: var(--r); padding: clamp(18px, 2.4vw, 28px); display: grid; gap: 14px; align-content: space-between; justify-items: start; }
+.ala__vname { font-size: var(--step-h3); letter-spacing: -0.02em; line-height: 1.1; }
+.ala__briefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: var(--gutter); align-items: stretch; }
+.ala__brief { background: var(--surface); border-radius: var(--r); padding: clamp(18px, 2.4vw, 28px); display: grid; gap: 14px; align-content: start; justify-items: start; min-width: 0; }
+.ala__bname { font-size: var(--step-h3); letter-spacing: -0.02em; }
+.ala__text { width: 100%; overflow-x: auto; padding: 14px 16px; border-radius: 12px; background: var(--bg); font-family: inherit; font-size: 0.9375rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .ala__card .pill, .ala__brief .pill, .ala__v .pill { width: 100%; white-space: normal; text-align: center; }
+}
