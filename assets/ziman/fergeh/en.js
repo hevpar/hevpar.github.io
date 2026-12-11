@@ -155,7 +155,7 @@ hevparStrings("en", {
   "fg_bs_l2": "Cameras: a camera in the room, or someone behind you, can still see the screen.",
   "fg_bs_l3": "Your behaviour: if you log in with your name or mix Bêşop with your everyday accounts, you leave traces.",
   "fg_bs_l4": "Bêşop runs only on computers with an Intel or AMD processor (64-bit), not on Macs with Apple chips and not on phones.",
-  "fg_bs_soon": "The image for download is coming soon. Until then, the source code is on GitHub.",
+  "fg_bs_soon": "The image for the USB stick is now on GitHub. The download page has all the steps.",
   "fg_code_lead": "Anyone can learn to code, for free. These are good places to start. Most are in English, some are available in other languages too.",
   "fg_code_mdn": "From Mozilla: HTML, CSS and JavaScript, from first steps to full reference.",
   "fg_code_fcc": "Interactive courses: you write code right in the browser and earn certificates.",

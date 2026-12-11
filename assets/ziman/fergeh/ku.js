@@ -155,7 +155,7 @@ hevparStrings("ku", {
   "fg_bs_l2": "Kamera: kamerayeke di odeyê de an kesekî li pişt we dîsa jî dikare ekranê bibîne.",
   "fg_bs_l3": "Tevgera we: ger hûn bi navê xwe têkevin hesaban, an Bêşopê û hesabên xwe yên rojane tev li hev bikin, şop dimînin.",
   "fg_bs_l4": "Bêşop tenê li ser kompûterên bi Intel an AMD (64 bit) dixebite: ne li ser Macên bi çîpa Apple, ne li ser telefonan.",
-  "fg_bs_soon": "Îmaja ji bo daxistinê zû tê. Heta wê demê koda çavkaniyê li ser GitHubê ye.",
+  "fg_bs_soon": "Wêneya ji bo bîra USB niha li ser GitHubê ye. Li rûpela daxistinê hemû gav hene.",
   "fg_code_lead": "Her kes dikare belaş fêrî bernamesaziyê bibe. Ev der ji bo destpêkê baş in. Piraniya wan bi îngilîzî ne, hin jî bi zimanên din hene.",
   "fg_code_mdn": "Ji Mozillayê: HTML, CSS û JavaScript, ji gavên pêşîn heta belgeyên berfireh.",
   "fg_code_fcc": "Dersên înteraktîf: hûn rasterast di gerokê de kod dinivîsin û sertîfîkayan distînin.",

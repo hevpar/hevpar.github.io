@@ -515,6 +515,7 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 .pkg { border-radius: var(--r); padding: clamp(22px, 3vw, 36px); background: var(--surface); --soft: var(--bg); --soft-hover: var(--surface-2); }
 .pkg--tekili { grid-column: 1 / 8; grid-row: 1 / span 3; }
 .pkg--besop { grid-column: 8 / 13; grid-row: 3; display: grid; gap: 16px; }
+.pkg--peyv { grid-column: 1 / 8; grid-row: 4; }
 .term { grid-column: 8 / 13; grid-row: 2; }
 .dl__fd { grid-column: 8 / 13; grid-row: 1; border-radius: var(--r); padding: clamp(22px, 3vw, 36px); display: grid; gap: 16px; justify-items: start; }
 .dl__fd-title { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); line-height: 1.05; letter-spacing: -0.03em; }
@@ -622,6 +623,10 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 @keyframes chk-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .pkg__self { font-size: var(--step-small); }
 .pkg__self code { overflow-wrap: anywhere; }
+.pkg__cmd { display: grid; gap: 6px; justify-items: start; font-size: var(--step-small); }
+.pkg__cmd code { display: block; max-width: 100%; padding: 8px 12px; border-radius: 12px; background: var(--surface); font-size: 0.8125rem; overflow-wrap: anywhere; }
+.pkg__cmd code + p { margin-top: 6px; }
+.pkg__file + p { margin-top: 16px; }
 .dl__fdroid code { display: block; margin-block: 6px; font-weight: 400; font-size: 0.8125rem; overflow-wrap: anywhere; word-break: break-all; }
 .how { margin: var(--sec) var(--gut) 0; }
 .how > .sec__title { padding-inline: var(--in); margin-bottom: clamp(18px, 2.4vw, 32px); }
@@ -910,7 +915,7 @@ html[dir="rtl"] [data-en]:not(li) { text-align: end; }
   .sec__head .sec__title, .sec__lead { grid-column: 1 / -1; }
   .sec__lead { max-width: 44ch; }
   .duo__text, .duo .kod { grid-column: 1 / -1; }
-  .pkg--tekili, .pkg--besop, .term, .dl__fdroid, .dl__fd { grid-column: 1 / -1; grid-row: auto; }
+  .pkg--tekili, .pkg--besop, .pkg--peyv, .term, .dl__fdroid, .dl__fd { grid-column: 1 / -1; grid-row: auto; }
   .how__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hunt__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .way--hell, .way--tief { grid-column: 1 / -1; }

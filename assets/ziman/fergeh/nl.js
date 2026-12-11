@@ -155,7 +155,7 @@ hevparStrings("nl", {
   "fg_bs_l2": "Camera’s: een camera in de kamer, of iemand achter je, kan nog steeds het scherm zien.",
   "fg_bs_l3": "Je gedrag: als je inlogt met je naam of Bêşop mengt met je gewone accounts, laat je sporen achter.",
   "fg_bs_l4": "Bêşop draait alleen op computers met een Intel- of AMD-processor (64 bit), niet op Macs met Apple-chips en niet op telefoons.",
-  "fg_bs_soon": "Het image om te downloaden komt binnenkort. Tot dan staat de broncode op GitHub.",
+  "fg_bs_soon": "Het image voor de USB-stick staat nu op GitHub. Op de downloadpagina staan alle stappen.",
   "fg_code_lead": "Iedereen kan leren programmeren, gratis. Dit zijn goede plekken om te beginnen. De meeste zijn in het Engels, sommige zijn er ook in andere talen.",
   "fg_code_mdn": "Van Mozilla: HTML, CSS en JavaScript, van de eerste stappen tot de volledige naslag.",
   "fg_code_fcc": "Interactieve cursussen: je schrijft code direct in de browser en verdient certificaten.",

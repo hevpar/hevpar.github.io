@@ -1,41 +1,54 @@
 {
-  "tekili": {
-    "name": "Têkilî",
-    "version": "7.1.3",
-    "build": 39509,
-    "date": "2026-12-11",
-    "page": "https://github.com/hevpar/tekili",
-    "signer_sha256": "74dc750783b6fb8d3a3025b1fb60fd398a1c51304fdfb9a3a7b4720329b11c4c",
-    "files": [
-      {
-        "abi": "arm64",
-        "file": "Tekili-7.1.3-39509-arm64.apk",
-        "bytes": 88447166,
-        "sha256": "b6b00723560a2c7cc047960d9ca7aad42d08ea8a0b6c15c7bedcce8c91f7e63a",
-        "url": "dl/Tekili-7.1.3-39509-arm64.apk"
-      },
-      {
-        "abi": "armv7a",
-        "file": "Tekili-7.1.3-39509-armv7a.apk",
-        "bytes": 96196814,
-        "sha256": "923dd392f23ac4a7a21b54521550f698193945383eb4e2f51619cde2109da14f",
-        "url": "dl/Tekili-7.1.3-39509-armv7a.apk"
-      }
-    ]
-  },
-  "besop": {
-    "name": "Bêşop",
-    "state": "testing",
-    "version": "7.17+besop4",
-    "page": "https://github.com/hevpar/besop/releases/tag/besop-7.17-besop4",
-    "files": [],
-    "image": {
-      "file": "besop-amd64-7.17+besop4.img",
-      "sha256": "b8a6522a5df1552ea24026d5cc2363b688090bf04b202ccbcfd3b064e58ed343"
-    }
-  },
-  "fdroid": {
-    "url": "https://hevpar.github.io/fdroid/repo",
-    "fingerprint": "6029466067769DC22307FB25E60E51C7ADFED51DC398BE9A79C6C940827C20C6"
+ "tekili": {
+  "name": "Têkilî",
+  "version": "7.1.3",
+  "build": 39510,
+  "date": "2026-12-11",
+  "page": "https://github.com/hevpar/tekili",
+  "signer_sha256": "74dc750783b6fb8d3a3025b1fb60fd398a1c51304fdfb9a3a7b4720329b11c4c",
+  "files": [
+   {
+    "abi": "arm64",
+    "file": "Tekili-7.1.3-39510-arm64.apk",
+    "bytes": 88463550,
+    "sha256": "6c703685f06831a78d6fce86f54bdf751216c7b8051dac1255fc875a8ec35cfb",
+    "url": "dl/Tekili-7.1.3-39510-arm64.apk"
+   },
+   {
+    "abi": "armv7a",
+    "file": "Tekili-7.1.3-39510-armv7a.apk",
+    "bytes": 96213198,
+    "sha256": "d2cf76755c24f0902adc17782d984207866ddea6d9af88271d40ae4a444e18f8",
+    "url": "dl/Tekili-7.1.3-39510-armv7a.apk"
+   }
+  ]
+ },
+ "besop": {
+  "name": "Bêşop",
+  "state": "testing",
+  "version": "7.17+besop4",
+  "page": "https://github.com/hevpar/besop/releases/tag/besop-7.17-besop4",
+  "files": [],
+  "image": {
+   "file": "besop-amd64-7.17+besop4.img",
+   "sha256": "b8a6522a5df1552ea24026d5cc2363b688090bf04b202ccbcfd3b064e58ed343"
   }
+ },
+ "peyv": {
+  "name": "Peyv",
+  "version": "0.10.4",
+  "page": "https://github.com/hevpar/peyv/releases/tag/peyv-0.10.4",
+  "linux": {
+   "file": "peyv_0.10.4-1_amd64.deb",
+   "version": "0.10.4",
+   "bytes": 100600484,
+   "sha256": "0c32688880417c901e22960402913aedf1fbf313aa38e4d30d192bfce10b26c0",
+   "url": "https://github.com/hevpar/peyv/releases/download/peyv-0.10.4/peyv_0.10.4-1_amd64.deb",
+   "page": "https://github.com/hevpar/peyv/releases/tag/peyv-0.10.4"
+  }
+ },
+ "fdroid": {
+  "url": "https://hevpar.github.io/fdroid/repo",
+  "fingerprint": "6029466067769DC22307FB25E60E51C7ADFED51DC398BE9A79C6C940827C20C6"
+ }
 }

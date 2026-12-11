@@ -155,7 +155,7 @@ hevparStrings("sv", {
   "fg_bs_l2": "Kameror: en kamera i rummet, eller någon bakom dig, kan fortfarande se skärmen.",
   "fg_bs_l3": "Ditt beteende: om du loggar in med ditt namn eller blandar Bêşop med dina vanliga konton lämnar du spår.",
   "fg_bs_l4": "Bêşop körs bara på datorer med Intel- eller AMD-processor (64 bitar), inte på Mac med Apple-chip och inte på mobiler.",
-  "fg_bs_soon": "Avbilden för nedladdning kommer snart. Tills dess finns källkoden på GitHub.",
+  "fg_bs_soon": "Avbilden för USB-minnet finns nu på GitHub. Nedladdningssidan visar alla steg.",
   "fg_code_lead": "Alla kan lära sig programmera, gratis. Här är bra ställen att börja. De flesta är på engelska, några finns också på andra språk.",
   "fg_code_mdn": "Från Mozilla: HTML, CSS och JavaScript, från första stegen till fullständig referens.",
   "fg_code_fcc": "Interaktiva kurser: du skriver kod direkt i webbläsaren och får certifikat.",

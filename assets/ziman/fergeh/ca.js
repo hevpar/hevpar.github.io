@@ -155,7 +155,7 @@ hevparStrings("ca", {
   "fg_bs_l2": "Les càmeres: una càmera a l’habitació, o algú al teu darrere, pot veure la pantalla igualment.",
   "fg_bs_l3": "El teu comportament: si inicies la sessió amb el teu nom o barreges Bêşop amb els teus comptes de cada dia, deixes rastres.",
   "fg_bs_l4": "Bêşop només funciona en ordinadors amb processador Intel o AMD (64 bits), no en Mac amb xip d’Apple ni en mòbils.",
-  "fg_bs_soon": "La imatge per baixar arribarà aviat. Mentrestant, el codi font és a GitHub.",
+  "fg_bs_soon": "La imatge per al llapis USB ja és a GitHub. La pàgina de baixada explica tots els passos.",
   "fg_code_lead": "Tothom pot aprendre a programar, gratis. Aquests són bons llocs per començar. La majoria són en anglès, alguns també hi són en altres llengües.",
   "fg_code_mdn": "De Mozilla: HTML, CSS i JavaScript, des dels primers passos fins a la referència completa.",
   "fg_code_fcc": "Cursos interactius: escrius codi directament al navegador i obtens certificats.",

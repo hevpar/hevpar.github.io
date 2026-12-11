@@ -155,7 +155,7 @@ hevparStrings("it", {
   "fg_bs_l2": "Le telecamere: una telecamera nella stanza, o qualcuno dietro di te, può comunque vedere lo schermo.",
   "fg_bs_l3": "Il tuo comportamento: se accedi con il tuo nome o mescoli Bêşop con i tuoi account di tutti i giorni, lasci tracce.",
   "fg_bs_l4": "Bêşop funziona solo su computer con processore Intel o AMD (64 bit), non su Mac con chip Apple e non sui telefoni.",
-  "fg_bs_soon": "L’immagine da scaricare arriva presto. Fino ad allora, il codice sorgente è su GitHub.",
+  "fg_bs_soon": "L’immagine per la chiavetta USB è ora su GitHub. La pagina di download spiega tutti i passaggi.",
   "fg_code_lead": "Chiunque può imparare a programmare, gratis. Questi sono buoni punti di partenza. La maggior parte è in inglese, alcuni sono disponibili anche in altre lingue.",
   "fg_code_mdn": "Da Mozilla: HTML, CSS e JavaScript, dai primi passi al riferimento completo.",
   "fg_code_fcc": "Corsi interattivi: scrivi codice direttamente nel browser e ottieni certificati.",
