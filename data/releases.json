@@ -47,12 +47,12 @@
   "version": "0.10.4",
   "page": "https://github.com/hevpar/peyv/releases/tag/peyv-0.10.4",
   "android": {
-   "file": "Peyv-1.0.0.apk",
-   "version": "1.0.0",
-   "build": 1,
+   "file": "Peyv-1.0.1.apk",
+   "version": "1.0.1",
+   "build": 2,
    "bytes": 8237591,
-   "sha256": "c248aaf6dd84f977667a89301ad4ccfbc5fdad67f2ec3357ace7415f7d75fe78",
-   "url": "dl/Peyv-1.0.0.apk",
+   "sha256": "56727087e82445b2a3acff8397747eebca3ed1744d93b388fd2a90e7a9b41070",
+   "url": "dl/Peyv-1.0.1.apk",
    "signer_sha256": "20e350a0f23d22aae61333bec41e32e594d28019c376e5402d64430b34113b41"
   },
   "linux": {
