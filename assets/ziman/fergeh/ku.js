@@ -142,7 +142,7 @@ hevparStrings("ku", {
   "fg_bs_lead": "Bêşop sîstemeke Live ye ku ji bîra USB dest pê dike. Gava hûn kompûterê digirin, ti şop namîne.",
   "fg_bs_h_what": "Bêşop çi ye?",
   "fg_bs_p_what": "Bêşop li ser Tails 7.17 ava bûye. Ew bi kurmancî ye, hin beş hê bi îngilîzî ne. Têkilî tê de ye. Hemû girêdan bi rêya Torê diçin. Bêşop di bîra kompûterê (RAM) de dixebite û tiştekî li ser hard diska kompûterê nanivîse.",
-  "fg_bs_note": "Bêşop ne projeyeke fermî ya Tails e. Ew guhertoyeke Tails e ku Hevparê ji bo kurmancî amade kiriye.",
+  "fg_bs_note": "Bêşop ne projeyeke fermî ya Tails e. Ew guhertineke Tails e ku Hevparê ji bo kurmancî amade kiriye.",
   "fg_bs_h_use": "Çawa bi kar tînin",
   "fg_bs_s1_h": "Bîra USB amade bikin",
   "fg_bs_s1_p": "Îmaja Bêşopê bi bernameyeke ji bo bîrên USB li ser bîrekê ya bi kêmanî 8 GB binivîsin. Her tiştê ku berê li ser wê bîrê bû, jê diçe.",

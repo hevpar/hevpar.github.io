@@ -26,9 +26,13 @@
   "besop": {
     "name": "Bêşop",
     "state": "testing",
-    "version": "7.17+besop2",
-    "page": "https://github.com/hevpar/besop/releases/latest",
-    "files": []
+    "version": "7.17+besop4",
+    "page": "https://github.com/hevpar/besop/releases/tag/besop-7.17-besop4",
+    "files": [],
+    "image": {
+      "file": "besop-amd64-7.17+besop4.img",
+      "sha256": "b8a6522a5df1552ea24026d5cc2363b688090bf04b202ccbcfd3b064e58ed343"
+    }
   },
   "fdroid": {
     "url": "https://hevpar.github.io/fdroid/repo",

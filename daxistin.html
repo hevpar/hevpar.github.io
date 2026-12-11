@@ -139,9 +139,17 @@
     <article class="pkg pkg--besop" aria-labelledby="pkg-besop">
       <div class="pkg__top">
         <h2 class="pkg__name" id="pkg-besop">Bêşop</h2>
-        <p class="pkg__ver" dir="ltr">7.17+besop2</p>
+        <p class="pkg__ver" dir="ltr">7.17+besop4</p>
       </div>
-      <p data-i18n="dl_besop">Bêşop hê guhertoya ceribandinê ye. Daxistin hê tune ye: em wê ji bo belavkirinê amade dikin.</p>
+      <p data-i18n="dl_besop">Bêşop hê guhertina ceribandinê ye. Wêneya ji bo bîra USB (herî kêm 8 GB) li ser GitHubê ye, di du parçeyan de, bi kontrolkirinên SHA‑256 û rêbernameyê re. Beriya nivîsandina li ser bîrê, SHA‑256 bidin ber hev.</p>
+      <dl class="pkg__facts">
+        <div><dt data-i18n="dl_file">Pel</dt><dd dir="ltr">besop-amd64-7.17+besop4.img</dd></div>
+        <div class="pkg__sha"><dt>SHA-256</dt><dd><code id="sha-besop" dir="ltr">b8a6522a5df1552ea24026d5cc2363b688090bf04b202ccbcfd3b064e58ed343</code></dd></div>
+      </dl>
+      <div class="pkg__acts">
+        <a class="pill pill--ink" href="https://github.com/hevpar/besop/releases/tag/besop-7.17-besop4" data-i18n="dl_besop_link">Herin rûpela daxistinê li GitHubê</a>
+        <button class="pill pill--soft" type="button" data-copy="sha-besop" data-i18n="dl_copy_sha">SHA‑256 kopî bike</button>
+      </div>
       <p><a class="pill pill--ink" href="https://github.com/hevpar/besop" data-i18n="link_code">Koda çavkaniyê</a></p>
     </article>
     <p class="dl__fdroid"><span data-i18n="dl_fdroid">An jî bi F-Droid: depoya me lê zêde bike û nûkirinan bixweber bistîne.</span> <a href="tekili.html#fdroid" data-i18n="fd_title">Têkilî bi F-Droid</a></p>
@@ -152,6 +160,49 @@
       <figcaption><span data-i18n="term_cap">Wisa kontrol bikin: li ser Linux an macOS di termînalê de.</span> <span data-i18n="term_win">Li ser Windowsê:</span> <code dir="ltr">certutil -hashfile <span data-rel="tekili.files.0.file">Tekili-7.1.3-39508-arm64.apk</span> SHA256</code></figcaption>
     </figure>
   </div>
+</section>
+
+<section class="how how--besop" id="besop-schritte" aria-labelledby="bs-sernav">
+  <h2 class="sec__title" id="bs-sernav" data-i18n="bs_title">Bêşop gav bi gav</h2>
+  <ol class="how__list">
+    <li class="how__step">
+      <p class="how__clause"><span class="how__no" aria-hidden="true">1</span><span data-i18n="bs_1h">Daxistin</span></p>
+      <p data-i18n="bs_1">Li rûpela daxistinê ya GitHubê her du parçeyan di heman peldankê de daxin:</p>
+      <p><code dir="ltr">besop-amd64-7.17+besop4.img.xz.001</code></p>
+      <p><code dir="ltr">besop-amd64-7.17+besop4.img.xz.002</code></p>
+    </li>
+    <li class="how__step">
+      <p class="how__clause"><span class="how__no" aria-hidden="true">2</span><span data-i18n="bs_2h">Hev kirin û vekirin</span></p>
+      <p data-i18n="bs_2w">Windows: 7-Zip saz bikin (7-zip.org). Li ser pelê .001 bi bişkoja rastê bitikînin, 7-Zip û paşê „Extract Here“ hilbijêrin. Piştre li ser pelê ku çêbûye û bi .xz diqede dîsa bi bişkoja rastê bitikînin û careke din „Extract Here“ hilbijêrin.</p>
+      <p data-i18n="bs_2l">Linux û macOS: di termînalê de, di vê peldankê de:</p>
+      <p><code dir="ltr">cat besop-amd64-7.17+besop4.img.xz.001 besop-amd64-7.17+besop4.img.xz.002 | xz -d &gt; besop-amd64-7.17+besop4.img</code></p>
+    </li>
+    <li class="how__step">
+      <p class="how__clause"><span class="how__no" aria-hidden="true">3</span><span data-i18n="bs_3h">Kontrolkirin</span></p>
+      <p data-i18n="bs_3">SHA‑256 ya pelê .img divê tam ew be ku li jor tê nîşandan. Ger wisa nebe, pelê bi kar neynin û dîsa daxin.</p>
+      <p data-i18n="bs_3w">Windows (di Command Prompt de, di peldankê de):</p>
+      <p><code dir="ltr">certutil -hashfile besop-amd64-7.17+besop4.img SHA256</code></p>
+      <p>Linux:</p>
+      <p><code dir="ltr">sha256sum besop-amd64-7.17+besop4.img</code></p>
+      <p>macOS:</p>
+      <p><code dir="ltr">shasum -a 256 besop-amd64-7.17+besop4.img</code></p>
+    </li>
+    <li class="how__step">
+      <p class="how__clause"><span class="how__no" aria-hidden="true">4</span><span data-i18n="bs_4h">Li ser bîra USB binivîsin</span></p>
+      <p data-i18n="bs_4">Herî kêm 8 GB lazim e. Her tişt li ser bîrê tê jêbirin.</p>
+      <p data-i18n="bs_4w">Windows û macOS: di balenaEtcher de pelê .img û bîrê hilbijêrin.</p>
+      <p data-i18n="bs_4l">Linux: bernameya „Disks“ vekin, bîrê hilbijêrin û „Restore Disk Image“ hilbijêrin.</p>
+    </li>
+    <li class="how__step">
+      <p class="how__clause"><span class="how__no" aria-hidden="true">5</span><span data-i18n="bs_5h">Ji bîrê dest pê bikin</span></p>
+      <p data-i18n="bs_5">Kompûterê vemirînin, bîrê têxin, kompûterê vekin û tavilê bişkoja menûya destpêkê bitikînin (li gorî çêker F12, F9, Esc an F2), paşê bîra USB hilbijêrin.</p>
+    </li>
+    <li class="how__step">
+      <p class="how__clause"><span class="how__no" aria-hidden="true">6</span><span data-i18n="bs_6h">Bêşop vekin</span></p>
+      <p data-i18n="bs_6">Di paceya bixêrhatinê de ziman hilbijêrin û dest pê bikin. Bêşop piştre bi Torê ve girê dide.</p>
+    </li>
+  </ol>
+  <p class="how__end" data-i18n="bs_end">Ev guhertin hê tenê di makîneyeke virtual de hatiye ceribandin. Ger kompûterek ji bîrê dest pê neke, dergehekî USB yê din an kompûtereke din biceribînin.</p>
 </section>
 
 <section class="how" aria-labelledby="how-sernav">
