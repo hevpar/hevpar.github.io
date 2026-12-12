@@ -1,6 +1,11 @@
 (function () {
   'use strict';
   var html = document.documentElement;
+  if (window.top !== window.self) {
+    html.style.display = 'none';
+    try { window.top.location = window.self.location.href; } catch (e) {  }
+    return;
+  }
   var LANGS = ['ku', 'ckb', 'de', 'en', 'fr', 'nl', 'ca', 'it', 'sv', 'el'];
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var strings = {};
