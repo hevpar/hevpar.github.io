@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ku" class="ohne-js">
+<html lang="ku">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -13,76 +13,172 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preload" href="fonts/AlbertSans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="i18n.js">
+<noscript><link rel="stylesheet" href="ohne-js.css"></noscript>
 </head>
 <body>
 
+<canvas id="welt" aria-hidden="true"></canvas>
+
 <header class="leiste">
-  <a class="marke" href="./" aria-label="Têkilî"><img src="assets/logo-48.png" width="30" height="30" alt=""><span>Têkilî</span></a>
+  <a class="marke" href="#deck" aria-label="Têkilî"><img src="assets/logo-48.png" width="30" height="30" alt=""><span>Têkilî</span></a>
+  <nav class="nav-breit" aria-label="Têkilî">
+    <a href="#cima" data-i18n="nav_cima">Çima Têkilî</a>
+    <a href="derbas.html" data-i18n="nav_derbas">Derbas bibe</a>
+    <a href="#daxistin" data-i18n="nav_dl">Daxistin</a>
+    <a href="../tekili.html">Hevpar</a>
+  </nav>
   <div class="leiste-rechts">
-    <div class="sprachen" role="group" aria-label="Ziman / Sprache / Language / Dil">
-      <button type="button" data-sprache="ku" aria-pressed="true">KU</button>
-      <button type="button" data-sprache="de" aria-pressed="false">DE</button>
-      <button type="button" data-sprache="en" aria-pressed="false">EN</button>
-      <button type="button" data-sprache="tr" aria-pressed="false">TR</button>
+    <div class="sprachen nur-breit" role="group" aria-label="Ziman / Sprache / Language / Dil">
+      <button type="button" data-sprache="ku" lang="ku" aria-label="KU, Kurdî" aria-pressed="true">KU</button>
+      <button type="button" data-sprache="de" lang="de" aria-label="DE, Deutsch" aria-pressed="false">DE</button>
+      <button type="button" data-sprache="en" lang="en" aria-label="EN, English" aria-pressed="false">EN</button>
+      <button type="button" data-sprache="tr" lang="tr" aria-label="TR, Türkçe" aria-pressed="false">TR</button>
     </div>
+    <button type="button" class="ton-knopf" id="ton-knopf" aria-pressed="false"><span class="ton-icon" aria-hidden="true"></span><span data-i18n="deng">Deng</span></button>
     <a class="knopf klein" href="#daxistin" data-i18n="dl_knopf">Daxe</a>
+        <details class="menue">
+      <summary class="menue-knopf"><span class="menue-strich" aria-hidden="true"></span><span data-i18n="menue">Menû</span></summary>
+      <div class="menue-blatt">
+        <nav aria-label="Têkilî">
+          <a href="#cima" data-i18n="nav_cima">Çima Têkilî</a>
+          <a href="derbas.html" data-i18n="nav_derbas">Derbas bibe</a>
+          <a href="#daxistin" data-i18n="nav_dl">Daxistin</a>
+          <a href="../tekili.html">Hevpar</a>
+        </nav>
+        <div class="sprachen" role="group" aria-label="Ziman / Sprache / Language / Dil">
+          <button type="button" data-sprache="ku" lang="ku" aria-label="KU, Kurdî" aria-pressed="true">KU</button>
+          <button type="button" data-sprache="de" lang="de" aria-label="DE, Deutsch" aria-pressed="false">DE</button>
+          <button type="button" data-sprache="en" lang="en" aria-label="EN, English" aria-pressed="false">EN</button>
+          <button type="button" data-sprache="tr" lang="tr" aria-label="TR, Türkçe" aria-pressed="false">TR</button>
+        </div>
+      </div>
+    </details>
   </div>
 </header>
 
 <main>
-  <section class="held" aria-labelledby="held-titel">
-    <div class="held-text">
-      <p class="tor-marke"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><span data-i18n="tor_marke">Tenê li ser tora Tor</span></p>
-      <h1 id="held-titel" data-i18n="intro_sub">Têkiliyek ku ya te dimîne.</h1>
-      <p class="held-sub" data-i18n="claim_sub">Bi her kesî re, taybet, bê hejmar: bi navnîşana xwe ya Têkilî.</p>
-      <div class="held-knoepfe">
-        <a class="knopf gross" href="#daxistin" data-i18n="dl_titel">Têkilî daxe</a>
-        <a class="knopf leise" href="#rewt" data-i18n="nav_wie">Çawa dixebite?</a>
-        <a class="knopf leise" href="derbas.html" data-i18n="derbas_knopf">Derbasî Têkîliyê bibe</a>
+    <section class="deck" id="deck" aria-labelledby="deck-titel">
+    <div class="deck-mitte">
+      <div class="deck-text">
+        <h1 id="deck-titel"><span data-i18n="deck_1">Têkiliyek ku</span> <span class="deck-gold" data-i18n="deck_2">ya te dimîne.</span></h1>
+        <p class="deck-sub"><span data-i18n="deck_s1">Ne hejmara telefonê, ne hesab.</span> <span data-i18n="deck_s2">Ji telefona te her tişt di ser Torê re diçe.</span></p>
       </div>
-      <p class="held-fein" data-i18n="dl_ziman">Sepan bi deh zimanan heye: kurmancî, soranî, almanî, îngilîzî, yûnanî, fransî, îtalî, holandî, katalanî û swêdî.</p>
+      <div class="sohbet-handy" aria-hidden="true">
+        <div class="sohbet-kopf"><span class="sohbet-ava">D</span><span class="sohbet-name">Dara · Serhat</span><span class="sohbet-tor"><i></i>Tor</span></div>
+        <div class="sohbet-verlauf">
+          <p class="sb ein">Silav Serhat!</p>
+          <p class="sb aus">Silav Dara, tu çawa yî?</p>
+          <p class="sb ein">Baş im, spas. Li Amedê roj hiltê.</p>
+        </div>
+        <div class="sohbet-eingabe"><span>Peyam …</span><b></b></div>
+      </div>
     </div>
-
-    <div class="handy" aria-hidden="true">
-      <div class="handy-kopf"><span class="ava">D</span><span class="handy-name">Dara · Amed</span><span class="handy-tor"><i></i>Tor</span></div>
-      <div class="handy-verlauf">
-        <p class="blase ein">Silav Çiya!</p>
-        <p class="blase aus">Silav Dara, tu çawa yî?</p>
-        <p class="blase ein">Baş im, spas. Li Amedê roj hiltê.</p>
+    <div class="deck-leiste">
+      <ul class="zeichen">
+        <li data-i18n="z_tor">Tenê li ser Torê</li>
+        <li data-i18n="z_kod">Koda vekirî</li>
+        <li data-i18n="z_ziman">10 ziman</li>
+      </ul>
+      <div class="deck-knoepfe">
+        <a class="knopf mittel" href="../daxistin.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="18" r="1.3" fill="currentColor"/></svg>Android</a>
+        <a class="knopf mittel zweit" href="../tekili.html#fdroid">F-Droid</a>
+        <a class="knopf mittel zweit" href="../daxistin.html#lx-tekili">Linux</a>
       </div>
-      <div class="handy-eingabe"><span>Peyam …</span><b></b></div>
     </div>
   </section>
 
-  <section class="inhalt rewt" id="rewt" aria-labelledby="rewt-titel">
-    <h2 id="rewt-titel" data-i18n="c4">Ji Parîsê heta Amedê</h2>
-    <ol class="schritte">
-      <li class="schritt">
-        <span class="ort">Parîs</span>
-        <p class="schritt-titel" data-i18n="c1">Parîs. Şev e, hewa şil e.</p>
-        <p data-i18n="c2">Li quncikê kolanê kesek dinivîse …</p>
-      </li>
-      <li class="schritt mitte">
-        <span class="ort" data-i18n="c3">Şand.</span>
-        <p class="geheim" aria-hidden="true">8f3a·c91e·77d0·b24f·e6a1·0c5d·93be·4a17</p>
-        <p data-i18n="c3b">Ji bo her kesê din tenê tîpên bêwate ne.</p>
-      </li>
-      <li class="schritt">
-        <span class="ort">Amed</span>
-        <p class="schritt-titel" data-i18n="c5">Amed. Berbang.</p>
-        <p class="gold" data-i18n="c6">Gihîşt. Di çirkeyekê de.</p>
-      </li>
+    <section class="geschichte" id="geschichte" aria-label="Çîrok" data-i18n-label="cirok">
+    <div class="ueberlagerung" id="ueberlagerung">
+      <p class="kap gross-text" data-von="0.02" data-bis="0.17" data-i18n="c1">Parîs. Şev e, hewa şil e.</p>
+      <div class="kap telefon" data-von="0.20" data-bis="0.335">
+        <p class="kap-zeile" data-i18n="c2">Li quncikê kolanê kesek dinivîse …</p>
+        <div class="handy" data-ui>
+          <div class="handy-kopf"><span class="ava">D</span><span>Dara · Serhat</span></div>
+          <p class="blase" id="tipp-blase"><span id="tipp-text"></span><span class="cursor" aria-hidden="true"></span></p>
+        </div>
+      </div>
+      <div class="kap" data-von="0.345" data-bis="0.47">
+        <p class="gross-text" data-i18n="c3">Şand.</p>
+        <p class="mittel-text" data-i18n="c3b">Ji bo her kesê din tenê tîpên bêwate ne.</p>
+        <p class="geheim" id="geheimtext" aria-hidden="true"></p>
+      </div>
+      <div class="kap flug" data-von="0.49" data-bis="0.67">
+        <p class="mittel-text" data-i18n="c4">Ji Parîsê heta Amedê</p>
+        <p class="zaehler"><span id="km">0</span> km</p>
+      </div>
+      <p class="kap gross-text" data-von="0.70" data-bis="0.80" data-i18n="c5">Amed. Berbang.</p>
+      <p class="kap gross-text gold" data-von="0.82" data-bis="0.905" data-i18n="c6">Gihîşt. Di çirkeyekê de.</p>
+      <div class="kap claim" data-von="0.92" data-bis="1.01">
+        <h2 class="claim-titel" data-i18n="claim">Bibe endamê Têkilî.</h2>
+        <p class="mittel-text" data-i18n="claim_sub">Bi her kesî re, taybet, bê hejmar: bi navnîşana xwe ya Têkilî.</p>
+        <p class="klein-text" data-i18n="fine">Peyam bi gelemperî di çend çirkeyan de digihîjin.</p>
+      </div>
+      <p class="hinweis" id="hinweis"><span data-i18n="hint">Ber bi jêr ve bikişîne</span> <span aria-hidden="true">↓</span></p>
+      <p class="kein3d" id="kein3d" hidden data-i18n="kein3d">Geroka te 3D nîşan nade. Çîrok li jêr bi nivîsê ye.</p>
+    </div>
+  </section>
+
+    <section class="inhalt aussage" id="cima" aria-labelledby="a1-titel">
+    <div class="aussage-text">
+      <h2 id="a1-titel" data-i18n="a1_t">Kes nabîne tu bi kê re diaxivî</h2>
+      <p data-i18n="a1_p1">Peyam li ser telefona te tên şîfrekirin û tenê li ba hevalê te vedibin. Ji bo her kesê din tenê tîpên bêwate ne.</p>
+      <p data-i18n="a1_p2">Server tenê zerfên girtî dibînin û nizanin kî bi kê re dinivîse. Aliyê te her tim di ser Torê re diçe.</p>
+      <p class="aussage-link"><a href="../tekili.html#bawer" data-i18n="a1_l">Zêdetir bixwîne</a></p>
+    </div>
+    <figure class="aussage-bild"><img src="assets/aussage-tor.svg" width="640" height="520" alt="" loading="lazy" decoding="async"></figure>
+  </section>
+
+  <section class="inhalt aussage bild-links" id="hejmar" aria-labelledby="a2-titel">
+    <div class="aussage-text">
+      <h2 id="a2-titel" data-i18n="a2_t">Bê hejmar, bê hesab</h2>
+      <p data-i18n="p1_d">Ne hejmara telefonê, ne e-name, ne hesab. Tenê navekî ku tu bi xwe hildibijêrî.</p>
+      <p data-i18n="a2_p2">Kes nikare bê destûra te te bibîne.</p>
+      <p class="aussage-link"><a href="#daxistin" data-i18n="dl_titel">Têkilî daxe</a></p>
+    </div>
+    <figure class="aussage-bild"><img src="assets/aussage-nav.svg" width="640" height="520" alt="" loading="lazy" decoding="async"></figure>
+  </section>
+
+  <section class="inhalt aussage" id="navnisan" aria-labelledby="a3-titel">
+    <div class="aussage-text">
+      <h2 id="a3-titel" data-i18n="a3_t">Navnîşana te, têkiliyên te</h2>
+      <p data-i18n="a3_p1">Kontakt, kom û kanalên te li ser telefona te dimînin.</p>
+      <p data-i18n="p3_d">Navnîşanekê çêke û tenê bi kesên ku tu dixwazî re parve bike, bi lînkekê an bi koda QR.</p>
+      <p class="aussage-link"><a href="derbas.html" data-i18n="derbas_knopf">Derbasî Têkiliyê bibe</a></p>
+    </div>
+    <figure class="aussage-bild"><img src="assets/aussage-qr.svg" width="640" height="520" alt="" loading="lazy" decoding="async"></figure>
+  </section>
+
+  <section class="inhalt aussage bild-links" id="belas" aria-labelledby="a4-titel">
+    <div class="aussage-text">
+      <h2 id="a4-titel" data-i18n="a4_t">Belaş e. Bi piştgiriya te dimeşe.</h2>
+      <p data-i18n="a4_p1">Belaş e û bê reklam e. Hemû koda çavkaniyê vekirî ye, bi lîsansa AGPL-3.0.</p>
+      <p data-i18n="a4_p2">Server, navê malperê û dem pere dixwazin. Bi bexşîneke piçûk tu projeyê zindî dihêlî.</p>
+      <p class="aussage-link"><a href="https://github.com/hevpar/tekili" data-i18n="a4_l1">Koda çavkaniyê</a> <a href="../besdar.html#pistgiri" data-i18n="a4_l2">Piştgirî bide</a></p>
+    </div>
+    <figure class="aussage-bild"><img src="assets/aussage-dil.svg" width="640" height="520" alt="" loading="lazy" decoding="async"></figure>
+  </section>
+
+    <section class="inhalt gavan" id="gavan" aria-labelledby="gavan-titel">
+    <h2 id="gavan-titel" data-i18n="g_titel">Di çar gavan de derbas bibe</h2>
+    <ol class="strahl">
+      <li><span class="strahl-punkt" aria-hidden="true">1</span><h3 data-i18n="d_g1">Têkilî daxe</h3><p data-i18n="d_g1d">Ji rûpela daxistinê an bi F-Droidê saz bike.</p></li>
+      <li><span class="strahl-punkt" aria-hidden="true">2</span><h3 data-i18n="d_g2">Li „+“ bitikîne</h3><p data-i18n="d_g2d">Bi vê tu sohbeteke nû dest pê dikî.</p></li>
+      <li><span class="strahl-punkt" aria-hidden="true">3</span><h3 data-i18n="d_g3">„Kesekî vexwîne“</h3><p data-i18n="g3_k">Lînkê bi sepana kevn ji hevalê xwe re bişîne.</p></li>
+      <li><span class="strahl-punkt" aria-hidden="true">4</span><h3 data-i18n="d_bg_h">Peyam li paş jî bigihîjin</h3><p data-i18n="g4_k">Destûrê bide ku Têkilî li paş bixebite.</p></li>
     </ol>
-    <div class="rewt-linie" aria-hidden="true"><span></span></div>
-    <p class="klein-text" data-i18n="fine">Peyam bi gelemperî di çend çirkeyan de digihîjin.</p>
+    <p class="aussage-link"><a href="derbas.html" data-i18n="derbas_knopf">Derbasî Têkiliyê bibe</a></p>
   </section>
 
-  <section class="inhalt soz" id="soz" aria-labelledby="soz-titel">
-    <h2 id="soz-titel" data-i18n="soz_titel">Sê soz</h2>
-    <div class="soz-reihe">
-      <article class="soz-feld"><h3 data-i18n="p1_t">Bê hejmar, bê nasname</h3><p data-i18n="p1_d">Ne hejmara telefonê, ne e-name, ne hesab. Tenê navekî ku tu bi xwe hildibijêrî.</p></article>
-      <article class="soz-feld"><h3 data-i18n="p2_t">Ji serî heta dawî şîfrekirî</h3><p data-i18n="p2_d">Peyam li ser telefona te tên şîfrekirin û tenê li ba hevalê te vedibin. Server nikarin wan bixwînin.</p></article>
-      <article class="soz-feld"><h3 data-i18n="p3_t">Navnîşana te ya Têkilî</h3><p data-i18n="p3_d">Navnîşanekê çêke û tenê bi kesên ku tu dixwazî re parve bike, bi lînkekê an bi koda QR.</p></article>
+  <section class="inhalt pirs" id="pirs" aria-labelledby="pirs-titel">
+    <h2 id="pirs-titel" data-i18n="faq_titel">Pirs û bersiv</h2>
+    <div class="pirs-liste">
+      <details name="pirs" open><summary data-i18n="q1">Têkilî bi pere ye?</summary><p data-i18n="a1">Na. Belaş e û bê reklam e.</p></details>
+      <details name="pirs"><summary data-i18n="q2">Kî dikare peyamên min bixwîne?</summary><p data-i18n="a2">Tenê tu û yê ku tu jê re dinivîsî. Server tenê zerfên girtî dibînin û nizanin kî bi kê re dinivîse.</p></details>
+      <details name="pirs"><summary data-i18n="q3">Çima hejmara telefonê ne pêwîst e?</summary><p data-i18n="a3">Têkilî bi lînk û kodên QR dixebite. Kes nikare bê destûra te te bibîne.</p></details>
+      <details name="pirs"><summary data-i18n="q4">Têkilî û SimpleX: çi têkiliya wan heye?</summary><p data-i18n="a4">Têkilî li ser bingeha SimpleX Chat ava bûye. Beşa şîfrekirinê ya kontrolkirî nehatiye guhertin; xuyang, ziman û nav yên me ne. Tu dikarî bi bikarhênerên SimpleX re jî binivîsî. Aliyê te her tim di ser Torê re diçe. Hevalê te tenê bi qasî mîhengên sepana xwe parastî ye: bê Tor, servera ku peyama wî vediguhêze navnîşana wî ya IP dibîne. Ji bilî we her duyan kes nikare peyaman bixwîne.</p></details>
+      <details name="pirs"><summary data-i18n="q5">Têkilî li ser iPhone heye?</summary><p data-i18n="a5">Hîn na. Ji bo Android û kompûterê (Linux) heye.</p></details>
     </div>
   </section>
 
@@ -100,35 +196,43 @@
           <a class="knopf gross dl zweit" href="../tekili.html#fdroid"><img src="assets/logo-48.png" width="36" height="36" alt=""><span><strong data-i18n="dl_btn_fd">Bi F-Droidê saz bike</strong><small data-i18n="dl_btn_fd_k">Nûkirin bi xwe tên</small></span></a>
         </div>
       </div>
+      <div class="dl-gruppe">
+        <h3 class="dl-kopf"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-i18n="dl_linux">Kompûter · Linux</span></h3>
+        <p class="dl-info" data-i18n="dl_linux_info">Ji bo Ubuntu, Linux Mint û Debian (64-bit). Tor tê de ye: ne pêwîst e tiştekî din saz bikî.</p>
+        <div class="dl-knoepfe">
+          <a class="knopf gross dl zweit" href="../daxistin.html#lx-tekili"><img src="assets/logo-48.png" width="36" height="36" alt=""><span><strong data-i18n="dl_linux_knopf">Linux (.deb)</strong><small data-i18n="dl_btn_apk_k">Ji malpera Hevpar</small></span></a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="inhalt filme" id="film" aria-labelledby="film-titel">
-    <h2 id="film-titel" data-i18n="film_titel">Têkilî di du fîlman de</h2>
-    <div class="film-reihe">
-      <figure><video src="media/tekili-silav.mp4" poster="media/tekili-silav-poster2.jpg" width="1920" height="1080" controls playsinline preload="none"></video><figcaption data-i18n="film1">Silav: ji Parîsê heta Amedê (33 çirke).</figcaption></figure>
-      <figure><video src="media/tekili-gav.mp4" poster="media/tekili-gav-poster.jpg" width="1920" height="1080" controls playsinline preload="none"></video><figcaption data-i18n="film2">Di çar gavan de: çawa dest pê dikî (38 çirke).</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="inhalt pirs" id="pirs" aria-labelledby="pirs-titel">
-    <h2 id="pirs-titel" data-i18n="faq_titel">Pirs û bersiv</h2>
-    <div class="pirs-liste">
-      <details name="pirs" open><summary data-i18n="q1">Têkilî bi pere ye?</summary><p data-i18n="a1">Na. Belaş e û bê reklam e.</p></details>
-      <details name="pirs"><summary data-i18n="q2">Kî dikare peyamên min bixwîne?</summary><p data-i18n="a2">Tenê tu û yê ku tu jê re dinivîsî. Server tenê zerfên girtî dibînin û nizanin kî bi kê re dinivîse.</p></details>
-      <details name="pirs"><summary data-i18n="q3">Çima hejmara telefonê ne pêwîst e?</summary><p data-i18n="a3">Têkilî bi lînk û kodên QR dixebite. Kes nikare bê destûra te te bibîne.</p></details>
-      <details name="pirs"><summary data-i18n="q4">Têkilî û SimpleX: çi têkiliya wan heye?</summary><p data-i18n="a4">Têkilî li ser bingeha SimpleX Chat ava bûye. Beşa şîfrekirinê ya kontrolkirî nehatiye guhertin; xuyang, ziman û nav yên me ne. Tu dikarî bi bikarhênerên SimpleX re jî binivîsî. Aliyê te her tim di ser Tor re diçe. Hevalê te tenê bi qasî mîhengên sepana xwe parastî ye: bê Tor, servera ku peyama wî vediguhêze navnîşana wî ya IP dibîne. Ji bilî we her duyan kes nikare peyaman bixwîne.</p></details>
-      <details name="pirs"><summary data-i18n="q5">Têkilî li ser iPhone heye?</summary><p data-i18n="a5">Hîn na. Ji bo Android û kompûterê (Linux) heye.</p></details>
-    </div>
-  </section>
 </main>
 
 <footer class="fuss">
-  <span class="fuss-marke">Têkilî</span>
-  <p data-i18n="fuss">Têkilî: projeyeke taybet û serbixwe. Li ser bingeha SimpleX Chat (AGPL-3.0). „SimpleX“ marqeya SimpleX Chat Ltd e.</p>
-  <p><a href="../tekili.html">Hevpar</a> · <a href="derbas.html" data-i18n="derbas_knopf">Derbasî Têkîliyê bibe</a> · <a href="../privacy.html" data-i18n="datenschutz">Parastina daneyan</a></p>
+  <div class="fuss-links">
+    <span class="fuss-marke">Têkilî</span>
+    <p data-i18n="fuss">Têkilî: projeyeke taybet û serbixwe. Li ser bingeha SimpleX Chat (AGPL-3.0). „SimpleX“ marqeya SimpleX Chat Ltd e.</p>
+  </div>
+  <div class="fuss-spalten">
+    <div>
+      <p class="fuss-kopf" data-i18n="f_rupel">Rûpel</p>
+      <ul>
+        <li><a href="../tekili.html">Hevpar</a></li>
+        <li><a href="derbas.html" data-i18n="nav_derbas">Derbas bibe</a></li>
+        <li><a href="../privacy.html" data-i18n="datenschutz">Parastina daneyan</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="fuss-kopf" data-i18n="f_kod">Kod û Tor</p>
+      <ul>
+        <li><a href="https://github.com/hevpar/tekili" data-i18n="a4_l1">Koda çavkaniyê</a></li>
+        <li><a href="../tekili.html#fdroid">F-Droid</a></li>
+        <li><a class="fuss-onion" href="http://tekilig2i5n5uxlpegusjlc3zca4xctoykyy3x2qis5w3u46gxginbad.onion/" dir="ltr" translate="no">tekilig2i5n5uxlpegusjlc3zca4xctoykyy3x2qis5w3u46gxginbad.onion</a></li>
+      </ul>
+    </div>
+  </div>
 </footer>
 
-<script type="module" src="seite.js"></script>
+<script type="module" src="main.js"></script>
 </body>
 </html>

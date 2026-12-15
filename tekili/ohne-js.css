@@ -1,0 +1,12 @@
+#welt, .hinweis, .sprachen, .ton-knopf, .cursor { display: none !important; }
+.leiste { background: rgba(4, 20, 15, 0.94); pointer-events: auto; }
+.geschichte { height: auto; padding: 120px var(--rand) 40px; }
+.ueberlagerung { position: static; display: grid; gap: 48px; }
+.kap, .claim { position: static; opacity: 1; transform: none; text-align: left; max-width: 760px; }
+.rise { opacity: 1; transform: none; }
+#kein3d[hidden] { display: block; position: static; order: -1; max-width: 760px; }
+#tipp-text::before { content: "Silav Serhat!"; }
+#km { display: none; }
+.zaehler::before { content: "3.253"; }
+.geheim::before { content: "q8Zr2VfXo1Lh7TnB0yWcKs4MdPgE9aJ3uRiQ6tY5vNbH+xC/mGwSlUeFk2jDzOpA"; }
+.film-reihe video[data-poster] { display: none !important; }
