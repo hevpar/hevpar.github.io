@@ -8,6 +8,8 @@ hevparStrings("fr", {
   "home_label": "Hevpar, accueil",
   "cta": "Télécharger",
   "intro_skip": "Passer",
+  "intro_enter": "Entrer",
+  "intro_sound": "avec le son",
   "hero_sub": "Hevpar crée des logiciels libres en kurde : gratuits, au code ouvert, pour tous ceux qui tiennent à leur vie privée.",
   "hero_phone_alt": "Têkilî : une discussion en kurmancî",
   "alt_kilim": "Kilim de Sine (Sanandaj), première moitié du XIXe siècle, à rayures rouges, bleues et claires",

@@ -8,6 +8,8 @@ hevparStrings("nl", {
   "home_label": "Hevpar, startpagina",
   "cta": "Downloaden",
   "intro_skip": "Overslaan",
+  "intro_enter": "Binnenkomen",
+  "intro_sound": "met geluid",
   "hero_sub": "Hevpar maakt vrije software in het Koerdisch: gratis, met open broncode, voor iedereen die privacy belangrijk vindt.",
   "hero_phone_alt": "Têkilî: een chat in het Kurmancî",
   "alt_kilim": "Kelim uit Sine (Sanandaj), eerste helft van de 19e eeuw, met rode, blauwe en lichte strepen",

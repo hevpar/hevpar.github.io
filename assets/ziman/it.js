@@ -8,6 +8,8 @@ hevparStrings("it", {
   "home_label": "Hevpar, pagina iniziale",
   "cta": "Scarica",
   "intro_skip": "Salta",
+  "intro_enter": "Entra",
+  "intro_sound": "con audio",
   "hero_sub": "Hevpar crea software libero in curdo: gratuito, a codice aperto, per tutti quelli a cui sta a cuore la privacy.",
   "hero_phone_alt": "Têkilî: una chat in kurmanji",
   "alt_kilim": "Kilim di Sine (Sanandaj), prima metà del XIX secolo, a strisce rosse, blu e chiare",

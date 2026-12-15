@@ -8,6 +8,8 @@ hevparStrings("ku", {
   "home_label": "Hevpar, rûpela sereke",
   "cta": "Daxin",
   "intro_skip": "Derbas bibin",
+  "intro_enter": "Têkevin",
+  "intro_sound": "bi deng",
   "hero_sub": "Hevpar nermalava azad bi kurdî çêdike: belaş, bi koda çavkaniya vekirî, ji bo hemû kesên ku nepenî ji wan re girîng e.",
   "hero_phone_alt": "Têkilî: axaftineke bi kurmancî",
   "alt_kilim": "Kilîmeke Sineyê ji nîvê pêşî yê sedsala 19an, bi xetên sor, şîn û spî",

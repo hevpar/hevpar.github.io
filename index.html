@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action mailto:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action mailto:">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="onion-location" content="http://hevparu4mqbopmlxe5dme4neyxdvmrsxcgtrt6zteglqv2i7drwwg7id.onion/">
 <title data-i18n="meta_title">Hevpar | Nermalava azad bi kurdî</title>
@@ -33,9 +33,17 @@
 <body>
 <a class="skip" href="#naverok" data-i18n="skip">Herin naverokê</a>
 
-<div class="destpek tief" id="destpek" hidden>
+<div class="destpek tief" id="destpek" role="dialog" aria-modal="true" aria-label="Hevpar" tabindex="-1" hidden>
+  <video class="destpek__film" playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback hidden></video>
   <div class="destpek__mark" dir="ltr" aria-hidden="true">
     <img class="destpek__sign" src="assets/img/hevpar-wortmarke-dunkel.svg" width="420" height="311" alt="">
+  </div>
+  <div class="destpek__start" hidden>
+    <button class="pill pill--sun destpek__tekeve" type="button" aria-describedby="destpek-deng">
+      <svg class="destpek__deng" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span data-i18n="intro_enter">Têkevin</span>
+    </button>
+    <p class="destpek__bideng" id="destpek-deng" data-i18n="intro_sound">bi deng</p>
   </div>
   <button class="pill pill--line destpek__derbas" type="button" data-i18n="intro_skip">Derbas bibin</button>
 </div>

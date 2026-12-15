@@ -8,6 +8,8 @@ hevparStrings("sv", {
   "home_label": "Hevpar, startsida",
   "cta": "Ladda ner",
   "intro_skip": "Hoppa över",
+  "intro_enter": "Gå in",
+  "intro_sound": "med ljud",
   "hero_sub": "Hevpar gör fri programvara på kurdiska: gratis, med öppen källkod, för alla som bryr sig om sin integritet.",
   "hero_phone_alt": "Têkilî: en chatt på kurmanji",
   "alt_kilim": "Kelim från Sine (Sanandaj), första hälften av 1800-talet, med röda, blå och ljusa ränder",

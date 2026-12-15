@@ -8,6 +8,8 @@ hevparStrings("ca", {
   "home_label": "Hevpar, inici",
   "cta": "Baixa",
   "intro_skip": "Salta",
+  "intro_enter": "Entra",
+  "intro_sound": "amb so",
   "hero_sub": "Hevpar fa programari lliure en kurd: gratuït, de codi obert, per a tothom a qui la privadesa importa.",
   "hero_phone_alt": "Têkilî: un xat en kurmanji",
   "alt_kilim": "Quilim de Sine (Sanandaj), primera meitat del segle XIX, amb franges vermelles, blaves i clares",

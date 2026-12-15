@@ -164,21 +164,135 @@
   var intro = document.getElementById('destpek');
   if (intro && html.classList.contains('destpek-on')) {
     try { sessionStorage.setItem('hevpar-destpek', '1'); } catch (e) {}
-    intro.hidden = false;
+    var film = intro.querySelector('.destpek__film');
+    var start = intro.querySelector('.destpek__start');
+    var tekeve = intro.querySelector('.destpek__tekeve');
+    var derbas = intro.querySelector('.destpek__derbas');
+    var farbe = document.querySelector('meta[name="theme-color"]');
+    var farbeVorher = farbe ? farbe.getAttribute('content') : null;
+    var TYP_WEBM = 'video/webm; codecs="vp9, opus"';
+    var TYP_MP4 = 'video/mp4; codecs="avc1.64002A, mp4a.40.2"';
+    var mitFilm = !still && film && start && tekeve && typeof film.canPlayType === 'function' &&
+      !!(film.canPlayType(TYP_WEBM) || film.canPlayType(TYP_MP4));
+    var stumm = [];
     var gone = false;
-    var end = function () {
+    var wacht = 0;
+    var frist = 0;
+    var posterDa = false;
+    var fokusAufSeite = function () {
+      var main = document.getElementById('naverok');
+      var a = document.activeElement;
+      if (!main || (a && a !== document.body && a !== intro && !intro.contains(a))) return;
+      main.setAttribute('tabindex', '-1');
+      main.addEventListener('blur', function () { main.removeAttribute('tabindex'); }, { once: true });
+      try { main.focus({ preventScroll: true }); } catch (e) { main.focus(); }
+    };
+    var taste = function (e) {
+      if (e.key === 'Escape' || e.key === 'Esc') { e.preventDefault(); schliessen(false); }
+    };
+    var sichtbar = function () {
+      if (document.visibilityState === 'visible') { document.removeEventListener('visibilitychange', sichtbar); los(); }
+    };
+    var schliessen = function (sofort) {
       if (gone) return;
       gone = true;
+      window.clearTimeout(wacht);
+      window.clearTimeout(frist);
+      document.removeEventListener('keydown', taste);
+      document.removeEventListener('visibilitychange', sichtbar);
+      if (film && !film.paused) film.pause();
       intro.classList.add('is-gone');
-      window.setTimeout(function () {
+      html.classList.remove('destpek-offen', 'destpek-was');
+      stumm.forEach(function (el) { el.removeAttribute('inert'); });
+      if (farbe && farbeVorher) farbe.setAttribute('content', farbeVorher);
+      var fertig = function () {
+        fokusAufSeite();
         html.classList.remove('destpek-on');
         intro.hidden = true;
-      }, still ? 320 : 380);
-      document.removeEventListener('keydown', end);
+        if (film) {
+          while (film.firstChild) film.removeChild(film.firstChild);
+          film.removeAttribute('poster');
+          film.load();
+        }
+      };
+      if (sofort) fertig();
+      else window.setTimeout(fertig, still ? 320 : 620);
     };
-    window.setTimeout(end, still ? 700 : 1150);
-    intro.addEventListener('click', end);
-    document.addEventListener('keydown', end);
+    var wachen = function () {
+      window.clearTimeout(wacht);
+      wacht = window.setTimeout(function () { schliessen(false); }, 4000);
+    };
+    var abspielen = function (nachTipp) {
+      var p;
+      film.muted = false;
+      wachen();
+      try { p = film.play(); } catch (e) { schliessen(true); return; }
+      if (p && typeof p.then === 'function') {
+        p.then(null, function (err) {
+          if (gone) return;
+          if (!nachTipp && err && err.name === 'NotAllowedError') {
+            window.clearTimeout(wacht);
+            start.hidden = false;
+          } else schliessen(true);
+        });
+      }
+    };
+    var los = function () {
+      frist = window.setTimeout(function () {
+        if (film.error || film.networkState === 3 || film.readyState < 1 || (film.readyState < 2 && !posterDa)) schliessen(true);
+      }, 2500);
+      abspielen(false);
+    };
+    if (!still && !mitFilm) {
+      html.classList.remove('destpek-on', 'destpek-was');
+    } else {
+      try {
+      intro.hidden = false;
+      html.classList.add('destpek-offen');
+      Array.prototype.forEach.call(document.body.children, function (el) {
+        if (el !== intro && el.tagName !== 'SCRIPT' && !el.hasAttribute('inert')) { el.setAttribute('inert', ''); stumm.push(el); }
+      });
+      if (farbe) farbe.setAttribute('content', '#020905');
+      try { intro.focus({ preventScroll: true }); } catch (e) { intro.focus(); }
+      document.addEventListener('keydown', taste);
+      if (derbas) derbas.addEventListener('click', function () { schliessen(false); });
+      window.addEventListener('pageshow', function (e) { if (e.persisted) schliessen(true); });
+      if (!mitFilm) {
+        window.setTimeout(function () { schliessen(false); }, 800);
+      } else {
+        var mark = intro.querySelector('.destpek__mark');
+        if (mark) mark.hidden = true;
+        var name = 'assets/media/intro-' + (window.innerWidth / window.innerHeight < 1 ? '9x16' : '16x9');
+        var poster = new Image();
+        poster.onload = function () { posterDa = true; };
+        poster.src = name + '.webp';
+        film.setAttribute('poster', name + '.webp');
+        [['webm', TYP_WEBM], ['mp4', TYP_MP4]].forEach(function (q, i, alle) {
+          var s = document.createElement('source');
+          s.type = q[1];
+          s.src = name + '.' + q[0];
+          if (i === alle.length - 1) s.addEventListener('error', function () { schliessen(true); });
+          film.appendChild(s);
+        });
+        film.addEventListener('error', function () { schliessen(true); });
+        film.addEventListener('timeupdate', function () { if (!film.paused && !gone) wachen(); });
+        film.addEventListener('ended', function () {
+          window.clearTimeout(wacht);
+          window.setTimeout(function () { schliessen(false); }, 300);
+        });
+        tekeve.addEventListener('click', function () {
+          if (derbas) { try { derbas.focus({ preventScroll: true }); } catch (e) { derbas.focus(); } }
+          start.hidden = true;
+          abspielen(true);
+        });
+        film.hidden = false;
+        film.preload = 'auto';
+        film.load();
+        if (document.visibilityState === 'hidden') document.addEventListener('visibilitychange', sichtbar);
+        else los();
+      }
+      } catch (e) { schliessen(true); }
+    }
   }
   var status = document.getElementById('copy-status');
   function say(msg, where) {

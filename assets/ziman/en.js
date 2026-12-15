@@ -8,6 +8,8 @@ hevparStrings("en", {
   "home_label": "Hevpar, home",
   "cta": "Download",
   "intro_skip": "Skip",
+  "intro_enter": "Enter",
+  "intro_sound": "with sound",
   "hero_sub": "Hevpar makes free software in Kurdish: free of charge, open source, for everyone who cares about privacy.",
   "hero_phone_alt": "Têkilî: a chat in Kurmancî",
   "alt_kilim": "Kilim from Sine (Sanandaj), first half of the 19th century, with red, blue and pale stripes",

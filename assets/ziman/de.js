@@ -8,6 +8,8 @@ hevparStrings("de", {
   "home_label": "Hevpar, Startseite",
   "cta": "Herunterladen",
   "intro_skip": "Überspringen",
+  "intro_enter": "Eintreten",
+  "intro_sound": "mit Ton",
   "hero_sub": "Hevpar baut freie Software auf Kurdisch: kostenlos, mit offenem Quellcode, für alle, denen Privatsphäre wichtig ist.",
   "hero_phone_alt": "Têkilî: ein Chat auf Kurmancî",
   "alt_kilim": "Kelim aus Sine (Sanandaj), erste Hälfte des 19. Jahrhunderts, mit roten, blauen und hellen Streifen",
