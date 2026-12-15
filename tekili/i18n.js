@@ -1,6 +1,6 @@
 export const SPRACHEN = { ku: 'Kurdî', de: 'Deutsch', en: 'English', tr: 'Türkçe' };
 export const T = {
-  titel: { ku: 'Têkilî | peyam ji Parîsê heta Amedê, di çirkeyekê de', de: 'Têkilî | eine Nachricht von Paris nach Amed, in einer Sekunde', en: 'Têkilî | a message from Paris to Amed, in a second', tr: 'Têkilî | Paris’ten Amed’e bir mesaj, bir saniyede' },
+  titel: { ku: 'Têkilî | peyam ji Parîsê heta Amedê, di çend çirkeyan de', de: 'Têkilî | eine Nachricht von Paris nach Amed, in Sekunden', en: 'Têkilî | a message from Paris to Amed, in seconds', tr: 'Têkilî | Paris’ten Amed’e bir mesaj, saniyeler içinde' },
   intro_sub: { ku: 'Têkiliyek ku ya te dimîne.', de: 'Eine Verbindung, die dir gehört.', en: 'A connection that stays yours.', tr: 'Sana ait kalan bir bağlantı.' },
   btn_deng: { ku: 'Bi deng dest pê bike', de: 'Mit Ton starten', en: 'Start with sound', tr: 'Sesli başlat' },
   btn_bedeng: { ku: 'Bê deng', de: 'Ohne Ton', en: 'Without sound', tr: 'Sessiz' },
@@ -46,7 +46,7 @@ export const T = {
   c3b: { ku: 'Ji bo her kesê din tenê tîpên bêwate ne.', de: 'Für alle anderen sind es nur sinnlose Zeichen.', en: 'To anyone else, it’s just meaningless characters.', tr: 'Başka herkes için sadece anlamsız karakterler.' },
   c4: { ku: 'Ji Parîsê heta Amedê', de: 'Von Paris nach Amed', en: 'From Paris to Amed', tr: 'Paris’ten Amed’e' },
   c5: { ku: 'Amed. Berbang.', de: 'Amed. Sonnenaufgang.', en: 'Amed. Sunrise.', tr: 'Amed. Gün doğumu.' },
-  c6: { ku: 'Gihîşt. Di çirkeyekê de.', de: 'Angekommen. In einer Sekunde.', en: 'Delivered. In a second.', tr: 'Ulaştı. Bir saniyede.' },
+  c6: { ku: 'Gihîşt. Di çend çirkeyan de.', de: 'Angekommen. In Sekunden.', en: 'Delivered. In seconds.', tr: 'Ulaştı. Saniyeler içinde.' },
   claim_sub: { ku: 'Bi her kesî re, taybet, bê hejmar: bi navnîşana xwe ya Têkilî.', de: 'Mit allen, privat, ohne Nummer: mit deiner eigenen Têkilî-Adresse.', en: 'With anyone, privately, no number needed: with your own Têkilî address.', tr: 'Herkesle, gizli, numarasız: kendi Têkilî adresinle.' },
   soz_titel: { ku: 'Sê soz', de: 'Drei Versprechen', en: 'Three promises', tr: 'Üç söz' },
   p1_t: { ku: 'Bê hejmar, bê nasname', de: 'Keine Nummer. Keine Identität.', en: 'No number. No identity.', tr: 'Numara yok. Kimlik yok.' },

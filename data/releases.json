@@ -23,12 +23,12 @@
    }
   ],
   "linux": {
-   "file": "Tekili-7.1.3-linux-amd64.deb",
+   "file": "Tekili-7.1.3-39514-linux-amd64.deb",
    "version": "7.1.3",
-   "bytes": 314059794,
-   "sha256": "b3eee6ead70cd744e73e518699b7ddb060a413ac31eeffbf37737203509a4c2a",
-   "url": "https://github.com/hevpar/tekili/releases/download/tekili-7.1.3-linux/Tekili-7.1.3-linux-amd64.deb",
-   "page": "https://github.com/hevpar/tekili/releases/tag/tekili-7.1.3-linux"
+   "bytes": 304316734,
+   "sha256": "6a12de0526f8c321e5c446d5312ad2ec0d83c46dca530bbfe0ea601ed9d05d21",
+   "url": "https://github.com/hevpar/tekili/releases/download/tekili-7.1.3-39514/Tekili-7.1.3-39514-linux-amd64.deb",
+   "page": "https://github.com/hevpar/tekili/releases/tag/tekili-7.1.3-39514"
   }
  },
  "besop": {
