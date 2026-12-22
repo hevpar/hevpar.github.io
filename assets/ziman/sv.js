@@ -152,6 +152,7 @@ hevparStrings("sv", {
   "ft_privacy": "Integritet",
   "ft_mail": "E-post",
   "ft_top": "Upp",
+  "ft_sources": "Källor och licenser",
   "ft_credits": "Bilder",
   "ft_shots": "Skärmbilder: Têkilî, Bêşop och Peyv.",
   "ft_font": "Typsnitt: Chivo, Vazirmatn och Inter Tight, under SIL Open Font License.",

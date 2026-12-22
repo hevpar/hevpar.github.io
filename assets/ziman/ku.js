@@ -152,6 +152,7 @@ hevparStrings("ku", {
   "ft_privacy": "Parastina daneyan",
   "ft_mail": "E-name",
   "ft_top": "Jor",
+  "ft_sources": "Çavkanî û lîsans",
   "ft_credits": "Wêne",
   "ft_shots": "Wêneyên ekranê: Têkilî, Bêşop û Peyv.",
   "ft_font": "Tîp: Chivo, Vazirmatn û Inter Tight, bi lîsansa SIL Open Font License.",

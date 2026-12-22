@@ -152,6 +152,7 @@ hevparStrings("it", {
   "ft_privacy": "Privacy",
   "ft_mail": "Email",
   "ft_top": "Su",
+  "ft_sources": "Fonti e licenze",
   "ft_credits": "Immagini",
   "ft_shots": "Schermate: Têkilî, Bêşop e Peyv.",
   "ft_font": "Caratteri: Chivo, Vazirmatn e Inter Tight, con licenza SIL Open Font License.",

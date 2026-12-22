@@ -152,6 +152,7 @@ hevparStrings("el", {
   "ft_privacy": "Απόρρητο",
   "ft_mail": "Email",
   "ft_top": "Πάνω",
+  "ft_sources": "Πηγές και άδειες",
   "ft_credits": "Εικόνες",
   "ft_shots": "Στιγμιότυπα οθόνης: Têkilî, Bêşop και Peyv.",
   "ft_font": "Γραμματοσειρές: Chivo, Vazirmatn και Inter Tight, με άδεια SIL Open Font License.",
