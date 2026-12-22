@@ -152,6 +152,7 @@ hevparStrings("fr", {
   "ft_privacy": "Confidentialité",
   "ft_mail": "E-mail",
   "ft_top": "Haut",
+  "ft_sources": "Sources et licences",
   "ft_credits": "Images",
   "ft_shots": "Captures d’écran : Têkilî, Bêşop et Peyv.",
   "ft_font": "Polices : Chivo, Vazirmatn et Inter Tight, sous licence SIL Open Font License.",

@@ -796,8 +796,6 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 @media (hover: hover) and (pointer: fine) { .foot a:hover { text-decoration-color: currentColor; } }
 .foot__cols a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
 .foot__cols a[aria-current="page"] { text-decoration-color: var(--sun); text-decoration-thickness: 3px; }
-.foot__credits { margin-top: 28px; font-size: var(--step-small); line-height: 1.6; max-width: 120ch; color: var(--muted-on-deep); }
-.foot__credits a { text-decoration-color: currentColor; color: var(--on-deep); }
 .foot__last { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--deep-3); display: flex; align-items: center; justify-content: space-between; gap: 16px; font-weight: 700; }
 .tor {
   margin-top: clamp(24px, 3vw, 36px); padding: clamp(18px, 2.4vw, 28px); border-radius: var(--r-img); background: var(--deep-2);
@@ -827,6 +825,9 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 .priv__block h2 { font-size: var(--step-h3); letter-spacing: -0.02em; margin-bottom: 14px; }
 .priv__block p { max-width: 60ch; }
 .priv__block .pill { margin-top: 20px; }
+.credits { margin: var(--sec) auto 0; inline-size: min(calc(100% - 2 * var(--gut)), 72ch); scroll-margin-top: 7rem; }
+.credits p + p { margin-block-start: 12px; }
+.credits a { text-decoration: underline; }
 .priv__date { margin: 24px var(--gut) 0; padding-inline: var(--in); font-size: var(--step-small); color: var(--muted); }
 .fg-top { margin: 0 var(--gut); padding: var(--pad); border-radius: var(--r); display: flex; flex-direction: column; justify-content: flex-end; gap: 18px; }
 .fg-top__kicker { font-weight: 700; color: var(--muted-on-deep); }

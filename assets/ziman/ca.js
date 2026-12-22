@@ -152,6 +152,7 @@ hevparStrings("ca", {
   "ft_privacy": "Privadesa",
   "ft_mail": "Correu",
   "ft_top": "Amunt",
+  "ft_sources": "Fonts i llicències",
   "ft_credits": "Imatges",
   "ft_shots": "Captures de pantalla: Têkilî, Bêşop i Peyv.",
   "ft_font": "Tipus de lletra: Chivo, Vazirmatn i Inter Tight, amb la llicència SIL Open Font License.",

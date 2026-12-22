@@ -152,6 +152,7 @@ hevparStrings("ckb", {
   "ft_privacy": "پاراستنی زانیاری",
   "ft_mail": "ئیمەیڵ",
   "ft_top": "سەرەوە",
+  "ft_sources": "سەرچاوە و مۆڵەتنامەکان",
   "ft_credits": "وێنەکان",
   "ft_shots": "وێنەی شاشە: Têkilî، Bêşop و Peyv.",
   "ft_font": "فۆنتەکان: Chivo، Vazirmatn و Inter Tight، بە مۆڵەتی SIL Open Font License.",

@@ -152,6 +152,7 @@ hevparStrings("nl", {
   "ft_privacy": "Privacy",
   "ft_mail": "E-mail",
   "ft_top": "Naar boven",
+  "ft_sources": "Bronnen en licenties",
   "ft_credits": "Beelden",
   "ft_shots": "Schermafbeeldingen: Têkilî, Bêşop en Peyv.",
   "ft_font": "Lettertypen: Chivo, Vazirmatn en Inter Tight, onder de SIL Open Font License.",
