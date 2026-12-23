@@ -26,9 +26,4 @@
     d.classList.add('lang-loading');
     window.setTimeout(function () { d.classList.remove('lang-loading'); }, 1500);
   }
-  try {
-    if (!d.hasAttribute('data-bes') && !/[?&]destpek=0(?:&|$)/.test(q) && !sessionStorage.getItem('hevpar-destpek')) {
-      d.classList.add('destpek-on', 'destpek-was');
-    }
-  } catch (e) {}
 })();

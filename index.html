@@ -33,21 +33,6 @@
 <body>
 <a class="skip" href="#naverok" data-i18n="skip">Herin naverokê</a>
 
-<div class="destpek tief" id="destpek" role="dialog" aria-modal="true" aria-label="Hevpar" tabindex="-1" hidden>
-  <video class="destpek__film" playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback hidden></video>
-  <div class="destpek__mark" dir="ltr" aria-hidden="true">
-    <img class="destpek__sign" src="assets/img/hevpar-wortmarke-dunkel.svg" width="420" height="311" alt="">
-  </div>
-  <div class="destpek__start" hidden>
-    <button class="pill pill--sun destpek__tekeve" type="button" aria-describedby="destpek-deng">
-      <svg class="destpek__deng" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      <span data-i18n="intro_enter">Têkevin</span>
-    </button>
-    <p class="destpek__bideng" id="destpek-deng" data-i18n="intro_sound">bi deng</p>
-  </div>
-  <button class="pill pill--line destpek__derbas" type="button" data-i18n="intro_skip">Derbas bibin</button>
-</div>
-
 <header class="kop" id="jor">
   <nav class="bar" data-i18n-attr="aria-label:nav_main" aria-label="Menûya sereke">
     <a class="bar__mark" href="index.html" data-i18n-attr="aria-label:home_label" aria-label="Hevpar, rûpela sereke"><img class="bar__sign" src="assets/img/hevpar-wortmarke-quer-hell.svg" width="164" height="40" alt=""></a>
@@ -106,8 +91,7 @@
 
 <section class="hero" aria-labelledby="hero-sernav">
   <div class="hero__panel tief">
-        <div class="hero__berg" aria-hidden="true"><img class="hero__berg-img" src="assets/img/berg.webp" width="1080" height="1440" alt="" fetchpriority="high" decoding="async">      <div class="hero__himmel"><div class="hero__wolke hero__wolke--fern"></div><div class="hero__wolke hero__wolke--mitte"></div><div class="hero__wolke hero__wolke--saum"></div><div class="hero__hell"></div></div>
-      <div class="hero__lichtbahn"><div class="hero__schatten"></div><div class="hero__licht"></div></div></div>
+    <div class="hero__berg" aria-hidden="true"><img class="hero__berg-img" src="assets/img/berg.webp" width="1080" height="1440" alt="" fetchpriority="high" decoding="async"></div>
     <div class="hero__text">
       <h1 class="hero__title" id="hero-sernav" lang="ku" dir="ltr"><span class="line"><span class="line__in l1">NERMALAV</span></span> <span class="line"><span class="line__in l2 hero__sun">BI KURDÎ</span></span></h1>
       <p class="hero__sub load-rise" data-i18n="hero_sub">Hevpar nermalava azad bi kurdî çêdike: belaş, bi koda çavkaniya vekirî, ji bo hemû kesên ku nepenî ji wan re girîng e.</p>
@@ -116,18 +100,37 @@
   </div>
 </section>
 
-<section class="tel" aria-labelledby="tel-sernav">
-  <div class="tel__text">
-    <h2 class="tel__name" id="tel-sernav" lang="ku">Têkilî</h2>
-    <p class="tel__lead" data-i18n="card_tekili">Sepaneke peyaman a şîfrekirî, bi kurmancî. Bê hejmara telefonê, her tim bi rêya Torê.</p>
-    <p class="tel__acts"><a class="pill pill--ink" href="tekili.html" aria-labelledby="tel-betir tel-sernav"><span id="tel-betir" data-i18n="card_more">Bêtir</span><span class="tel__arrow" aria-hidden="true">→</span></a></p>
-  </div>
-    <p class="tel__fd"><a class="tel__fd-link" href="tekili.html#fdroid"><svg class="tel__fd-zeichen" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4.5h-4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="home_fd">Bi F-Droid: nûvekirin bixweber tên</span><span class="tel__arrow" aria-hidden="true">→</span></a></p>
-  <div class="tel__geraet">
-    <div class="tel__dreh">
-      <img class="tel__bild" src="assets/img/tekili-chat.webp" width="720" height="1600" data-i18n-attr="alt:hero_phone_alt" alt="Têkilî: axaftineke bi kurmancî" decoding="async">
-    </div>
-  </div>
+<section class="proj" id="projeyen" aria-labelledby="proj-sernav">
+  <h2 class="sec__title" id="proj-sernav" data-i18n="work_title">Projeyên me</h2>
+  <ul class="proj__list">
+    <li class="kart">
+      <img class="kart__img" src="assets/img/tekili-ekran.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
+      <div class="kart__body">
+        <p class="kart__cat" data-i18n="tekili_cat">Sepana peyaman</p>
+        <h3 class="kart__name"><a class="kart__link" href="tekili.html" lang="ku">Têkilî</a></h3>
+        <p class="kart__text" data-i18n="card_tekili">Sepaneke peyaman a şîfrekirî, bi kurmancî. Bê hejmara telefonê, her tim bi rêya Torê.</p>
+        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
+      </div>
+    </li>
+    <li class="kart">
+      <img class="kart__img" src="assets/img/peyv-nivis.webp" width="1280" height="800" loading="lazy" decoding="async" alt="">
+      <div class="kart__body">
+        <p class="kart__cat"><span data-i18n="peyv_cat">Nivîsandin</span> <span class="tag" data-i18n="peyv_tab2">Android û Linux</span></p>
+        <h3 class="kart__name"><a class="kart__link" href="peyv.html" lang="ku">Peyv</a></h3>
+        <p class="kart__text" data-i18n="card_peyv">Nivîsandin û rastnivîs bi kurmancî, li ser kompûterê. Bêyî înternetê dixebite.</p>
+        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
+      </div>
+    </li>
+    <li class="kart">
+      <img class="kart__img" src="assets/img/besop-bixerhati.webp" width="1280" height="800" loading="lazy" decoding="async" alt="">
+      <div class="kart__body">
+        <p class="kart__cat"><span data-i18n="besop_cat">Pergala Live</span> <span class="tag" data-i18n="besop_tab2">Ceribandin</span></p>
+        <h3 class="kart__name"><a class="kart__link" href="besop.html" lang="ku">Bêşop</a></h3>
+        <p class="kart__text" data-i18n="card_besop">Pergaleke Live ji bo bîra USB, bi kurmancî. Li ser kompûterê şopê nahêle.</p>
+        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
+      </div>
+    </li>
+  </ul>
 </section>
 
 <div class="kurt">
@@ -166,48 +169,6 @@
     </div>
   </section>
 </div>
-
-<section class="proj" id="projeyen" aria-labelledby="proj-sernav">
-  <h2 class="sec__title" id="proj-sernav" data-i18n="work_title">Projeyên me</h2>
-  <ul class="proj__list">
-    <li class="kart">
-      <img class="kart__img" src="assets/img/tekili-ekran.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
-      <div class="kart__body">
-        <p class="kart__cat" data-i18n="tekili_cat">Sepana peyaman</p>
-        <h3 class="kart__name"><a class="kart__link" href="tekili.html" lang="ku">Têkilî</a></h3>
-        <p class="kart__text" data-i18n="card_tekili">Sepaneke peyaman a şîfrekirî, bi kurmancî. Bê hejmara telefonê, her tim bi rêya Torê.</p>
-        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
-      </div>
-    </li>
-    <li class="kart">
-      <img class="kart__img" src="assets/img/besop-bixerhati.webp" width="1280" height="800" loading="lazy" decoding="async" alt="">
-      <div class="kart__body">
-        <p class="kart__cat"><span data-i18n="besop_cat">Pergala Live</span> <span class="tag" data-i18n="besop_tab2">Ceribandin</span></p>
-        <h3 class="kart__name"><a class="kart__link" href="besop.html" lang="ku">Bêşop</a></h3>
-        <p class="kart__text" data-i18n="card_besop">Pergaleke Live ji bo bîra USB, bi kurmancî. Li ser kompûterê şopê nahêle.</p>
-        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
-      </div>
-    </li>
-    <li class="kart">
-      <img class="kart__img" src="assets/img/peyv-nivis.webp" width="1280" height="800" loading="lazy" decoding="async" alt="">
-      <div class="kart__body">
-        <p class="kart__cat"><span data-i18n="peyv_cat">Nivîsandin</span> <span class="tag" data-i18n="peyv_tab2">Android û Linux</span></p>
-        <h3 class="kart__name"><a class="kart__link" href="peyv.html" lang="ku">Peyv</a></h3>
-        <p class="kart__text" data-i18n="card_peyv">Nivîsandin û rastnivîs bi kurmancî, li ser kompûterê. Bêyî înternetê dixebite.</p>
-        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
-      </div>
-    </li>
-    <li class="kart">
-      <img class="kart__img" src="assets/img/projeya-we-ben.webp" width="1500" height="1260" loading="lazy" decoding="async" alt="">
-      <div class="kart__body">
-        <p class="kart__cat" data-i18n="te_cat">Civak</p>
-        <h3 class="kart__name"><a class="kart__link" href="besdar.html#projeya-te" data-i18n="te_name">Projeya we?</a></h3>
-        <p class="kart__text" data-i18n="card_te">Hûn jî nermalavekê bi kurdî çêdikin an werdigerînin? Em wê li vir nîşan didin.</p>
-        <p class="kart__more" aria-hidden="true"><span data-i18n="card_more">Bêtir</span><span class="kart__arrow">→</span></p>
-      </div>
-    </li>
-  </ul>
-</section>
 
 <section class="betel" id="betel" aria-labelledby="betel-sernav" data-scene="betel">
   <div class="betel__panel tief">

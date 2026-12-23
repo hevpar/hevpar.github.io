@@ -13,15 +13,11 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preload" href="fonts/AlbertSans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link rel="modulepreload" href="vendor/three.module.min.js">
 <link rel="modulepreload" href="i18n.js">
-<noscript><link rel="stylesheet" href="ohne-js.css"></noscript>
 </head>
 <body>
 
-<canvas id="welt" aria-hidden="true"></canvas>
-
-<header class="leiste">
+<header class="leiste fest">
   <a class="marke" href="#deck" aria-label="Têkilî"><img src="assets/logo-48.png" width="30" height="30" alt=""><span>Têkilî</span></a>
   <nav class="nav-breit" aria-label="Têkilî">
     <a href="#cima" data-i18n="nav_cima">Çima Têkilî</a>
@@ -36,7 +32,6 @@
       <button type="button" data-sprache="en" lang="en" aria-label="EN, English" aria-pressed="false">EN</button>
       <button type="button" data-sprache="tr" lang="tr" aria-label="TR, Türkçe" aria-pressed="false">TR</button>
     </div>
-    <button type="button" class="ton-knopf" id="ton-knopf" aria-pressed="false"><span class="ton-icon" aria-hidden="true"></span><span data-i18n="deng">Deng</span></button>
     <a class="knopf klein" href="#daxistin" data-i18n="dl_knopf">Daxe</a>
         <details class="menue">
       <summary class="menue-knopf"><span class="menue-strich" aria-hidden="true"></span><span data-i18n="menue">Menû</span></summary>
@@ -59,21 +54,13 @@
 </header>
 
 <main>
-    <section class="deck" id="deck" aria-labelledby="deck-titel">
+  <section class="deck" id="deck" aria-labelledby="deck-titel">
     <div class="deck-mitte">
       <div class="deck-text">
         <h1 id="deck-titel"><span data-i18n="deck_1">Têkiliyek ku</span> <span class="deck-gold" data-i18n="deck_2">ya te dimîne.</span></h1>
         <p class="deck-sub"><span data-i18n="deck_s1">Ne hejmara telefonê, ne hesab.</span> <span data-i18n="deck_s2">Ji telefona te her tişt di ser Torê re diçe.</span></p>
       </div>
-      <div class="sohbet-handy" aria-hidden="true">
-        <div class="sohbet-kopf"><span class="sohbet-ava">D</span><span class="sohbet-name">Dara · Serhat</span><span class="sohbet-tor"><i></i>Tor</span></div>
-        <div class="sohbet-verlauf">
-          <p class="sb ein">Silav Serhat!</p>
-          <p class="sb aus">Silav Dara, tu çawa yî?</p>
-          <p class="sb ein">Baş im, spas. Li Amedê roj hiltê.</p>
-        </div>
-        <div class="sohbet-eingabe"><span>Peyam …</span><b></b></div>
-      </div>
+      <img class="deck-shot" src="media/tekili-chat.webp" width="400" height="889" fetchpriority="high" decoding="async" alt="">
     </div>
     <div class="deck-leiste">
       <ul class="zeichen">
@@ -89,34 +76,17 @@
     </div>
   </section>
 
-    <section class="geschichte" id="geschichte" aria-label="Çîrok" data-i18n-label="cirok">
-    <div class="ueberlagerung" id="ueberlagerung">
-      <p class="kap gross-text" data-von="0.02" data-bis="0.17" data-i18n="c1">Parîs. Şev e, hewa şil e.</p>
-      <div class="kap telefon" data-von="0.20" data-bis="0.335">
-        <p class="kap-zeile" data-i18n="c2">Li quncikê kolanê kesek dinivîse …</p>
-        <div class="handy" data-ui>
-          <div class="handy-kopf"><span class="ava">D</span><span>Dara · Serhat</span></div>
-          <p class="blase" id="tipp-blase"><span id="tipp-text"></span><span class="cursor" aria-hidden="true"></span></p>
-        </div>
-      </div>
-      <div class="kap" data-von="0.345" data-bis="0.47">
-        <p class="gross-text" data-i18n="c3">Şand.</p>
-        <p class="mittel-text" data-i18n="c3b">Ji bo her kesê din tenê tîpên bêwate ne.</p>
-        <p class="geheim" id="geheimtext" aria-hidden="true"></p>
-      </div>
-      <div class="kap flug" data-von="0.49" data-bis="0.67">
-        <p class="mittel-text" data-i18n="c4">Ji Parîsê heta Amedê</p>
-        <p class="zaehler"><span id="km">0</span> km</p>
-      </div>
-      <p class="kap gross-text" data-von="0.70" data-bis="0.80" data-i18n="c5">Amed. Berbang.</p>
-      <p class="kap gross-text gold" data-von="0.82" data-bis="0.905" data-i18n="c6">Gihîşt. Di çend çirkeyan de.</p>
-      <div class="kap claim" data-von="0.92" data-bis="1.01">
-        <h2 class="claim-titel" data-i18n="claim">Bibe endamê Têkilî.</h2>
-        <p class="mittel-text" data-i18n="claim_sub">Bi her kesî re, taybet, bê hejmar: bi navnîşana xwe ya Têkilî.</p>
-        <p class="klein-text" data-i18n="fine">Peyam bi gelemperî di çend çirkeyan de digihîjin.</p>
-      </div>
-      <p class="hinweis" id="hinweis"><span data-i18n="hint">Ber bi jêr ve bikişîne</span> <span aria-hidden="true">↓</span></p>
-      <p class="kein3d" id="kein3d" hidden data-i18n="kein3d">Geroka te 3D nîşan nade. Çîrok li jêr bi nivîsê ye.</p>
+  <section class="inhalt fotogeschichte" id="geschichte" aria-labelledby="geschichte-titel">
+    <h2 id="geschichte-titel" data-i18n="c4">Ji Parîsê heta Amedê</h2>
+    <div class="fotogeschichte-bilder">
+      <figure>
+        <img src="media/paris.webp" width="1200" height="979" loading="lazy" decoding="async" alt="">
+        <figcaption><a href="https://commons.wikimedia.org/wiki/File:Paris_street_at_night_with_parked_bicycles.jpg">Parîs</a> · Wilfredo Rodríguez · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption>
+      </figure>
+      <figure>
+        <img src="media/amed.webp" width="1200" height="979" loading="lazy" decoding="async" alt="">
+        <figcaption><a href="https://commons.wikimedia.org/wiki/File:Pira_Dehder%C3%AE_(Pira_Belek)_Amed_2_2009.JPG">Amed</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></figcaption>
+      </figure>
     </div>
   </section>
 
