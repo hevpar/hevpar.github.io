@@ -646,10 +646,8 @@ html:not(.js) .tip__keys, html:not(.js) .tip__word { display: none; }
 [data-ui] .mail__head { font-weight: 700; color: var(--sun); }
 [data-ui] .mail__k { display: inline-block; min-width: 64px; color: var(--muted-on-deep); }
 [data-ui] .mail__body { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 6px; }
-.te { margin: var(--sec) var(--gut) 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: 22px; align-items: center; }
-.te__pic { grid-column: 1 / 6; }
-.te__pic img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); }
-.te__text { grid-column: 7 / 13; display: grid; gap: 16px; justify-items: start; padding-inline: var(--in); }
+.te { margin: var(--sec) var(--gut) 0; }
+.te__text { display: grid; gap: 16px; justify-items: start; max-width: 70ch; padding-inline: var(--in); }
 .te__cat { font-weight: 700; color: var(--muted); }
 .give { margin: var(--sec) var(--gut) 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: 28px; align-items: start; }
 .give__text { grid-column: 1 / 7; display: grid; gap: 18px; padding-inline: var(--in); }
@@ -957,7 +955,6 @@ html[dir="rtl"] [data-en]:not(li) { text-align: end; }
   .how__list { grid-template-columns: 1fr; }
   .hunt__list { grid-template-columns: 1fr; }
   .way__send { width: 100%; }
-  .te__pic, .te__text { grid-column: 1 / -1; }
   .coin { grid-template-columns: 1fr; padding: 22px 20px; }
   .about__sign { grid-column: 1 / -1; max-width: 150px; }
   .about__body { grid-column: 1 / -1; }
