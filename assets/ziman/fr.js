@@ -50,6 +50,8 @@ hevparStrings("fr", {
   "trust_p2": "Seulement des paquets chiffrés. Pas de numéro de téléphone, pas de liste de contacts, pas de noms. Les serveurs ne savent pas qui écrit à qui.",
   "trust_p3": "Chaque connexion passe par Tor. Les serveurs ne voient pas d’où tu écris. C’est aussi pour cela que Têkilî n’a pas d’appels.",
   "trust_p4": "Tout le code source est ouvert, sous licence AGPL-3.0. Tu peux le lire, le compiler toi-même et le partager.",
+  "dl_fd_apps": "Installez et mettez à jour Têkilî et Peyv avec F-Droid.",
+  "dl_check_details": "Détails du fichier et SHA‑256",
   "dl_title": "Téléchargements",
   "dl_lead": "Chaque fichier est signé. Après le téléchargement, compare le SHA‑256 : tu sais ainsi que personne n’a modifié le fichier.",
   "dl_android": "Pour Android 8 ou plus récent.",

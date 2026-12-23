@@ -50,6 +50,8 @@ hevparStrings("nl", {
   "trust_p2": "Alleen versleutelde pakketjes. Geen telefoonnummer, geen contactenlijst, geen namen. De servers weten niet wie met wie schrijft.",
   "trust_p3": "Elke verbinding loopt via Tor. De servers zien niet waar je vandaan schrijft. Daarom heeft Têkilî ook geen bellen.",
   "trust_p4": "Alle broncode is open, onder de AGPL-3.0. Je kunt hem lezen, zelf bouwen en doorgeven.",
+  "dl_fd_apps": "Installeer en update Têkilî en Peyv via F-Droid.",
+  "dl_check_details": "Bestandsdetails en SHA‑256",
   "dl_title": "Downloads",
   "dl_lead": "Elk bestand is ondertekend. Vergelijk na het downloaden de SHA‑256: zo weet je dat niemand het bestand heeft veranderd.",
   "dl_android": "Voor Android 8 of nieuwer.",

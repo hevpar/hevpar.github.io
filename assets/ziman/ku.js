@@ -50,6 +50,8 @@ hevparStrings("ku", {
   "trust_p2": "Tenê pakêtên şîfrekirî. Ne hejmara telefonê, ne lîsteya kontaktan, ne nav. Server nizanin kî bi kê re dinivîse.",
   "trust_p3": "Her girêdan bi rêya Torê diçe. Server nabînin hûn ji ku dinivîsin. Ji ber vê yekê di Têkilî de bang tune ne.",
   "trust_p4": "Hemû koda çavkaniyê vekirî ye, bi lîsansa AGPL-3.0. Hûn dikarin wê bixwînin, bi xwe ava bikin û parve bikin.",
+  "dl_fd_apps": "Têkilî û Peyv bi F-Droid saz bikin û nû bikin.",
+  "dl_check_details": "Agahiyên pelê û SHA‑256",
   "dl_title": "Daxistin",
   "dl_lead": "Her pel îmzekirî ye. Piştî daxistinê SHA‑256 bidin ber hev: wisa hûn dizanin ku kesî pel neguhertiye.",
   "dl_android": "Ji bo Android 8 an nûtir.",

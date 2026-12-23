@@ -50,6 +50,8 @@ hevparStrings("sv", {
   "trust_p2": "Bara krypterade paket. Inget telefonnummer, ingen kontaktlista, inga namn. Servrarna vet inte vem som skriver till vem.",
   "trust_p3": "Varje anslutning går via Tor. Servrarna ser inte varifrån du skriver. Därför har Têkilî inte heller några samtal.",
   "trust_p4": "All källkod är öppen, under AGPL-3.0. Du kan läsa den, bygga den själv och dela den vidare.",
+  "dl_fd_apps": "Installera och uppdatera Têkilî och Peyv via F-Droid.",
+  "dl_check_details": "Filuppgifter och SHA‑256",
   "dl_title": "Nedladdning",
   "dl_lead": "Varje fil är signerad. Jämför SHA‑256 efter nedladdningen: då vet du att ingen har ändrat filen.",
   "dl_android": "För Android 8 eller nyare.",

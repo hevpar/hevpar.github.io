@@ -50,6 +50,8 @@ hevparStrings("ca", {
   "trust_p2": "Només paquets xifrats. Cap número de telèfon, cap llista de contactes, cap nom. Els servidors no saben qui escriu a qui.",
   "trust_p3": "Totes les connexions passen per Tor. Els servidors no veuen des d’on escrius. Per això Têkilî tampoc no té trucades.",
   "trust_p4": "Tot el codi font és obert, sota la llicència AGPL-3.0. El pots llegir, compilar tu mateix i compartir.",
+  "dl_fd_apps": "Instal·leu i actualitzeu el Têkilî i el Peyv amb F-Droid.",
+  "dl_check_details": "Detalls del fitxer i SHA‑256",
   "dl_title": "Baixades",
   "dl_lead": "Cada fitxer està signat. Després de baixar-lo, compara el SHA‑256: així saps que ningú no l’ha modificat.",
   "dl_android": "Per a Android 8 o més recent.",
