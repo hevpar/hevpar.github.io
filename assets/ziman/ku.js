@@ -67,7 +67,6 @@ hevparStrings("ku", {
   "dl_linux": "Linux: Debian û Ubuntu (amd64)",
   "dl_lx_check": "Piştî daxistinê, di termînalê de û di heman peldankê de, SHA‑256 bidin ber hev:",
   "dl_lx_install": "Ger wek hev be, saz bikin:",
-  "dl_peyv_tr": "Hin beşên rûkarê hê bi tirkî ne.",
   "py_get": "Peyv daxin",
   "py_dl_text": "Ji bo Android 8 an nûtir û Debian û Ubuntu (amd64). Pel, SHA‑256 û rêbera sazkirinê li ser rûpela daxistinê ne.",
   "dl_py_fd_html": "Peyv di depoya me ya F-Droid de jî heye, wek Têkilî. Heke hûn wê li wir saz bikin, ew bixweber nû dibe. <a href=\"tekili.html#fdroid\">Rêbera F-Droid</a>",

@@ -67,7 +67,6 @@ hevparStrings("ckb", {
   "dl_linux": "Linux: Debian و Ubuntu (amd64)",
   "dl_lx_check": "دوای داگرتن، لە تێرمیناڵدا و لە هەمان بوخچەدا، SHA‑256 بەراورد بکەن:",
   "dl_lx_install": "ئەگەر وەک یەک بوو، دایبمەزرێنن:",
-  "dl_peyv_tr": "هەندێک بەشی ڕووکارەکە هێشتا بە تورکین.",
   "py_get": "Peyv دابگرە",
   "py_dl_text": "بۆ Android 8 یان نوێتر و بۆ Debian و Ubuntu (amd64). فایل، SHA‑256 و ڕێنمایی لە پەڕەی داگرتندان.",
   "dl_py_fd_html": "Peyv لە کۆگای F-Droidی خۆشمان دایە، هەمان کۆگای Têkilî. ئەگەر لەوێ دایبمەزرێنیت، خۆی نوێ دەبێتەوە. <a href=\"tekili.html#fdroid\">ڕێنمایی F-Droid</a>",

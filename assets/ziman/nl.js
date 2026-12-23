@@ -67,7 +67,6 @@ hevparStrings("nl", {
   "dl_linux": "Linux: Debian en Ubuntu (amd64)",
   "dl_lx_check": "Vergelijk na het downloaden de SHA‑256 in de terminal, in dezelfde map:",
   "dl_lx_install": "Klopt hij, installeer dan zo:",
-  "dl_peyv_tr": "Sommige delen van de interface tonen nog Turkse opschriften.",
   "py_get": "Peyv downloaden",
   "py_dl_text": "Voor Android 8 of nieuwer en voor Debian en Ubuntu (amd64). Het bestand, de SHA‑256 en de instructies staan op de downloadpagina.",
   "dl_py_fd_html": "Peyv staat ook in onze eigen F-Droid-bron, dezelfde als Têkilî. Als je het daar installeert, werkt het zichzelf bij. <a href=\"tekili.html#fdroid\">Handleiding voor F-Droid</a>",
